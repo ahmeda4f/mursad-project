@@ -1,0 +1,17 @@
+
+{
+  "datasets": [
+    {
+      "name": "fao_food_price_indices_monthly_excel",
+      "download_url": "https://www.fao.org/media/docs/worldfoodsituationlibraries/wfs-library/ffpi-data-2026-12.xlsx?sfvrsn=63809b16_135"
+    },
+    {
+      "name": "fao_food_price_indices_monthly_csv",
+      "download_url": "https://www.fao.org/media/docs/worldfoodsituationlibraries/wfs-library/food_price_indices_data.csv?sfvrsn=523ebd2a_86&download=true"
+    },
+    {
+      "name": "fao_food_price_indices_annual_excel",
+      "download_url": "https://www.fao.org/media/docs/worldfoodsituationlibraries/wfs-library/food_price_index_nominal_real.xlsx?sfvrsn=78b6121d_73"
+    }
+  ]
+}
