@@ -1,0 +1,9 @@
+{
+  "source": "World Bank Commodity Markets (Pink Sheet), CC BY 4.0",
+  "url": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx",
+  "extracted_at": "2026-12-23T22:29:35.167823+00:00",
+  "csv": "data\\worldbank\\prices.csv",
+  "rows": 2145,
+  "commodities": 15,
+  "latest_month": "2026-11"
+}

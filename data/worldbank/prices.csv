@@ -1,0 +1,2146 @@
+date,commodity,price,unit
+2015-01-01,"Wheat, US SRW",231.5,$/mt
+2015-01-01,"Wheat, US HRW",248.4,$/mt
+2015-01-01,Maize,174.7,$/mt
+2015-01-01,"Rice, Thai 5%",420,$/mt
+2015-01-01,Soybeans,433,$/mt
+2015-01-01,Soybean oil,797,$/mt
+2015-01-01,Sunflower oil,871,$/mt
+2015-01-01,Palm oil,720,$/mt
+2015-01-01,"Sugar, world",0.34,$/kg
+2015-01-01,"Crude oil, Brent",48.1,$/bbl
+2015-01-01,"Natural gas, Europe",9.25,$/mmbtu
+2015-01-01,"Liquefied natural gas, Japan",16.19,$/mmbtu
+2015-01-01,DAP,440.3,$/mt
+2015-01-01,Urea,305,$/mt
+2015-01-01,Gold,1251,$/troy oz
+2015-02-01,"Wheat, US SRW",219.8,$/mt
+2015-02-01,"Wheat, US HRW",237,$/mt
+2015-02-01,Maize,173.7,$/mt
+2015-02-01,"Rice, Thai 5%",420,$/mt
+2015-02-01,Soybeans,424,$/mt
+2015-02-01,Soybean oil,763,$/mt
+2015-02-01,Sunflower oil,825,$/mt
+2015-02-01,Palm oil,723,$/mt
+2015-02-01,"Sugar, world",0.32,$/kg
+2015-02-01,"Crude oil, Brent",57.9,$/bbl
+2015-02-01,"Natural gas, Europe",8.27,$/mmbtu
+2015-02-01,"Liquefied natural gas, Japan",14.2,$/mmbtu
+2015-02-01,DAP,444.1,$/mt
+2015-02-01,Urea,305,$/mt
+2015-02-01,Gold,1227,$/troy oz
+2015-03-01,"Wheat, US SRW",218.8,$/mt
+2015-03-01,"Wheat, US HRW",230.8,$/mt
+2015-03-01,Maize,174.2,$/mt
+2015-03-01,"Rice, Thai 5%",410,$/mt
+2015-03-01,Soybeans,410,$/mt
+2015-03-01,Soybean oil,750,$/mt
+2015-03-01,Sunflower oil,805,$/mt
+2015-03-01,Palm oil,699,$/mt
+2015-03-01,"Sugar, world",0.29,$/kg
+2015-03-01,"Crude oil, Brent",55.8,$/bbl
+2015-03-01,"Natural gas, Europe",8.27,$/mmbtu
+2015-03-01,"Liquefied natural gas, Japan",13.04,$/mmbtu
+2015-03-01,DAP,428.8,$/mt
+2015-03-01,Urea,295.5,$/mt
+2015-03-01,Gold,1179,$/troy oz
+2015-04-01,"Wheat, US SRW",209.7,$/mt
+2015-04-01,"Wheat, US HRW",223.4,$/mt
+2015-04-01,Maize,172.1,$/mt
+2015-04-01,"Rice, Thai 5%",399,$/mt
+2015-04-01,Soybeans,395,$/mt
+2015-04-01,Soybean oil,748,$/mt
+2015-04-01,Sunflower oil,834,$/mt
+2015-04-01,Palm oil,683,$/mt
+2015-04-01,"Sugar, world",0.29,$/kg
+2015-04-01,"Crude oil, Brent",59.4,$/bbl
+2015-04-01,"Natural gas, Europe",6.77,$/mmbtu
+2015-04-01,"Liquefied natural gas, Japan",10.94,$/mmbtu
+2015-04-01,DAP,409,$/mt
+2015-04-01,Urea,260,$/mt
+2015-04-01,Gold,1199,$/troy oz
+2015-05-01,"Wheat, US SRW",200.8,$/mt
+2015-05-01,"Wheat, US HRW",215.3,$/mt
+2015-05-01,Maize,166.3,$/mt
+2015-05-01,"Rice, Thai 5%",381,$/mt
+2015-05-01,Soybeans,388,$/mt
+2015-05-01,Soybean oil,785,$/mt
+2015-05-01,Sunflower oil,916,$/mt
+2015-05-01,Palm oil,697,$/mt
+2015-05-01,"Sugar, world",0.29,$/kg
+2015-05-01,"Crude oil, Brent",64.6,$/bbl
+2015-05-01,"Natural gas, Europe",6.68,$/mmbtu
+2015-05-01,"Liquefied natural gas, Japan",9.34,$/mmbtu
+2015-05-01,DAP,413.6,$/mt
+2015-05-01,Urea,265,$/mt
+2015-05-01,Gold,1199,$/troy oz
+2015-06-01,"Wheat, US SRW",205,$/mt
+2015-06-01,"Wheat, US HRW",209.8,$/mt
+2015-06-01,Maize,166.7,$/mt
+2015-06-01,"Rice, Thai 5%",376,$/mt
+2015-06-01,Soybeans,391,$/mt
+2015-06-01,Soybean oil,788,$/mt
+2015-06-01,Sunflower oil,928,$/mt
+2015-06-01,Palm oil,706,$/mt
+2015-06-01,"Sugar, world",0.27,$/kg
+2015-06-01,"Crude oil, Brent",62.3,$/bbl
+2015-06-01,"Natural gas, Europe",6.67,$/mmbtu
+2015-06-01,"Liquefied natural gas, Japan",9.19,$/mmbtu
+2015-06-01,DAP,421.4,$/mt
+2015-06-01,Urea,288.8,$/mt
+2015-06-01,Gold,1182,$/troy oz
+2015-07-01,"Wheat, US SRW",207.4,$/mt
+2015-07-01,"Wheat, US HRW",197.3,$/mt
+2015-07-01,Maize,179.6,$/mt
+2015-07-01,"Rice, Thai 5%",392,$/mt
+2015-07-01,Soybeans,406,$/mt
+2015-07-01,Soybean oil,752,$/mt
+2015-07-01,Sunflower oil,917,$/mt
+2015-07-01,Palm oil,680,$/mt
+2015-07-01,"Sugar, world",0.28,$/kg
+2015-07-01,"Crude oil, Brent",55.9,$/bbl
+2015-07-01,"Natural gas, Europe",6.69,$/mmbtu
+2015-07-01,"Liquefied natural gas, Japan",9.5,$/mmbtu
+2015-07-01,DAP,431.5,$/mt
+2015-07-01,Urea,283.8,$/mt
+2015-07-01,Gold,1128,$/troy oz
+2015-08-01,"Wheat, US SRW",187.9,$/mt
+2015-08-01,"Wheat, US HRW",179.7,$/mt
+2015-08-01,Maize,162.6,$/mt
+2015-08-01,"Rice, Thai 5%",373,$/mt
+2015-08-01,Soybeans,379,$/mt
+2015-08-01,Soybean oil,728,$/mt
+2015-08-01,Sunflower oil,895,$/mt
+2015-08-01,Palm oil,601,$/mt
+2015-08-01,"Sugar, world",0.25,$/kg
+2015-08-01,"Crude oil, Brent",47,$/bbl
+2015-08-01,"Natural gas, Europe",6.35,$/mmbtu
+2015-08-01,"Liquefied natural gas, Japan",9.82,$/mmbtu
+2015-08-01,DAP,434.6,$/mt
+2015-08-01,Urea,274.6,$/mt
+2015-08-01,Gold,1118,$/troy oz
+2015-09-01,"Wheat, US SRW",194,$/mt
+2015-09-01,"Wheat, US HRW",172.7,$/mt
+2015-09-01,Maize,165.6,$/mt
+2015-09-01,"Rice, Thai 5%",357,$/mt
+2015-09-01,Soybeans,367,$/mt
+2015-09-01,Soybean oil,720,$/mt
+2015-09-01,Sunflower oil,897,$/mt
+2015-09-01,Palm oil,600,$/mt
+2015-09-01,"Sugar, world",0.26,$/kg
+2015-09-01,"Crude oil, Brent",47.2,$/bbl
+2015-09-01,"Natural gas, Europe",6.28,$/mmbtu
+2015-09-01,"Liquefied natural gas, Japan",10.31,$/mmbtu
+2015-09-01,DAP,428,$/mt
+2015-09-01,Urea,279.4,$/mt
+2015-09-01,Gold,1125,$/troy oz
+2015-10-01,"Wheat, US SRW",206.3,$/mt
+2015-10-01,"Wheat, US HRW",172.7,$/mt
+2015-10-01,Maize,171.4,$/mt
+2015-10-01,"Rice, Thai 5%",373,$/mt
+2015-10-01,Soybeans,376,$/mt
+2015-10-01,Soybean oil,743,$/mt
+2015-10-01,Sunflower oil,962,$/mt
+2015-10-01,Palm oil,637,$/mt
+2015-10-01,"Sugar, world",0.31,$/kg
+2015-10-01,"Crude oil, Brent",48.1,$/bbl
+2015-10-01,"Natural gas, Europe",6.03,$/mmbtu
+2015-10-01,"Liquefied natural gas, Japan",10.11,$/mmbtu
+2015-10-01,DAP,423.8,$/mt
+2015-10-01,Urea,250.6,$/mt
+2015-10-01,Gold,1159,$/troy oz
+2015-11-01,"Wheat, US SRW",203.4,$/mt
+2015-11-01,"Wheat, US HRW",177.1,$/mt
+2015-11-01,Maize,166.2,$/mt
+2015-11-01,"Rice, Thai 5%",368,$/mt
+2015-11-01,Soybeans,368,$/mt
+2015-11-01,Soybean oil,727,$/mt
+2015-11-01,Sunflower oil,915,$/mt
+2015-11-01,Palm oil,608,$/mt
+2015-11-01,"Sugar, world",0.32,$/kg
+2015-11-01,"Crude oil, Brent",44.4,$/bbl
+2015-11-01,"Natural gas, Europe",5.5,$/mmbtu
+2015-11-01,"Liquefied natural gas, Japan",9.52,$/mmbtu
+2015-11-01,DAP,383.9,$/mt
+2015-11-01,Urea,263.6,$/mt
+2015-11-01,Gold,1086,$/troy oz
+2015-12-01,"Wheat, US SRW",192,$/mt
+2015-12-01,"Wheat, US HRW",189.2,$/mt
+2015-12-01,Maize,163.9,$/mt
+2015-12-01,"Rice, Thai 5%",363,$/mt
+2015-12-01,Soybeans,368,$/mt
+2015-12-01,Soybean oil,766,$/mt
+2015-12-01,Sunflower oil,898,$/mt
+2015-12-01,Palm oil,607,$/mt
+2015-12-01,"Sugar, world",0.32,$/kg
+2015-12-01,"Crude oil, Brent",37.7,$/bbl
+2015-12-01,"Natural gas, Europe",5.09,$/mmbtu
+2015-12-01,"Liquefied natural gas, Japan",9.08,$/mmbtu
+2015-12-01,DAP,340.6,$/mt
+2015-12-01,Urea,264,$/mt
+2015-12-01,Gold,1076,$/troy oz
+2016-01-01,"Wheat, US SRW",191.7,$/mt
+2016-01-01,"Wheat, US HRW",193.3,$/mt
+2016-01-01,Maize,161,$/mt
+2016-01-01,"Rice, Thai 5%",369,$/mt
+2016-01-01,Soybeans,373,$/mt
+2016-01-01,Soybean oil,736,$/mt
+2016-01-01,Sunflower oil,885,$/mt
+2016-01-01,Palm oil,612,$/mt
+2016-01-01,"Sugar, world",0.31,$/kg
+2016-01-01,"Crude oil, Brent",30.8,$/bbl
+2016-01-01,"Natural gas, Europe",4.4,$/mmbtu
+2016-01-01,"Liquefied natural gas, Japan",8.4,$/mmbtu
+2016-01-01,DAP,327.1,$/mt
+2016-01-01,Urea,233.9,$/mt
+2016-01-01,Gold,1098,$/troy oz
+2016-02-01,"Wheat, US SRW",188.4,$/mt
+2016-02-01,"Wheat, US HRW",187,$/mt
+2016-02-01,Maize,159.7,$/mt
+2016-02-01,"Rice, Thai 5%",384,$/mt
+2016-02-01,Soybeans,374,$/mt
+2016-02-01,Soybean oil,767,$/mt
+2016-02-01,Sunflower oil,898,$/mt
+2016-02-01,Palm oil,679,$/mt
+2016-02-01,"Sugar, world",0.29,$/kg
+2016-02-01,"Crude oil, Brent",33.2,$/bbl
+2016-02-01,"Natural gas, Europe",3.97,$/mmbtu
+2016-02-01,"Liquefied natural gas, Japan",8.56,$/mmbtu
+2016-02-01,DAP,326,$/mt
+2016-02-01,Urea,191.9,$/mt
+2016-02-01,Gold,1200,$/troy oz
+2016-03-01,"Wheat, US SRW",189.7,$/mt
+2016-03-01,"Wheat, US HRW",191.1,$/mt
+2016-03-01,Maize,159.1,$/mt
+2016-03-01,"Rice, Thai 5%",384,$/mt
+2016-03-01,Soybeans,381,$/mt
+2016-03-01,Soybean oil,766,$/mt
+2016-03-01,Sunflower oil,859,$/mt
+2016-03-01,Palm oil,716,$/mt
+2016-03-01,"Sugar, world",0.34,$/kg
+2016-03-01,"Crude oil, Brent",39.1,$/bbl
+2016-03-01,"Natural gas, Europe",3.91,$/mmbtu
+2016-03-01,"Liquefied natural gas, Japan",7.74,$/mmbtu
+2016-03-01,DAP,338.1,$/mt
+2016-03-01,Urea,201.8,$/mt
+2016-03-01,Gold,1245,$/troy oz
+2016-04-01,"Wheat, US SRW",192.8,$/mt
+2016-04-01,"Wheat, US HRW",187.4,$/mt
+2016-04-01,Maize,164.4,$/mt
+2016-04-01,"Rice, Thai 5%",395,$/mt
+2016-04-01,Soybeans,395,$/mt
+2016-04-01,Soybean oil,794,$/mt
+2016-04-01,Sunflower oil,876,$/mt
+2016-04-01,Palm oil,775,$/mt
+2016-04-01,"Sugar, world",0.34,$/kg
+2016-04-01,"Crude oil, Brent",42.3,$/bbl
+2016-04-01,"Natural gas, Europe",3.97,$/mmbtu
+2016-04-01,"Liquefied natural gas, Japan",6.82,$/mmbtu
+2016-04-01,DAP,330.5,$/mt
+2016-04-01,Urea,196.3,$/mt
+2016-04-01,Gold,1242,$/troy oz
+2016-05-01,"Wheat, US SRW",189.9,$/mt
+2016-05-01,"Wheat, US HRW",172,$/mt
+2016-05-01,Maize,169,$/mt
+2016-05-01,"Rice, Thai 5%",433,$/mt
+2016-05-01,Soybeans,423,$/mt
+2016-05-01,Soybean oil,796,$/mt
+2016-05-01,Sunflower oil,881,$/mt
+2016-05-01,Palm oil,753,$/mt
+2016-05-01,"Sugar, world",0.38,$/kg
+2016-05-01,"Crude oil, Brent",47.1,$/bbl
+2016-05-01,"Natural gas, Europe",4.33,$/mmbtu
+2016-05-01,"Liquefied natural gas, Japan",6.27,$/mmbtu
+2016-05-01,DAP,313.5,$/mt
+2016-05-01,Urea,198.4,$/mt
+2016-05-01,Gold,1261,$/troy oz
+2016-06-01,"Wheat, US SRW",187,$/mt
+2016-06-01,"Wheat, US HRW",173.1,$/mt
+2016-06-01,Maize,179.9,$/mt
+2016-06-01,"Rice, Thai 5%",441,$/mt
+2016-06-01,Soybeans,457,$/mt
+2016-06-01,Soybean oil,800,$/mt
+2016-06-01,Sunflower oil,860,$/mt
+2016-06-01,Palm oil,718,$/mt
+2016-06-01,"Sugar, world",0.43,$/kg
+2016-06-01,"Crude oil, Brent",48.5,$/bbl
+2016-06-01,"Natural gas, Europe",4.76,$/mmbtu
+2016-06-01,"Liquefied natural gas, Japan",6.4,$/mmbtu
+2016-06-01,DAP,306.6,$/mt
+2016-06-01,Urea,142.6,$/mt
+2016-06-01,Gold,1276,$/troy oz
+2016-07-01,"Wheat, US SRW",166.5,$/mt
+2016-07-01,"Wheat, US HRW",151.8,$/mt
+2016-07-01,Maize,161.8,$/mt
+2016-07-01,"Rice, Thai 5%",442,$/mt
+2016-07-01,Soybeans,431,$/mt
+2016-07-01,Soybean oil,797,$/mt
+2016-07-01,Sunflower oil,833,$/mt
+2016-07-01,Palm oil,678,$/mt
+2016-07-01,"Sugar, world",0.43,$/kg
+2016-07-01,"Crude oil, Brent",45.1,$/bbl
+2016-07-01,"Natural gas, Europe",4.67,$/mmbtu
+2016-07-01,"Liquefied natural gas, Japan",6.76,$/mmbtu
+2016-07-01,DAP,305.2,$/mt
+2016-07-01,Urea,181,$/mt
+2016-07-01,Gold,1337,$/troy oz
+2016-08-01,"Wheat, US SRW",159.3,$/mt
+2016-08-01,"Wheat, US HRW",149.2,$/mt
+2016-08-01,Maize,150.2,$/mt
+2016-08-01,"Rice, Thai 5%",415,$/mt
+2016-08-01,Soybeans,412,$/mt
+2016-08-01,Soybean oil,824,$/mt
+2016-08-01,Sunflower oil,830,$/mt
+2016-08-01,Palm oil,771,$/mt
+2016-08-01,"Sugar, world",0.44,$/kg
+2016-08-01,"Crude oil, Brent",46.1,$/bbl
+2016-08-01,"Natural gas, Europe",4.05,$/mmbtu
+2016-08-01,"Liquefied natural gas, Japan",7.14,$/mmbtu
+2016-08-01,DAP,318.1,$/mt
+2016-08-01,Urea,186.3,$/mt
+2016-08-01,Gold,1340,$/troy oz
+2016-09-01,"Wheat, US SRW",157.6,$/mt
+2016-09-01,"Wheat, US HRW",150.6,$/mt
+2016-09-01,Maize,148.4,$/mt
+2016-09-01,"Rice, Thai 5%",384,$/mt
+2016-09-01,Soybeans,404,$/mt
+2016-09-01,Soybean oil,837,$/mt
+2016-09-01,Sunflower oil,866,$/mt
+2016-09-01,Palm oil,798,$/mt
+2016-09-01,"Sugar, world",0.47,$/kg
+2016-09-01,"Crude oil, Brent",46.2,$/bbl
+2016-09-01,"Natural gas, Europe",4.25,$/mmbtu
+2016-09-01,"Liquefied natural gas, Japan",7.54,$/mmbtu
+2016-09-01,DAP,320,$/mt
+2016-09-01,Urea,187.3,$/mt
+2016-09-01,Gold,1327,$/troy oz
+2016-10-01,"Wheat, US SRW",164.4,$/mt
+2016-10-01,"Wheat, US HRW",151.8,$/mt
+2016-10-01,Maize,152.3,$/mt
+2016-10-01,"Rice, Thai 5%",369,$/mt
+2016-10-01,Soybeans,402,$/mt
+2016-10-01,Soybean oil,861,$/mt
+2016-10-01,Sunflower oil,873,$/mt
+2016-10-01,Palm oil,750,$/mt
+2016-10-01,"Sugar, world",0.49,$/kg
+2016-10-01,"Crude oil, Brent",49.7,$/bbl
+2016-10-01,"Natural gas, Europe",5.34,$/mmbtu
+2016-10-01,"Liquefied natural gas, Japan",7.65,$/mmbtu
+2016-10-01,DAP,310,$/mt
+2016-10-01,Urea,187.5,$/mt
+2016-10-01,Gold,1267,$/troy oz
+2016-11-01,"Wheat, US SRW",167.3,$/mt
+2016-11-01,"Wheat, US HRW",150.6,$/mt
+2016-11-01,Maize,151.8,$/mt
+2016-11-01,"Rice, Thai 5%",365,$/mt
+2016-11-01,Soybeans,398,$/mt
+2016-11-01,Soybean oil,885,$/mt
+2016-11-01,Sunflower oil,873,$/mt
+2016-11-01,Palm oil,767,$/mt
+2016-11-01,"Sugar, world",0.45,$/kg
+2016-11-01,"Crude oil, Brent",46.4,$/bbl
+2016-11-01,"Natural gas, Europe",5.69,$/mmbtu
+2016-11-01,"Liquefied natural gas, Japan",7.59,$/mmbtu
+2016-11-01,DAP,298,$/mt
+2016-11-01,Urea,205,$/mt
+2016-11-01,Gold,1238,$/troy oz
+2016-12-01,"Wheat, US SRW",161.2,$/mt
+2016-12-01,"Wheat, US HRW",141.8,$/mt
+2016-12-01,Maize,152.4,$/mt
+2016-12-01,"Rice, Thai 5%",373,$/mt
+2016-12-01,Soybeans,416,$/mt
+2016-12-01,Soybean oil,917,$/mt
+2016-12-01,Sunflower oil,873,$/mt
+2016-12-01,Palm oil,811,$/mt
+2016-12-01,"Sugar, world",0.41,$/kg
+2016-12-01,"Crude oil, Brent",54.1,$/bbl
+2016-12-01,"Natural gas, Europe",5.42,$/mmbtu
+2016-12-01,"Liquefied natural gas, Japan",7.59,$/mmbtu
+2016-12-01,DAP,296.6,$/mt
+2016-12-01,Urea,217.8,$/mt
+2016-12-01,Gold,1157,$/troy oz
+2017-01-01,"Wheat, US SRW",173.6,$/mt
+2017-01-01,"Wheat, US HRW",153.2,$/mt
+2017-01-01,Maize,160,$/mt
+2017-01-01,"Rice, Thai 5%",377,$/mt
+2017-01-01,Soybeans,412,$/mt
+2017-01-01,Soybean oil,877,$/mt
+2017-01-01,Sunflower oil,873,$/mt
+2017-01-01,Palm oil,825,$/mt
+2017-01-01,"Sugar, world",0.45,$/kg
+2017-01-01,"Crude oil, Brent",54.9,$/bbl
+2017-01-01,"Natural gas, Europe",6.14,$/mmbtu
+2017-01-01,"Liquefied natural gas, Japan",8.04,$/mmbtu
+2017-01-01,DAP,308,$/mt
+2017-01-01,Urea,233.8,$/mt
+2017-01-01,Gold,1192,$/troy oz
+2017-02-01,"Wheat, US SRW",181,$/mt
+2017-02-01,"Wheat, US HRW",155.1,$/mt
+2017-02-01,Maize,162.9,$/mt
+2017-02-01,"Rice, Thai 5%",367,$/mt
+2017-02-01,Soybeans,395,$/mt
+2017-02-01,Soybean oil,840,$/mt
+2017-02-01,Sunflower oil,873,$/mt
+2017-02-01,Palm oil,809,$/mt
+2017-02-01,"Sugar, world",0.45,$/kg
+2017-02-01,"Crude oil, Brent",55.5,$/bbl
+2017-02-01,"Natural gas, Europe",6.05,$/mmbtu
+2017-02-01,"Liquefied natural gas, Japan",8.41,$/mmbtu
+2017-02-01,DAP,326,$/mt
+2017-02-01,Urea,191.9,$/mt
+2017-02-01,Gold,1234,$/troy oz
+2017-03-01,"Wheat, US SRW",176.5,$/mt
+2017-03-01,"Wheat, US HRW",154.3,$/mt
+2017-03-01,Maize,159,$/mt
+2017-03-01,"Rice, Thai 5%",370,$/mt
+2017-03-01,Soybeans,384,$/mt
+2017-03-01,Soybean oil,815,$/mt
+2017-03-01,Sunflower oil,835,$/mt
+2017-03-01,Palm oil,779,$/mt
+2017-03-01,"Sugar, world",0.4,$/kg
+2017-03-01,"Crude oil, Brent",52,$/bbl
+2017-03-01,"Natural gas, Europe",5,$/mmbtu
+2017-03-01,"Liquefied natural gas, Japan",8.25,$/mmbtu
+2017-03-01,DAP,325.6,$/mt
+2017-03-01,Urea,223.5,$/mt
+2017-03-01,Gold,1231,$/troy oz
+2017-04-01,"Wheat, US SRW",172.2,$/mt
+2017-04-01,"Wheat, US HRW",166.1,$/mt
+2017-04-01,Maize,156.4,$/mt
+2017-04-01,"Rice, Thai 5%",380,$/mt
+2017-04-01,Soybeans,387,$/mt
+2017-04-01,Soybean oil,794,$/mt
+2017-04-01,Sunflower oil,798,$/mt
+2017-04-01,Palm oil,752,$/mt
+2017-04-01,"Sugar, world",0.36,$/kg
+2017-04-01,"Crude oil, Brent",53,$/bbl
+2017-04-01,"Natural gas, Europe",5.01,$/mmbtu
+2017-04-01,"Liquefied natural gas, Japan",8.76,$/mmbtu
+2017-04-01,DAP,313.1,$/mt
+2017-04-01,Urea,207.9,$/mt
+2017-04-01,Gold,1267,$/troy oz
+2017-05-01,"Wheat, US SRW",175,$/mt
+2017-05-01,"Wheat, US HRW",180.4,$/mt
+2017-05-01,Maize,158.6,$/mt
+2017-05-01,"Rice, Thai 5%",421,$/mt
+2017-05-01,Soybeans,390,$/mt
+2017-05-01,Soybean oil,825,$/mt
+2017-05-01,Sunflower oil,795,$/mt
+2017-05-01,Palm oil,763,$/mt
+2017-05-01,"Sugar, world",0.35,$/kg
+2017-05-01,"Crude oil, Brent",50.9,$/bbl
+2017-05-01,"Natural gas, Europe",5.06,$/mmbtu
+2017-05-01,"Liquefied natural gas, Japan",9.1,$/mmbtu
+2017-05-01,DAP,309.3,$/mt
+2017-05-01,Urea,178.8,$/mt
+2017-05-01,Gold,1246,$/troy oz
+2017-06-01,"Wheat, US SRW",183.4,$/mt
+2017-06-01,"Wheat, US HRW",189.6,$/mt
+2017-06-01,Maize,157.9,$/mt
+2017-06-01,"Rice, Thai 5%",458,$/mt
+2017-06-01,Soybeans,379,$/mt
+2017-06-01,Soybean oil,833,$/mt
+2017-06-01,Sunflower oil,794,$/mt
+2017-06-01,Palm oil,735,$/mt
+2017-06-01,"Sugar, world",0.31,$/kg
+2017-06-01,"Crude oil, Brent",46.9,$/bbl
+2017-06-01,"Natural gas, Europe",4.89,$/mmbtu
+2017-06-01,"Liquefied natural gas, Japan",8.88,$/mmbtu
+2017-06-01,DAP,310.3,$/mt
+2017-06-01,Urea,191,$/mt
+2017-06-01,Gold,1260,$/troy oz
+2017-07-01,"Wheat, US SRW",201.8,$/mt
+2017-07-01,"Wheat, US HRW",202.5,$/mt
+2017-07-01,Maize,157.5,$/mt
+2017-07-01,"Rice, Thai 5%",417,$/mt
+2017-07-01,Soybeans,410,$/mt
+2017-07-01,Soybean oil,836,$/mt
+2017-07-01,Sunflower oil,793,$/mt
+2017-07-01,Palm oil,720,$/mt
+2017-07-01,"Sugar, world",0.32,$/kg
+2017-07-01,"Crude oil, Brent",48.7,$/bbl
+2017-07-01,"Natural gas, Europe",5,$/mmbtu
+2017-07-01,"Liquefied natural gas, Japan",8.86,$/mmbtu
+2017-07-01,DAP,313.8,$/mt
+2017-07-01,Urea,181,$/mt
+2017-07-01,Gold,1237,$/troy oz
+2017-08-01,"Wheat, US SRW",172.7,$/mt
+2017-08-01,"Wheat, US HRW",171.2,$/mt
+2017-08-01,Maize,148.5,$/mt
+2017-08-01,"Rice, Thai 5%",393,$/mt
+2017-08-01,Soybeans,393,$/mt
+2017-08-01,Soybean oil,862,$/mt
+2017-08-01,Sunflower oil,816,$/mt
+2017-08-01,Palm oil,718,$/mt
+2017-08-01,"Sugar, world",0.32,$/kg
+2017-08-01,"Crude oil, Brent",51.4,$/bbl
+2017-08-01,"Natural gas, Europe",5.48,$/mmbtu
+2017-08-01,"Liquefied natural gas, Japan",8.92,$/mmbtu
+2017-08-01,DAP,320.8,$/mt
+2017-08-01,Urea,192.6,$/mt
+2017-08-01,Gold,1283,$/troy oz
+2017-09-01,"Wheat, US SRW",176.9,$/mt
+2017-09-01,"Wheat, US HRW",178.6,$/mt
+2017-09-01,Maize,147.3,$/mt
+2017-09-01,"Rice, Thai 5%",402,$/mt
+2017-09-01,Soybeans,394,$/mt
+2017-09-01,Soybean oil,889,$/mt
+2017-09-01,Sunflower oil,822,$/mt
+2017-09-01,Palm oil,754,$/mt
+2017-09-01,"Sugar, world",0.32,$/kg
+2017-09-01,"Crude oil, Brent",55.2,$/bbl
+2017-09-01,"Natural gas, Europe",5.96,$/mmbtu
+2017-09-01,"Liquefied natural gas, Japan",8.64,$/mmbtu
+2017-09-01,DAP,325.9,$/mt
+2017-09-01,Urea,219,$/mt
+2017-09-01,Gold,1314,$/troy oz
+2017-10-01,"Wheat, US SRW",177,$/mt
+2017-10-01,"Wheat, US HRW",175.6,$/mt
+2017-10-01,Maize,148.6,$/mt
+2017-10-01,"Rice, Thai 5%",394,$/mt
+2017-10-01,Soybeans,397,$/mt
+2017-10-01,Soybean oil,881,$/mt
+2017-10-01,Sunflower oil,805,$/mt
+2017-10-01,Palm oil,747,$/mt
+2017-10-01,"Sugar, world",0.32,$/kg
+2017-10-01,"Crude oil, Brent",57.6,$/bbl
+2017-10-01,"Natural gas, Europe",6.18,$/mmbtu
+2017-10-01,"Liquefied natural gas, Japan",8.31,$/mmbtu
+2017-10-01,DAP,322.4,$/mt
+2017-10-01,Urea,252.5,$/mt
+2017-10-01,Gold,1280,$/troy oz
+2017-11-01,"Wheat, US SRW",175.7,$/mt
+2017-11-01,"Wheat, US HRW",179.7,$/mt
+2017-11-01,Maize,148.7,$/mt
+2017-11-01,"Rice, Thai 5%",402,$/mt
+2017-11-01,Soybeans,394,$/mt
+2017-11-01,Soybean oil,887,$/mt
+2017-11-01,Sunflower oil,810,$/mt
+2017-11-01,Palm oil,729,$/mt
+2017-11-01,"Sugar, world",0.33,$/kg
+2017-11-01,"Crude oil, Brent",62.6,$/bbl
+2017-11-01,"Natural gas, Europe",6.69,$/mmbtu
+2017-11-01,"Liquefied natural gas, Japan",8.45,$/mmbtu
+2017-11-01,DAP,344,$/mt
+2017-11-01,Urea,280,$/mt
+2017-11-01,Gold,1282,$/troy oz
+2017-12-01,"Wheat, US SRW",172.5,$/mt
+2017-12-01,"Wheat, US HRW",184.1,$/mt
+2017-12-01,Maize,149,$/mt
+2017-12-01,"Rice, Thai 5%",406,$/mt
+2017-12-01,Soybeans,387,$/mt
+2017-12-01,Soybean oil,867,$/mt
+2017-12-01,Sunflower oil,801,$/mt
+2017-12-01,Palm oil,679,$/mt
+2017-12-01,"Sugar, world",0.32,$/kg
+2017-12-01,"Crude oil, Brent",64.2,$/bbl
+2017-12-01,"Natural gas, Europe",7.14,$/mmbtu
+2017-12-01,"Liquefied natural gas, Japan",8.65,$/mmbtu
+2017-12-01,DAP,357.3,$/mt
+2017-12-01,Urea,214.6,$/mt
+2017-12-01,Gold,1264,$/troy oz
+2018-01-01,"Wheat, US SRW",178.3,$/mt
+2018-01-01,"Wheat, US HRW",192.2,$/mt
+2018-01-01,Maize,155.8,$/mt
+2018-01-01,"Rice, Thai 5%",442,$/mt
+2018-01-01,Soybeans,390,$/mt
+2018-01-01,Soybean oil,871,$/mt
+2018-01-01,Sunflower oil,799,$/mt
+2018-01-01,Palm oil,703,$/mt
+2018-01-01,"Sugar, world",0.31,$/kg
+2018-01-01,"Crude oil, Brent",69,$/bbl
+2018-01-01,"Natural gas, Europe",6.66,$/mmbtu
+2018-01-01,"Liquefied natural gas, Japan",9.34,$/mmbtu
+2018-01-01,DAP,360.4,$/mt
+2018-01-01,Urea,219.6,$/mt
+2018-01-01,Gold,1331,$/troy oz
+2018-02-01,"Wheat, US SRW",190.6,$/mt
+2018-02-01,"Wheat, US HRW",192.2,$/mt
+2018-02-01,Maize,163.4,$/mt
+2018-02-01,"Rice, Thai 5%",425,$/mt
+2018-02-01,Soybeans,416,$/mt
+2018-02-01,Soybean oil,844,$/mt
+2018-02-01,Sunflower oil,806,$/mt
+2018-02-01,Palm oil,709,$/mt
+2018-02-01,"Sugar, world",0.3,$/kg
+2018-02-01,"Crude oil, Brent",65.4,$/bbl
+2018-02-01,"Natural gas, Europe",6.72,$/mmbtu
+2018-02-01,"Liquefied natural gas, Japan",9.83,$/mmbtu
+2018-02-01,DAP,370,$/mt
+2018-02-01,Urea,232.5,$/mt
+2018-02-01,Gold,1331,$/troy oz
+2018-03-01,"Wheat, US SRW",198.9,$/mt
+2018-03-01,"Wheat, US HRW",192.2,$/mt
+2018-03-01,Maize,172,$/mt
+2018-03-01,"Rice, Thai 5%",430,$/mt
+2018-03-01,Soybeans,430,$/mt
+2018-03-01,Soybean oil,837,$/mt
+2018-03-01,Sunflower oil,801,$/mt
+2018-03-01,Palm oil,706,$/mt
+2018-03-01,"Sugar, world",0.28,$/kg
+2018-03-01,"Crude oil, Brent",66.5,$/bbl
+2018-03-01,"Natural gas, Europe",6.7,$/mmbtu
+2018-03-01,"Liquefied natural gas, Japan",10.11,$/mmbtu
+2018-03-01,DAP,378,$/mt
+2018-03-01,Urea,232.5,$/mt
+2018-03-01,Gold,1325,$/troy oz
+2018-04-01,"Wheat, US SRW",198.8,$/mt
+2018-04-01,"Wheat, US HRW",213.8,$/mt
+2018-04-01,Maize,175.6,$/mt
+2018-04-01,"Rice, Thai 5%",451,$/mt
+2018-04-01,Soybeans,439,$/mt
+2018-04-01,Soybean oil,832,$/mt
+2018-04-01,Sunflower oil,799,$/mt
+2018-04-01,Palm oil,701,$/mt
+2018-04-01,"Sugar, world",0.27,$/kg
+2018-04-01,"Crude oil, Brent",71.6,$/bbl
+2018-04-01,"Natural gas, Europe",6.93,$/mmbtu
+2018-04-01,"Liquefied natural gas, Japan",10.09,$/mmbtu
+2018-04-01,DAP,384.8,$/mt
+2018-04-01,Urea,230.6,$/mt
+2018-04-01,Gold,1335,$/troy oz
+2018-05-01,"Wheat, US SRW",209.9,$/mt
+2018-05-01,"Wheat, US HRW",213.8,$/mt
+2018-05-01,Maize,179.1,$/mt
+2018-05-01,"Rice, Thai 5%",451,$/mt
+2018-05-01,Soybeans,430,$/mt
+2018-05-01,Soybean oil,793,$/mt
+2018-05-01,Sunflower oil,801,$/mt
+2018-05-01,Palm oil,687,$/mt
+2018-05-01,"Sugar, world",0.27,$/kg
+2018-05-01,"Crude oil, Brent",76.7,$/bbl
+2018-05-01,"Natural gas, Europe",7.49,$/mmbtu
+2018-05-01,"Liquefied natural gas, Japan",10.25,$/mmbtu
+2018-05-01,DAP,384.4,$/mt
+2018-05-01,Urea,221.9,$/mt
+2018-05-01,Gold,1303,$/troy oz
+2018-06-01,"Wheat, US SRW",206,$/mt
+2018-06-01,"Wheat, US HRW",219.4,$/mt
+2018-06-01,Maize,165.1,$/mt
+2018-06-01,"Rice, Thai 5%",427,$/mt
+2018-06-01,Soybeans,394,$/mt
+2018-06-01,Soybean oil,789,$/mt
+2018-06-01,Sunflower oil,775,$/mt
+2018-06-01,Palm oil,657,$/mt
+2018-06-01,"Sugar, world",0.28,$/kg
+2018-06-01,"Crude oil, Brent",75.2,$/bbl
+2018-06-01,"Natural gas, Europe",7.45,$/mmbtu
+2018-06-01,"Liquefied natural gas, Japan",10.44,$/mmbtu
+2018-06-01,DAP,391.6,$/mt
+2018-06-01,Urea,224,$/mt
+2018-06-01,Gold,1282,$/troy oz
+2018-07-01,"Wheat, US SRW",206.9,$/mt
+2018-07-01,"Wheat, US HRW",218.3,$/mt
+2018-07-01,Maize,156.5,$/mt
+2018-07-01,"Rice, Thai 5%",398,$/mt
+2018-07-01,Soybeans,377,$/mt
+2018-07-01,Soybean oil,780,$/mt
+2018-07-01,Sunflower oil,780,$/mt
+2018-07-01,Palm oil,616,$/mt
+2018-07-01,"Sugar, world",0.26,$/kg
+2018-07-01,"Crude oil, Brent",74.4,$/bbl
+2018-07-01,"Natural gas, Europe",7.6,$/mmbtu
+2018-07-01,"Liquefied natural gas, Japan",10.44,$/mmbtu
+2018-07-01,DAP,400.8,$/mt
+2018-07-01,Urea,252.5,$/mt
+2018-07-01,Gold,1238,$/troy oz
+2018-08-01,"Wheat, US SRW",217.4,$/mt
+2018-08-01,"Wheat, US HRW",236.6,$/mt
+2018-08-01,Maize,162.4,$/mt
+2018-08-01,"Rice, Thai 5%",405,$/mt
+2018-08-01,Soybeans,377,$/mt
+2018-08-01,Soybean oil,762,$/mt
+2018-08-01,Sunflower oil,763,$/mt
+2018-08-01,Palm oil,615,$/mt
+2018-08-01,"Sugar, world",0.24,$/kg
+2018-08-01,"Crude oil, Brent",73.1,$/bbl
+2018-08-01,"Natural gas, Europe",8.08,$/mmbtu
+2018-08-01,"Liquefied natural gas, Japan",10.88,$/mmbtu
+2018-08-01,DAP,409,$/mt
+2018-08-01,Urea,260,$/mt
+2018-08-01,Gold,1202,$/troy oz
+2018-09-01,"Wheat, US SRW",202,$/mt
+2018-09-01,"Wheat, US HRW",212.4,$/mt
+2018-09-01,Maize,154.8,$/mt
+2018-09-01,"Rice, Thai 5%",405,$/mt
+2018-09-01,Soybeans,357,$/mt
+2018-09-01,Soybean oil,754,$/mt
+2018-09-01,Sunflower oil,734,$/mt
+2018-09-01,Palm oil,605,$/mt
+2018-09-01,"Sugar, world",0.25,$/kg
+2018-09-01,"Crude oil, Brent",78.9,$/bbl
+2018-09-01,"Natural gas, Europe",9.52,$/mmbtu
+2018-09-01,"Liquefied natural gas, Japan",11.3,$/mmbtu
+2018-09-01,DAP,421.6,$/mt
+2018-09-01,Urea,267.5,$/mt
+2018-09-01,Gold,1198,$/troy oz
+2018-10-01,"Wheat, US SRW",209.1,$/mt
+2018-10-01,"Wheat, US HRW",213.5,$/mt
+2018-10-01,Maize,160.3,$/mt
+2018-10-01,"Rice, Thai 5%",409,$/mt
+2018-10-01,Soybeans,368,$/mt
+2018-10-01,Soybean oil,752,$/mt
+2018-10-01,Sunflower oil,718,$/mt
+2018-10-01,Palm oil,590,$/mt
+2018-10-01,"Sugar, world",0.29,$/kg
+2018-10-01,"Crude oil, Brent",80.5,$/bbl
+2018-10-01,"Natural gas, Europe",8.79,$/mmbtu
+2018-10-01,"Liquefied natural gas, Japan",11.66,$/mmbtu
+2018-10-01,DAP,420.8,$/mt
+2018-10-01,Urea,270,$/mt
+2018-10-01,Gold,1215,$/troy oz
+2018-11-01,"Wheat, US SRW",210.8,$/mt
+2018-11-01,"Wheat, US HRW",203.6,$/mt
+2018-11-01,Maize,160.7,$/mt
+2018-11-01,"Rice, Thai 5%",401,$/mt
+2018-11-01,Soybeans,374,$/mt
+2018-11-01,Soybean oil,729,$/mt
+2018-11-01,Sunflower oil,706,$/mt
+2018-11-01,Palm oil,539,$/mt
+2018-11-01,"Sugar, world",0.28,$/kg
+2018-11-01,"Crude oil, Brent",65.2,$/bbl
+2018-11-01,"Natural gas, Europe",8.27,$/mmbtu
+2018-11-01,"Liquefied natural gas, Japan",11.7,$/mmbtu
+2018-11-01,DAP,410.2,$/mt
+2018-11-01,Urea,305.6,$/mt
+2018-11-01,Gold,1221,$/troy oz
+2018-12-01,"Wheat, US SRW",217.8,$/mt
+2018-12-01,"Wheat, US HRW",211.3,$/mt
+2018-12-01,Maize,167.4,$/mt
+2018-12-01,"Rice, Thai 5%",404,$/mt
+2018-12-01,Soybeans,381,$/mt
+2018-12-01,Soybean oil,728,$/mt
+2018-12-01,Sunflower oil,703,$/mt
+2018-12-01,Palm oil,535,$/mt
+2018-12-01,"Sugar, world",0.28,$/kg
+2018-12-01,"Crude oil, Brent",56.5,$/bbl
+2018-12-01,"Natural gas, Europe",7.98,$/mmbtu
+2018-12-01,"Liquefied natural gas, Japan",12,$/mmbtu
+2018-12-01,DAP,389.7,$/mt
+2018-12-01,Urea,276.7,$/mt
+2018-12-01,Gold,1250,$/troy oz
+2019-01-01,"Wheat, US SRW",220.2,$/mt
+2019-01-01,"Wheat, US HRW",209.8,$/mt
+2019-01-01,Maize,166.7,$/mt
+2019-01-01,"Rice, Thai 5%",410,$/mt
+2019-01-01,Soybeans,382,$/mt
+2019-01-01,Soybean oil,748,$/mt
+2019-01-01,Sunflower oil,688,$/mt
+2019-01-01,Palm oil,585,$/mt
+2019-01-01,"Sugar, world",0.28,$/kg
+2019-01-01,"Crude oil, Brent",59.3,$/bbl
+2019-01-01,"Natural gas, Europe",7.26,$/mmbtu
+2019-01-01,"Liquefied natural gas, Japan",12.01,$/mmbtu
+2019-01-01,DAP,382.1,$/mt
+2019-01-01,Urea,260,$/mt
+2019-01-01,Gold,1292,$/troy oz
+2019-02-01,"Wheat, US SRW",217.2,$/mt
+2019-02-01,"Wheat, US HRW",219,$/mt
+2019-02-01,Maize,169.5,$/mt
+2019-02-01,"Rice, Thai 5%",408,$/mt
+2019-02-01,Soybeans,380,$/mt
+2019-02-01,Soybean oil,773,$/mt
+2019-02-01,Sunflower oil,700,$/mt
+2019-02-01,Palm oil,603,$/mt
+2019-02-01,"Sugar, world",0.29,$/kg
+2019-02-01,"Crude oil, Brent",64.1,$/bbl
+2019-02-01,"Natural gas, Europe",6.01,$/mmbtu
+2019-02-01,"Liquefied natural gas, Japan",11.81,$/mmbtu
+2019-02-01,DAP,357.4,$/mt
+2019-02-01,Urea,250.6,$/mt
+2019-02-01,Gold,1320,$/troy oz
+2019-03-01,"Wheat, US SRW",200.4,$/mt
+2019-03-01,"Wheat, US HRW",205.8,$/mt
+2019-03-01,Maize,166.2,$/mt
+2019-03-01,"Rice, Thai 5%",406,$/mt
+2019-03-01,Soybeans,370,$/mt
+2019-03-01,Soybean oil,750,$/mt
+2019-03-01,Sunflower oil,712,$/mt
+2019-03-01,Palm oil,573,$/mt
+2019-03-01,"Sugar, world",0.28,$/kg
+2019-03-01,"Crude oil, Brent",66.4,$/bbl
+2019-03-01,"Natural gas, Europe",5.18,$/mmbtu
+2019-03-01,"Liquefied natural gas, Japan",11.29,$/mmbtu
+2019-03-01,DAP,335,$/mt
+2019-03-01,Urea,247.5,$/mt
+2019-03-01,Gold,1301,$/troy oz
+2019-04-01,"Wheat, US SRW",197.3,$/mt
+2019-04-01,"Wheat, US HRW",199.5,$/mt
+2019-04-01,Maize,161.5,$/mt
+2019-04-01,"Rice, Thai 5%",413,$/mt
+2019-04-01,Soybeans,360,$/mt
+2019-04-01,Soybean oil,734,$/mt
+2019-04-01,Sunflower oil,713,$/mt
+2019-04-01,Palm oil,588,$/mt
+2019-04-01,"Sugar, world",0.28,$/kg
+2019-04-01,"Crude oil, Brent",71.2,$/bbl
+2019-04-01,"Natural gas, Europe",4.92,$/mmbtu
+2019-04-01,"Liquefied natural gas, Japan",10.27,$/mmbtu
+2019-04-01,DAP,323.8,$/mt
+2019-04-01,Urea,247.5,$/mt
+2019-04-01,Gold,1286,$/troy oz
+2019-05-01,"Wheat, US SRW",200.3,$/mt
+2019-05-01,"Wheat, US HRW",199.5,$/mt
+2019-05-01,Maize,171.1,$/mt
+2019-05-01,"Rice, Thai 5%",409,$/mt
+2019-05-01,Soybeans,340,$/mt
+2019-05-01,Soybean oil,743,$/mt
+2019-05-01,Sunflower oil,722,$/mt
+2019-05-01,Palm oil,564,$/mt
+2019-05-01,"Sugar, world",0.27,$/kg
+2019-05-01,"Crude oil, Brent",70.5,$/bbl
+2019-05-01,"Natural gas, Europe",4.34,$/mmbtu
+2019-05-01,"Liquefied natural gas, Japan",10.15,$/mmbtu
+2019-05-01,DAP,313.4,$/mt
+2019-05-01,Urea,247.5,$/mt
+2019-05-01,Gold,1284,$/troy oz
+2019-06-01,"Wheat, US SRW",222.4,$/mt
+2019-06-01,"Wheat, US HRW",206.1,$/mt
+2019-06-01,Maize,195.1,$/mt
+2019-06-01,"Rice, Thai 5%",420,$/mt
+2019-06-01,Soybeans,359,$/mt
+2019-06-01,Soybean oil,743,$/mt
+2019-06-01,Sunflower oil,725,$/mt
+2019-06-01,Palm oil,552,$/mt
+2019-06-01,"Sugar, world",0.28,$/kg
+2019-06-01,"Crude oil, Brent",63.3,$/bbl
+2019-06-01,"Natural gas, Europe",3.59,$/mmbtu
+2019-06-01,"Liquefied natural gas, Japan",10.04,$/mmbtu
+2019-06-01,DAP,314.9,$/mt
+2019-06-01,Urea,247.5,$/mt
+2019-06-01,Gold,1359,$/troy oz
+2019-07-01,"Wheat, US SRW",204,$/mt
+2019-07-01,"Wheat, US HRW",196.2,$/mt
+2019-07-01,Maize,189.4,$/mt
+2019-07-01,"Rice, Thai 5%",416,$/mt
+2019-07-01,Soybeans,370,$/mt
+2019-07-01,Soybean oil,748,$/mt
+2019-07-01,Sunflower oil,754,$/mt
+2019-07-01,Palm oil,544,$/mt
+2019-07-01,"Sugar, world",0.28,$/kg
+2019-07-01,"Crude oil, Brent",64,$/bbl
+2019-07-01,"Natural gas, Europe",3.62,$/mmbtu
+2019-07-01,"Liquefied natural gas, Japan",10.13,$/mmbtu
+2019-07-01,DAP,307.5,$/mt
+2019-07-01,Urea,263.5,$/mt
+2019-07-01,Gold,1413,$/troy oz
+2019-08-01,"Wheat, US SRW",197.5,$/mt
+2019-08-01,"Wheat, US HRW",181.1,$/mt
+2019-08-01,Maize,163.6,$/mt
+2019-08-01,"Rice, Thai 5%",430,$/mt
+2019-08-01,Soybeans,361,$/mt
+2019-08-01,Soybean oil,793,$/mt
+2019-08-01,Sunflower oil,776,$/mt
+2019-08-01,Palm oil,586,$/mt
+2019-08-01,"Sugar, world",0.27,$/kg
+2019-08-01,"Crude oil, Brent",59.3,$/bbl
+2019-08-01,"Natural gas, Europe",3.68,$/mmbtu
+2019-08-01,"Liquefied natural gas, Japan",10.86,$/mmbtu
+2019-08-01,DAP,292.9,$/mt
+2019-08-01,Urea,262.5,$/mt
+2019-08-01,Gold,1500,$/troy oz
+2019-09-01,"Wheat, US SRW",201.9,$/mt
+2019-09-01,"Wheat, US HRW",189.6,$/mt
+2019-09-01,Maize,157.3,$/mt
+2019-09-01,"Rice, Thai 5%",427,$/mt
+2019-09-01,Soybeans,366,$/mt
+2019-09-01,Soybean oil,779,$/mt
+2019-09-01,Sunflower oil,776,$/mt
+2019-09-01,Palm oil,580,$/mt
+2019-09-01,"Sugar, world",0.26,$/kg
+2019-09-01,"Crude oil, Brent",62.3,$/bbl
+2019-09-01,"Natural gas, Europe",4.21,$/mmbtu
+2019-09-01,"Liquefied natural gas, Japan",10.14,$/mmbtu
+2019-09-01,DAP,285.8,$/mt
+2019-09-01,Urea,237.8,$/mt
+2019-09-01,Gold,1511,$/troy oz
+2019-10-01,"Wheat, US SRW",212.8,$/mt
+2019-10-01,"Wheat, US HRW",199.5,$/mt
+2019-10-01,Maize,167.1,$/mt
+2019-10-01,"Rice, Thai 5%",424,$/mt
+2019-10-01,Soybeans,382,$/mt
+2019-10-01,Soybean oil,771,$/mt
+2019-10-01,Sunflower oil,776,$/mt
+2019-10-01,Palm oil,591,$/mt
+2019-10-01,"Sugar, world",0.28,$/kg
+2019-10-01,"Crude oil, Brent",59.4,$/bbl
+2019-10-01,"Natural gas, Europe",5.06,$/mmbtu
+2019-10-01,"Liquefied natural gas, Japan",9.98,$/mmbtu
+2019-10-01,DAP,277.4,$/mt
+2019-10-01,Urea,237,$/mt
+2019-10-01,Gold,1495,$/troy oz
+2019-11-01,"Wheat, US SRW",223.5,$/mt
+2019-11-01,"Wheat, US HRW",203.2,$/mt
+2019-11-01,Maize,166.3,$/mt
+2019-11-01,"Rice, Thai 5%",421,$/mt
+2019-11-01,Soybeans,376,$/mt
+2019-11-01,Soybean oil,770,$/mt
+2019-11-01,Sunflower oil,776,$/mt
+2019-11-01,Palm oil,685,$/mt
+2019-11-01,"Sugar, world",0.28,$/kg
+2019-11-01,"Crude oil, Brent",62.7,$/bbl
+2019-11-01,"Natural gas, Europe",5.15,$/mmbtu
+2019-11-01,"Liquefied natural gas, Japan",10.04,$/mmbtu
+2019-11-01,DAP,248,$/mt
+2019-11-01,Urea,224.5,$/mt
+2019-11-01,Gold,1471,$/troy oz
+2019-12-01,"Wheat, US SRW",237.7,$/mt
+2019-12-01,"Wheat, US HRW",210.9,$/mt
+2019-12-01,Maize,167,$/mt
+2019-12-01,"Rice, Thai 5%",432,$/mt
+2019-12-01,Soybeans,383,$/mt
+2019-12-01,Soybean oil,834,$/mt
+2019-12-01,Sunflower oil,776,$/mt
+2019-12-01,Palm oil,764,$/mt
+2019-12-01,"Sugar, world",0.3,$/kg
+2019-12-01,"Crude oil, Brent",65.9,$/bbl
+2019-12-01,"Natural gas, Europe",4.62,$/mmbtu
+2019-12-01,"Liquefied natural gas, Japan",10.06,$/mmbtu
+2019-12-01,DAP,238.2,$/mt
+2019-12-01,Urea,217.5,$/mt
+2019-12-01,Gold,1479,$/troy oz
+2020-01-01,"Wheat, US SRW",248,$/mt
+2020-01-01,"Wheat, US HRW",224.5,$/mt
+2020-01-01,Maize,171.8,$/mt
+2020-01-01,"Rice, Thai 5%",451,$/mt
+2020-01-01,Soybeans,387,$/mt
+2020-01-01,Soybean oil,876,$/mt
+2020-01-01,Sunflower oil,807,$/mt
+2020-01-01,Palm oil,810,$/mt
+2020-01-01,"Sugar, world",0.31,$/kg
+2020-01-01,"Crude oil, Brent",63.6,$/bbl
+2020-01-01,"Natural gas, Europe",3.63,$/mmbtu
+2020-01-01,"Liquefied natural gas, Japan",9.89,$/mmbtu
+2020-01-01,DAP,264.9,$/mt
+2020-01-01,Urea,215.4,$/mt
+2020-01-01,Gold,1561,$/troy oz
+2020-02-01,"Wheat, US SRW",239,$/mt
+2020-02-01,"Wheat, US HRW",215.3,$/mt
+2020-02-01,Maize,168.7,$/mt
+2020-02-01,"Rice, Thai 5%",450,$/mt
+2020-02-01,Soybeans,376,$/mt
+2020-02-01,Soybean oil,800,$/mt
+2020-02-01,Sunflower oil,823,$/mt
+2020-02-01,Palm oil,729,$/mt
+2020-02-01,"Sugar, world",0.33,$/kg
+2020-02-01,"Crude oil, Brent",55,$/bbl
+2020-02-01,"Natural gas, Europe",2.91,$/mmbtu
+2020-02-01,"Liquefied natural gas, Japan",9.89,$/mmbtu
+2020-02-01,DAP,279.4,$/mt
+2020-02-01,Urea,214.4,$/mt
+2020-02-01,Gold,1597,$/troy oz
+2020-03-01,"Wheat, US SRW",228.1,$/mt
+2020-03-01,"Wheat, US HRW",209.1,$/mt
+2020-03-01,Maize,162.4,$/mt
+2020-03-01,"Rice, Thai 5%",494,$/mt
+2020-03-01,Soybeans,373,$/mt
+2020-03-01,Soybean oil,748,$/mt
+2020-03-01,Sunflower oil,730,$/mt
+2020-03-01,Palm oil,636,$/mt
+2020-03-01,"Sugar, world",0.26,$/kg
+2020-03-01,"Crude oil, Brent",33,$/bbl
+2020-03-01,"Natural gas, Europe",2.72,$/mmbtu
+2020-03-01,"Liquefied natural gas, Japan",10.21,$/mmbtu
+2020-03-01,DAP,276.2,$/mt
+2020-03-01,Urea,231.1,$/mt
+2020-03-01,Gold,1592,$/troy oz
+2020-04-01,"Wheat, US SRW",221.7,$/mt
+2020-04-01,"Wheat, US HRW",219,$/mt
+2020-04-01,Maize,146.9,$/mt
+2020-04-01,"Rice, Thai 5%",564,$/mt
+2020-04-01,Soybeans,361,$/mt
+2020-04-01,Soybean oil,680,$/mt
+2020-04-01,Sunflower oil,732,$/mt
+2020-04-01,Palm oil,609,$/mt
+2020-04-01,"Sugar, world",0.23,$/kg
+2020-04-01,"Crude oil, Brent",23.3,$/bbl
+2020-04-01,"Natural gas, Europe",2.12,$/mmbtu
+2020-04-01,"Liquefied natural gas, Japan",10.01,$/mmbtu
+2020-04-01,DAP,282,$/mt
+2020-04-01,Urea,235,$/mt
+2020-04-01,Gold,1683,$/troy oz
+2020-05-01,"Wheat, US SRW",209.9,$/mt
+2020-05-01,"Wheat, US HRW",205.8,$/mt
+2020-05-01,Maize,143.9,$/mt
+2020-05-01,"Rice, Thai 5%",510,$/mt
+2020-05-01,Soybeans,359,$/mt
+2020-05-01,Soybean oil,685,$/mt
+2020-05-01,Sunflower oil,738,$/mt
+2020-05-01,Palm oil,577,$/mt
+2020-05-01,"Sugar, world",0.24,$/kg
+2020-05-01,"Crude oil, Brent",31,$/bbl
+2020-05-01,"Natural gas, Europe",1.58,$/mmbtu
+2020-05-01,"Liquefied natural gas, Japan",10.08,$/mmbtu
+2020-05-01,DAP,263,$/mt
+2020-05-01,Urea,201.9,$/mt
+2020-05-01,Gold,1716,$/troy oz
+2020-06-01,"Wheat, US SRW",200.5,$/mt
+2020-06-01,"Wheat, US HRW",198.4,$/mt
+2020-06-01,Maize,148,$/mt
+2020-06-01,"Rice, Thai 5%",520,$/mt
+2020-06-01,Soybeans,370,$/mt
+2020-06-01,Soybean oil,756,$/mt
+2020-06-01,Sunflower oil,788,$/mt
+2020-06-01,Palm oil,656,$/mt
+2020-06-01,"Sugar, world",0.27,$/kg
+2020-06-01,"Crude oil, Brent",39.9,$/bbl
+2020-06-01,"Natural gas, Europe",1.75,$/mmbtu
+2020-06-01,"Liquefied natural gas, Japan",8.97,$/mmbtu
+2020-06-01,DAP,273,$/mt
+2020-06-01,Urea,202,$/mt
+2020-06-01,Gold,1732,$/troy oz
+2020-07-01,"Wheat, US SRW",212.7,$/mt
+2020-07-01,"Wheat, US HRW",222.1,$/mt
+2020-07-01,Maize,152.6,$/mt
+2020-07-01,"Rice, Thai 5%",480,$/mt
+2020-07-01,Soybeans,381,$/mt
+2020-07-01,Soybean oil,821,$/mt
+2020-07-01,Sunflower oil,833,$/mt
+2020-07-01,Palm oil,694,$/mt
+2020-07-01,"Sugar, world",0.27,$/kg
+2020-07-01,"Crude oil, Brent",42.8,$/bbl
+2020-07-01,"Natural gas, Europe",1.8,$/mmbtu
+2020-07-01,"Liquefied natural gas, Japan",7.79,$/mmbtu
+2020-07-01,DAP,305.1,$/mt
+2020-07-01,Urea,214.4,$/mt
+2020-07-01,Gold,1847,$/troy oz
+2020-08-01,"Wheat, US SRW",208.9,$/mt
+2020-08-01,"Wheat, US HRW",223,$/mt
+2020-08-01,Maize,149.3,$/mt
+2020-08-01,"Rice, Thai 5%",505,$/mt
+2020-08-01,Soybeans,385,$/mt
+2020-08-01,Soybean oil,867,$/mt
+2020-08-01,Sunflower oil,877,$/mt
+2020-08-01,Palm oil,760,$/mt
+2020-08-01,"Sugar, world",0.29,$/kg
+2020-08-01,"Crude oil, Brent",44.3,$/bbl
+2020-08-01,"Natural gas, Europe",2.86,$/mmbtu
+2020-08-01,"Liquefied natural gas, Japan",6.34,$/mmbtu
+2020-08-01,DAP,341.9,$/mt
+2020-08-01,Urea,249.5,$/mt
+2020-08-01,Gold,1969,$/troy oz
+2020-09-01,"Wheat, US SRW",219.7,$/mt
+2020-09-01,"Wheat, US HRW",247.7,$/mt
+2020-09-01,Maize,166.1,$/mt
+2020-09-01,"Rice, Thai 5%",507,$/mt
+2020-09-01,Soybeans,423,$/mt
+2020-09-01,Soybean oil,906,$/mt
+2020-09-01,Sunflower oil,982,$/mt
+2020-09-01,Palm oil,796,$/mt
+2020-09-01,"Sugar, world",0.28,$/kg
+2020-09-01,"Crude oil, Brent",41.1,$/bbl
+2020-09-01,"Natural gas, Europe",3.95,$/mmbtu
+2020-09-01,"Liquefied natural gas, Japan",5.88,$/mmbtu
+2020-09-01,DAP,358.4,$/mt
+2020-09-01,Urea,250.5,$/mt
+2020-09-01,Gold,1922,$/troy oz
+2020-10-01,"Wheat, US SRW",245.2,$/mt
+2020-10-01,"Wheat, US HRW",272.4,$/mt
+2020-10-01,Maize,186.7,$/mt
+2020-10-01,"Rice, Thai 5%",471,$/mt
+2020-10-01,Soybeans,454,$/mt
+2020-10-01,Soybean oil,915,$/mt
+2020-10-01,Sunflower oil,981,$/mt
+2020-10-01,Palm oil,819,$/mt
+2020-10-01,"Sugar, world",0.3,$/kg
+2020-10-01,"Crude oil, Brent",40.5,$/bbl
+2020-10-01,"Natural gas, Europe",4.89,$/mmbtu
+2020-10-01,"Liquefied natural gas, Japan",6.18,$/mmbtu
+2020-10-01,DAP,357.1,$/mt
+2020-10-01,Urea,245,$/mt
+2020-10-01,Gold,1900,$/troy oz
+2020-11-01,"Wheat, US SRW",247.9,$/mt
+2020-11-01,"Wheat, US HRW",273,$/mt
+2020-11-01,Maize,190.4,$/mt
+2020-11-01,"Rice, Thai 5%",489,$/mt
+2020-11-01,Soybeans,500,$/mt
+2020-11-01,Soybean oil,974,$/mt
+2020-11-01,Sunflower oil,1109,$/mt
+2020-11-01,Palm oil,918,$/mt
+2020-11-01,"Sugar, world",0.31,$/kg
+2020-11-01,"Crude oil, Brent",43.2,$/bbl
+2020-11-01,"Natural gas, Europe",4.84,$/mmbtu
+2020-11-01,"Liquefied natural gas, Japan",6.86,$/mmbtu
+2020-11-01,DAP,359.6,$/mt
+2020-11-01,Urea,245,$/mt
+2020-11-01,Gold,1866,$/troy oz
+2020-12-01,"Wheat, US SRW",251.2,$/mt
+2020-12-01,"Wheat, US HRW",268.6,$/mt
+2020-12-01,Maize,198.8,$/mt
+2020-12-01,"Rice, Thai 5%",520,$/mt
+2020-12-01,Soybeans,511,$/mt
+2020-12-01,Soybean oil,1026,$/mt
+2020-12-01,Sunflower oil,1170,$/mt
+2020-12-01,Palm oil,1016,$/mt
+2020-12-01,"Sugar, world",0.31,$/kg
+2020-12-01,"Crude oil, Brent",49.9,$/bbl
+2020-12-01,"Natural gas, Europe",5.86,$/mmbtu
+2020-12-01,"Liquefied natural gas, Japan",7.66,$/mmbtu
+2020-12-01,DAP,388.5,$/mt
+2020-12-01,Urea,245,$/mt
+2020-12-01,Gold,1858,$/troy oz
+2021-01-01,"Wheat, US SRW",276.4,$/mt
+2021-01-01,"Wheat, US HRW",289.3,$/mt
+2021-01-01,Maize,234.5,$/mt
+2021-01-01,"Rice, Thai 5%",545,$/mt
+2021-01-01,Soybeans,576,$/mt
+2021-01-01,Soybean oil,1099,$/mt
+2021-01-01,Sunflower oil,1276,$/mt
+2021-01-01,Palm oil,990,$/mt
+2021-01-01,"Sugar, world",0.34,$/kg
+2021-01-01,"Crude oil, Brent",54.6,$/bbl
+2021-01-01,"Natural gas, Europe",7.27,$/mmbtu
+2021-01-01,"Liquefied natural gas, Japan",9,$/mmbtu
+2021-01-01,DAP,421.3,$/mt
+2021-01-01,Urea,265,$/mt
+2021-01-01,Gold,1867,$/troy oz
+2021-02-01,"Wheat, US SRW",276.6,$/mt
+2021-02-01,"Wheat, US HRW",289.4,$/mt
+2021-02-01,Maize,245.2,$/mt
+2021-02-01,"Rice, Thai 5%",557,$/mt
+2021-02-01,Soybeans,578,$/mt
+2021-02-01,Soybean oil,1124,$/mt
+2021-02-01,Sunflower oil,1363,$/mt
+2021-02-01,Palm oil,1020,$/mt
+2021-02-01,"Sugar, world",0.36,$/kg
+2021-02-01,"Crude oil, Brent",62,$/bbl
+2021-02-01,"Natural gas, Europe",6.16,$/mmbtu
+2021-02-01,"Liquefied natural gas, Japan",9.88,$/mmbtu
+2021-02-01,DAP,528.9,$/mt
+2021-02-01,Urea,335,$/mt
+2021-02-01,Gold,1808,$/troy oz
+2021-03-01,"Wheat, US SRW",272.6,$/mt
+2021-03-01,"Wheat, US HRW",273.1,$/mt
+2021-03-01,Maize,245.2,$/mt
+2021-03-01,"Rice, Thai 5%",525,$/mt
+2021-03-01,Soybeans,586,$/mt
+2021-03-01,Soybean oil,1285,$/mt
+2021-03-01,Sunflower oil,1611,$/mt
+2021-03-01,Palm oil,1030,$/mt
+2021-03-01,"Sugar, world",0.34,$/kg
+2021-03-01,"Crude oil, Brent",65.2,$/bbl
+2021-03-01,"Natural gas, Europe",6.13,$/mmbtu
+2021-03-01,"Liquefied natural gas, Japan",7.9,$/mmbtu
+2021-03-01,DAP,534.1,$/mt
+2021-03-01,Urea,352.9,$/mt
+2021-03-01,Gold,1718,$/troy oz
+2021-04-01,"Wheat, US SRW",281.4,$/mt
+2021-04-01,"Wheat, US HRW",281,$/mt
+2021-04-01,Maize,268.2,$/mt
+2021-04-01,"Rice, Thai 5%",495,$/mt
+2021-04-01,Soybeans,597,$/mt
+2021-04-01,Soybean oil,1386,$/mt
+2021-04-01,Sunflower oil,1573,$/mt
+2021-04-01,Palm oil,1078,$/mt
+2021-04-01,"Sugar, world",0.36,$/kg
+2021-04-01,"Crude oil, Brent",64.8,$/bbl
+2021-04-01,"Natural gas, Europe",7.15,$/mmbtu
+2021-04-01,"Liquefied natural gas, Japan",8.28,$/mmbtu
+2021-04-01,DAP,543.4,$/mt
+2021-04-01,Urea,328.1,$/mt
+2021-04-01,Gold,1760,$/troy oz
+2021-05-01,"Wheat, US SRW",271,$/mt
+2021-05-01,"Wheat, US HRW",297.3,$/mt
+2021-05-01,Maize,305.3,$/mt
+2021-05-01,"Rice, Thai 5%",493,$/mt
+2021-05-01,Soybeans,647,$/mt
+2021-05-01,Soybean oil,1575,$/mt
+2021-05-01,Sunflower oil,1585,$/mt
+2021-05-01,Palm oil,1136,$/mt
+2021-05-01,"Sugar, world",0.38,$/kg
+2021-05-01,"Crude oil, Brent",68,$/bbl
+2021-05-01,"Natural gas, Europe",8.91,$/mmbtu
+2021-05-01,"Liquefied natural gas, Japan",8.92,$/mmbtu
+2021-05-01,DAP,574.6,$/mt
+2021-05-01,Urea,331.6,$/mt
+2021-05-01,Gold,1850,$/troy oz
+2021-06-01,"Wheat, US SRW",263.5,$/mt
+2021-06-01,"Wheat, US HRW",285.6,$/mt
+2021-06-01,Maize,292.6,$/mt
+2021-06-01,"Rice, Thai 5%",466,$/mt
+2021-06-01,Soybeans,615,$/mt
+2021-06-01,Soybean oil,1518,$/mt
+2021-06-01,Sunflower oil,1297,$/mt
+2021-06-01,Palm oil,1004,$/mt
+2021-06-01,"Sugar, world",0.38,$/kg
+2021-06-01,"Crude oil, Brent",73.1,$/bbl
+2021-06-01,"Natural gas, Europe",10.3,$/mmbtu
+2021-06-01,"Liquefied natural gas, Japan",9.62,$/mmbtu
+2021-06-01,DAP,604.8,$/mt
+2021-06-01,Urea,393.3,$/mt
+2021-06-01,Gold,1835,$/troy oz
+2021-07-01,"Wheat, US SRW",254.7,$/mt
+2021-07-01,"Wheat, US HRW",294.3,$/mt
+2021-07-01,Maize,278.4,$/mt
+2021-07-01,"Rice, Thai 5%",414,$/mt
+2021-07-01,Soybeans,600,$/mt
+2021-07-01,Soybean oil,1468,$/mt
+2021-07-01,Sunflower oil,1282,$/mt
+2021-07-01,Palm oil,1063,$/mt
+2021-07-01,"Sugar, world",0.39,$/kg
+2021-07-01,"Crude oil, Brent",74.4,$/bbl
+2021-07-01,"Natural gas, Europe",12.51,$/mmbtu
+2021-07-01,"Liquefied natural gas, Japan",10.36,$/mmbtu
+2021-07-01,DAP,613,$/mt
+2021-07-01,Urea,441.5,$/mt
+2021-07-01,Gold,1808,$/troy oz
+2021-08-01,"Wheat, US SRW",276.2,$/mt
+2021-08-01,"Wheat, US HRW",324.5,$/mt
+2021-08-01,Maize,256.6,$/mt
+2021-08-01,"Rice, Thai 5%",403,$/mt
+2021-08-01,Soybeans,586,$/mt
+2021-08-01,Soybean oil,1434,$/mt
+2021-08-01,Sunflower oil,1356,$/mt
+2021-08-01,Palm oil,1142,$/mt
+2021-08-01,"Sugar, world",0.43,$/kg
+2021-08-01,"Crude oil, Brent",70,$/bbl
+2021-08-01,"Natural gas, Europe",15.43,$/mmbtu
+2021-08-01,"Liquefied natural gas, Japan",10.8,$/mmbtu
+2021-08-01,DAP,603.1,$/mt
+2021-08-01,Urea,446.9,$/mt
+2021-08-01,Gold,1785,$/troy oz
+2021-09-01,"Wheat, US SRW",263.6,$/mt
+2021-09-01,"Wheat, US HRW",337.6,$/mt
+2021-09-01,Maize,235.6,$/mt
+2021-09-01,"Rice, Thai 5%",400,$/mt
+2021-09-01,Soybeans,558,$/mt
+2021-09-01,Soybean oil,1399,$/mt
+2021-09-01,Sunflower oil,1310,$/mt
+2021-09-01,Palm oil,1181,$/mt
+2021-09-01,"Sugar, world",0.43,$/kg
+2021-09-01,"Crude oil, Brent",74.6,$/bbl
+2021-09-01,"Natural gas, Europe",22.84,$/mmbtu
+2021-09-01,"Liquefied natural gas, Japan",11.44,$/mmbtu
+2021-09-01,DAP,643.8,$/mt
+2021-09-01,Urea,418.8,$/mt
+2021-09-01,Gold,1775,$/troy oz
+2021-10-01,"Wheat, US SRW",262.2,$/mt
+2021-10-01,"Wheat, US HRW",354.7,$/mt
+2021-10-01,Maize,239.6,$/mt
+2021-10-01,"Rice, Thai 5%",401,$/mt
+2021-10-01,Soybeans,552,$/mt
+2021-10-01,Soybean oil,1484,$/mt
+2021-10-01,Sunflower oil,1421,$/mt
+2021-10-01,Palm oil,1310,$/mt
+2021-10-01,"Sugar, world",0.42,$/kg
+2021-10-01,"Crude oil, Brent",83.7,$/bbl
+2021-10-01,"Natural gas, Europe",31.05,$/mmbtu
+2021-10-01,"Liquefied natural gas, Japan",12.38,$/mmbtu
+2021-10-01,DAP,672.9,$/mt
+2021-10-01,Urea,695,$/mt
+2021-10-01,Gold,1777,$/troy oz
+2021-11-01,"Wheat, US SRW",334.5,$/mt
+2021-11-01,"Wheat, US HRW",379.5,$/mt
+2021-11-01,Maize,248.7,$/mt
+2021-11-01,"Rice, Thai 5%",400,$/mt
+2021-11-01,Soybeans,551,$/mt
+2021-11-01,Soybean oil,1443,$/mt
+2021-11-01,Sunflower oil,1416,$/mt
+2021-11-01,Palm oil,1341,$/mt
+2021-11-01,"Sugar, world",0.43,$/kg
+2021-11-01,"Crude oil, Brent",80.8,$/bbl
+2021-11-01,"Natural gas, Europe",27.62,$/mmbtu
+2021-11-01,"Liquefied natural gas, Japan",15.25,$/mmbtu
+2021-11-01,DAP,726.7,$/mt
+2021-11-01,Urea,900.5,$/mt
+2021-11-01,Gold,1822,$/troy oz
+2021-12-01,"Wheat, US SRW",327.8,$/mt
+2021-12-01,"Wheat, US HRW",376.8,$/mt
+2021-12-01,Maize,264.5,$/mt
+2021-12-01,"Rice, Thai 5%",400,$/mt
+2021-12-01,Soybeans,554,$/mt
+2021-12-01,Soybean oil,1411,$/mt
+2021-12-01,Sunflower oil,1362,$/mt
+2021-12-01,Palm oil,1270,$/mt
+2021-12-01,"Sugar, world",0.42,$/kg
+2021-12-01,"Crude oil, Brent",74.3,$/bbl
+2021-12-01,"Natural gas, Europe",38.03,$/mmbtu
+2021-12-01,"Liquefied natural gas, Japan",15.32,$/mmbtu
+2021-12-01,DAP,745,$/mt
+2021-12-01,Urea,890,$/mt
+2021-12-01,Gold,1790,$/troy oz
+2022-01-01,"Wheat, US SRW",325.2,$/mt
+2022-01-01,"Wheat, US HRW",374.2,$/mt
+2022-01-01,Maize,276.6,$/mt
+2022-01-01,"Rice, Thai 5%",427,$/mt
+2022-01-01,Soybeans,606,$/mt
+2022-01-01,Soybean oil,1470,$/mt
+2022-01-01,Sunflower oil,1412,$/mt
+2022-01-01,Palm oil,1345,$/mt
+2022-01-01,"Sugar, world",0.4,$/kg
+2022-01-01,"Crude oil, Brent",85.5,$/bbl
+2022-01-01,"Natural gas, Europe",28.26,$/mmbtu
+2022-01-01,"Liquefied natural gas, Japan",14.69,$/mmbtu
+2022-01-01,DAP,699.4,$/mt
+2022-01-01,Urea,846.4,$/mt
+2022-01-01,Gold,1816,$/troy oz
+2022-02-01,"Wheat, US SRW",339.3,$/mt
+2022-02-01,"Wheat, US HRW",390.5,$/mt
+2022-02-01,Maize,292.6,$/mt
+2022-02-01,"Rice, Thai 5%",427,$/mt
+2022-02-01,Soybeans,662,$/mt
+2022-02-01,Soybean oil,1596,$/mt
+2022-02-01,Sunflower oil,1499,$/mt
+2022-02-01,Palm oil,1522,$/mt
+2022-02-01,"Sugar, world",0.39,$/kg
+2022-02-01,"Crude oil, Brent",95.8,$/bbl
+2022-02-01,"Natural gas, Europe",27.23,$/mmbtu
+2022-02-01,"Liquefied natural gas, Japan",17,$/mmbtu
+2022-02-01,DAP,747.1,$/mt
+2022-02-01,Urea,744.2,$/mt
+2022-02-01,Gold,1856,$/troy oz
+2022-03-01,"Wheat, US SRW",446.7,$/mt
+2022-03-01,"Wheat, US HRW",486.3,$/mt
+2022-03-01,Maize,335.5,$/mt
+2022-03-01,"Rice, Thai 5%",422,$/mt
+2022-03-01,Soybeans,721,$/mt
+2022-03-01,Soybean oil,1957,$/mt
+2022-03-01,Sunflower oil,2361,$/mt
+2022-03-01,Palm oil,1777,$/mt
+2022-03-01,"Sugar, world",0.42,$/kg
+2022-03-01,"Crude oil, Brent",115.6,$/bbl
+2022-03-01,"Natural gas, Europe",42.39,$/mmbtu
+2022-03-01,"Liquefied natural gas, Japan",15.11,$/mmbtu
+2022-03-01,DAP,938.1,$/mt
+2022-03-01,Urea,872.5,$/mt
+2022-03-01,Gold,1948,$/troy oz
+2022-04-01,"Wheat, US SRW",427.3,$/mt
+2022-04-01,"Wheat, US HRW",495.3,$/mt
+2022-04-01,Maize,348.2,$/mt
+2022-04-01,"Rice, Thai 5%",431,$/mt
+2022-04-01,Soybeans,721,$/mt
+2022-04-01,Soybean oil,1948,$/mt
+2022-04-01,Sunflower oil,2276,$/mt
+2022-04-01,Palm oil,1683,$/mt
+2022-04-01,"Sugar, world",0.43,$/kg
+2022-04-01,"Crude oil, Brent",105.8,$/bbl
+2022-04-01,"Natural gas, Europe",32.2,$/mmbtu
+2022-04-01,"Liquefied natural gas, Japan",16.29,$/mmbtu
+2022-04-01,DAP,954,$/mt
+2022-04-01,Urea,925,$/mt
+2022-04-01,Gold,1937,$/troy oz
+2022-05-01,"Wheat, US SRW",438.4,$/mt
+2022-05-01,"Wheat, US HRW",522.3,$/mt
+2022-05-01,Maize,344.8,$/mt
+2022-05-01,"Rice, Thai 5%",464,$/mt
+2022-05-01,Soybeans,724,$/mt
+2022-05-01,Soybean oil,1963,$/mt
+2022-05-01,Sunflower oil,2079,$/mt
+2022-05-01,Palm oil,1717,$/mt
+2022-05-01,"Sugar, world",0.43,$/kg
+2022-05-01,"Crude oil, Brent",112.4,$/bbl
+2022-05-01,"Natural gas, Europe",29.17,$/mmbtu
+2022-05-01,"Liquefied natural gas, Japan",16.68,$/mmbtu
+2022-05-01,DAP,842.5,$/mt
+2022-05-01,Urea,707.5,$/mt
+2022-05-01,Gold,1849,$/troy oz
+2022-06-01,"Wheat, US SRW",379.9,$/mt
+2022-06-01,"Wheat, US HRW",459.6,$/mt
+2022-06-01,Maize,335.7,$/mt
+2022-06-01,"Rice, Thai 5%",444,$/mt
+2022-06-01,Soybeans,737,$/mt
+2022-06-01,Soybean oil,1752,$/mt
+2022-06-01,Sunflower oil,1885,$/mt
+2022-06-01,Palm oil,1501,$/mt
+2022-06-01,"Sugar, world",0.42,$/kg
+2022-06-01,"Crude oil, Brent",120.1,$/bbl
+2022-06-01,"Natural gas, Europe",33.56,$/mmbtu
+2022-06-01,"Liquefied natural gas, Japan",15.53,$/mmbtu
+2022-06-01,DAP,783.8,$/mt
+2022-06-01,Urea,690,$/mt
+2022-06-01,Gold,1837,$/troy oz
+2022-07-01,"Wheat, US SRW",316.7,$/mt
+2022-07-01,"Wheat, US HRW",382.5,$/mt
+2022-07-01,Maize,323,$/mt
+2022-07-01,"Rice, Thai 5%",418,$/mt
+2022-07-01,Soybeans,678,$/mt
+2022-07-01,Soybean oil,1533,$/mt
+2022-07-01,Sunflower oil,1557,$/mt
+2022-07-01,Palm oil,1057,$/mt
+2022-07-01,"Sugar, world",0.4,$/kg
+2022-07-01,"Crude oil, Brent",108.9,$/bbl
+2022-07-01,"Natural gas, Europe",51.33,$/mmbtu
+2022-07-01,"Liquefied natural gas, Japan",18.88,$/mmbtu
+2022-07-01,DAP,784,$/mt
+2022-07-01,Urea,601,$/mt
+2022-07-01,Gold,1733,$/troy oz
+2022-08-01,"Wheat, US SRW",311.5,$/mt
+2022-08-01,"Wheat, US HRW",382.9,$/mt
+2022-08-01,Maize,289.8,$/mt
+2022-08-01,"Rice, Thai 5%",431,$/mt
+2022-08-01,Soybeans,671,$/mt
+2022-08-01,Soybean oil,1599,$/mt
+2022-08-01,Sunflower oil,1496,$/mt
+2022-08-01,Palm oil,1026,$/mt
+2022-08-01,"Sugar, world",0.39,$/kg
+2022-08-01,"Crude oil, Brent",98.6,$/bbl
+2022-08-01,"Natural gas, Europe",70.04,$/mmbtu
+2022-08-01,"Liquefied natural gas, Japan",21.21,$/mmbtu
+2022-08-01,DAP,749.4,$/mt
+2022-08-01,Urea,591.3,$/mt
+2022-08-01,Gold,1765,$/troy oz
+2022-09-01,"Wheat, US SRW",388.8,$/mt
+2022-09-01,"Wheat, US HRW",419.1,$/mt
+2022-09-01,Maize,312.7,$/mt
+2022-09-01,"Rice, Thai 5%",439,$/mt
+2022-09-01,Soybeans,664,$/mt
+2022-09-01,Soybean oil,1548,$/mt
+2022-09-01,Sunflower oil,1305,$/mt
+2022-09-01,Palm oil,909,$/mt
+2022-09-01,"Sugar, world",0.39,$/kg
+2022-09-01,"Crude oil, Brent",90.2,$/bbl
+2022-09-01,"Natural gas, Europe",59.1,$/mmbtu
+2022-09-01,"Liquefied natural gas, Japan",23.73,$/mmbtu
+2022-09-01,DAP,752,$/mt
+2022-09-01,Urea,678,$/mt
+2022-09-01,Gold,1681,$/troy oz
+2022-10-01,"Wheat, US SRW",423.3,$/mt
+2022-10-01,"Wheat, US HRW",438,$/mt
+2022-10-01,Maize,343.6,$/mt
+2022-10-01,"Rice, Thai 5%",431,$/mt
+2022-10-01,Soybeans,626,$/mt
+2022-10-01,Soybean oil,1576,$/mt
+2022-10-01,Sunflower oil,1359,$/mt
+2022-10-01,Palm oil,889,$/mt
+2022-10-01,"Sugar, world",0.39,$/kg
+2022-10-01,"Crude oil, Brent",93.1,$/bbl
+2022-10-01,"Natural gas, Europe",39.02,$/mmbtu
+2022-10-01,"Liquefied natural gas, Japan",21.84,$/mmbtu
+2022-10-01,DAP,725,$/mt
+2022-10-01,Urea,636.3,$/mt
+2022-10-01,Gold,1664,$/troy oz
+2022-11-01,"Wheat, US SRW",420.6,$/mt
+2022-11-01,"Wheat, US HRW",422.7,$/mt
+2022-11-01,Maize,320.9,$/mt
+2022-11-01,"Rice, Thai 5%",440,$/mt
+2022-11-01,Soybeans,649,$/mt
+2022-11-01,Soybean oil,1652,$/mt
+2022-11-01,Sunflower oil,1347,$/mt
+2022-11-01,Palm oil,946,$/mt
+2022-11-01,"Sugar, world",0.41,$/kg
+2022-11-01,"Crude oil, Brent",91.1,$/bbl
+2022-11-01,"Natural gas, Europe",35.72,$/mmbtu
+2022-11-01,"Liquefied natural gas, Japan",19.59,$/mmbtu
+2022-11-01,DAP,665.6,$/mt
+2022-11-01,Urea,588.8,$/mt
+2022-11-01,Gold,1725,$/troy oz
+2022-12-01,"Wheat, US SRW",415.1,$/mt
+2022-12-01,"Wheat, US HRW",386.3,$/mt
+2022-12-01,Maize,302.2,$/mt
+2022-12-01,"Rice, Thai 5%",467,$/mt
+2022-12-01,Soybeans,646,$/mt
+2022-12-01,Soybean oil,1409,$/mt
+2022-12-01,Sunflower oil,1234,$/mt
+2022-12-01,Palm oil,940,$/mt
+2022-12-01,"Sugar, world",0.42,$/kg
+2022-12-01,"Crude oil, Brent",80.9,$/bbl
+2022-12-01,"Natural gas, Europe",36.04,$/mmbtu
+2022-12-01,"Liquefied natural gas, Japan",20.58,$/mmbtu
+2022-12-01,DAP,625,$/mt
+2022-12-01,Urea,519.4,$/mt
+2022-12-01,Gold,1798,$/troy oz
+2023-01-01,"Wheat, US SRW",410,$/mt
+2023-01-01,"Wheat, US HRW",380.4,$/mt
+2023-01-01,Maize,302.8,$/mt
+2023-01-01,"Rice, Thai 5%",517,$/mt
+2023-01-01,Soybeans,627,$/mt
+2023-01-01,Soybean oil,1352,$/mt
+2023-01-01,Sunflower oil,1218,$/mt
+2023-01-01,Palm oil,942,$/mt
+2023-01-01,"Sugar, world",0.42,$/kg
+2023-01-01,"Crude oil, Brent",83.1,$/bbl
+2023-01-01,"Natural gas, Europe",20.18,$/mmbtu
+2023-01-01,"Liquefied natural gas, Japan",20.19,$/mmbtu
+2023-01-01,DAP,631,$/mt
+2023-01-01,Urea,443.8,$/mt
+2023-01-01,Gold,1898,$/troy oz
+2023-02-01,"Wheat, US SRW",311.9,$/mt
+2023-02-01,"Wheat, US HRW",394.8,$/mt
+2023-02-01,Maize,298.2,$/mt
+2023-02-01,"Rice, Thai 5%",492,$/mt
+2023-02-01,Soybeans,651,$/mt
+2023-02-01,Soybean oil,1243,$/mt
+2023-02-01,Sunflower oil,1159,$/mt
+2023-02-01,Palm oil,950,$/mt
+2023-02-01,"Sugar, world",0.45,$/kg
+2023-02-01,"Crude oil, Brent",82.7,$/bbl
+2023-02-01,"Natural gas, Europe",16.54,$/mmbtu
+2023-02-01,"Liquefied natural gas, Japan",18.42,$/mmbtu
+2023-02-01,DAP,612.5,$/mt
+2023-02-01,Urea,357.5,$/mt
+2023-02-01,Gold,1855,$/troy oz
+2023-03-01,"Wheat, US SRW",284.7,$/mt
+2023-03-01,"Wheat, US HRW",369.9,$/mt
+2023-03-01,Maize,282.5,$/mt
+2023-03-01,"Rice, Thai 5%",476,$/mt
+2023-03-01,Soybeans,628,$/mt
+2023-03-01,Soybean oil,1113,$/mt
+2023-03-01,Sunflower oil,1075,$/mt
+2023-03-01,Palm oil,972,$/mt
+2023-03-01,"Sugar, world",0.45,$/kg
+2023-03-01,"Crude oil, Brent",78.5,$/bbl
+2023-03-01,"Natural gas, Europe",13.81,$/mmbtu
+2023-03-01,"Liquefied natural gas, Japan",16.03,$/mmbtu
+2023-03-01,DAP,606,$/mt
+2023-03-01,Urea,313.5,$/mt
+2023-03-01,Gold,1913,$/troy oz
+2023-04-01,"Wheat, US SRW",277.2,$/mt
+2023-04-01,"Wheat, US HRW",378.2,$/mt
+2023-04-01,Maize,291.1,$/mt
+2023-04-01,"Rice, Thai 5%",501,$/mt
+2023-04-01,Soybeans,615,$/mt
+2023-04-01,Soybean oil,1030,$/mt
+2023-04-01,Sunflower oil,1035,$/mt
+2023-04-01,Palm oil,1005,$/mt
+2023-04-01,"Sugar, world",0.53,$/kg
+2023-04-01,"Crude oil, Brent",84.1,$/bbl
+2023-04-01,"Natural gas, Europe",13.52,$/mmbtu
+2023-04-01,"Liquefied natural gas, Japan",14.37,$/mmbtu
+2023-04-01,DAP,637,$/mt
+2023-04-01,Urea,313.4,$/mt
+2023-04-01,Gold,2000,$/troy oz
+2023-05-01,"Wheat, US SRW",260.5,$/mt
+2023-05-01,"Wheat, US HRW",367.7,$/mt
+2023-05-01,Maize,268.1,$/mt
+2023-05-01,"Rice, Thai 5%",510,$/mt
+2023-05-01,Soybeans,595,$/mt
+2023-05-01,Soybean oil,988,$/mt
+2023-05-01,Sunflower oil,962,$/mt
+2023-05-01,Palm oil,934,$/mt
+2023-05-01,"Sugar, world",0.56,$/kg
+2023-05-01,"Crude oil, Brent",75.7,$/bbl
+2023-05-01,"Natural gas, Europe",10.11,$/mmbtu
+2023-05-01,"Liquefied natural gas, Japan",13.43,$/mmbtu
+2023-05-01,DAP,510,$/mt
+2023-05-01,Urea,329.3,$/mt
+2023-05-01,Gold,1992,$/troy oz
+2023-06-01,"Wheat, US SRW",257,$/mt
+2023-06-01,"Wheat, US HRW",345.5,$/mt
+2023-06-01,Maize,266.9,$/mt
+2023-06-01,"Rice, Thai 5%",514,$/mt
+2023-06-01,Soybeans,592,$/mt
+2023-06-01,Soybean oil,1007,$/mt
+2023-06-01,Sunflower oil,911,$/mt
+2023-06-01,Palm oil,817,$/mt
+2023-06-01,"Sugar, world",0.54,$/kg
+2023-06-01,"Crude oil, Brent",74.9,$/bbl
+2023-06-01,"Natural gas, Europe",10.35,$/mmbtu
+2023-06-01,"Liquefied natural gas, Japan",12.68,$/mmbtu
+2023-06-01,DAP,454.6,$/mt
+2023-06-01,Urea,287.5,$/mt
+2023-06-01,Gold,1943,$/troy oz
+2023-07-01,"Wheat, US SRW",249.9,$/mt
+2023-07-01,"Wheat, US HRW",345.5,$/mt
+2023-07-01,Maize,242.4,$/mt
+2023-07-01,"Rice, Thai 5%",547,$/mt
+2023-07-01,Soybeans,634,$/mt
+2023-07-01,Soybean oil,1136,$/mt
+2023-07-01,Sunflower oil,1039,$/mt
+2023-07-01,Palm oil,879,$/mt
+2023-07-01,"Sugar, world",0.52,$/kg
+2023-07-01,"Crude oil, Brent",80.1,$/bbl
+2023-07-01,"Natural gas, Europe",9.55,$/mmbtu
+2023-07-01,"Liquefied natural gas, Japan",12.99,$/mmbtu
+2023-07-01,DAP,458.8,$/mt
+2023-07-01,Urea,334.6,$/mt
+2023-07-01,Gold,1951,$/troy oz
+2023-08-01,"Wheat, US SRW",230.8,$/mt
+2023-08-01,"Wheat, US HRW",315.8,$/mt
+2023-08-01,Maize,207.6,$/mt
+2023-08-01,"Rice, Thai 5%",635,$/mt
+2023-08-01,Soybeans,584,$/mt
+2023-08-01,Soybean oil,1127,$/mt
+2023-08-01,Sunflower oil,989,$/mt
+2023-08-01,Palm oil,861,$/mt
+2023-08-01,"Sugar, world",0.53,$/kg
+2023-08-01,"Crude oil, Brent",86.2,$/bbl
+2023-08-01,"Natural gas, Europe",11.19,$/mmbtu
+2023-08-01,"Liquefied natural gas, Japan",12.54,$/mmbtu
+2023-08-01,DAP,528.8,$/mt
+2023-08-01,Urea,385.6,$/mt
+2023-08-01,Gold,1919,$/troy oz
+2023-09-01,"Wheat, US SRW",230.6,$/mt
+2023-09-01,"Wheat, US HRW",314.7,$/mt
+2023-09-01,Maize,223.8,$/mt
+2023-09-01,"Rice, Thai 5%",620,$/mt
+2023-09-01,Soybeans,619,$/mt
+2023-09-01,Soybean oil,1112,$/mt
+2023-09-01,Sunflower oil,895,$/mt
+2023-09-01,Palm oil,830,$/mt
+2023-09-01,"Sugar, world",0.58,$/kg
+2023-09-01,"Crude oil, Brent",94,$/bbl
+2023-09-01,"Natural gas, Europe",11.55,$/mmbtu
+2023-09-01,"Liquefied natural gas, Japan",12.21,$/mmbtu
+2023-09-01,DAP,527.9,$/mt
+2023-09-01,Urea,380,$/mt
+2023-09-01,Gold,1916,$/troy oz
+2023-10-01,"Wheat, US SRW",236.6,$/mt
+2023-10-01,"Wheat, US HRW",298.1,$/mt
+2023-10-01,Maize,230.7,$/mt
+2023-10-01,"Rice, Thai 5%",590,$/mt
+2023-10-01,Soybeans,530,$/mt
+2023-10-01,Soybean oil,1134,$/mt
+2023-10-01,Sunflower oil,910,$/mt
+2023-10-01,Palm oil,804,$/mt
+2023-10-01,"Sugar, world",0.57,$/kg
+2023-10-01,"Crude oil, Brent",91.1,$/bbl
+2023-10-01,"Natural gas, Europe",14.57,$/mmbtu
+2023-10-01,"Liquefied natural gas, Japan",12.62,$/mmbtu
+2023-10-01,DAP,534.8,$/mt
+2023-10-01,Urea,411.4,$/mt
+2023-10-01,Gold,1916,$/troy oz
+2023-11-01,"Wheat, US SRW",241,$/mt
+2023-11-01,"Wheat, US HRW",283.6,$/mt
+2023-11-01,Maize,211.3,$/mt
+2023-11-01,"Rice, Thai 5%",598,$/mt
+2023-11-01,Soybeans,553,$/mt
+2023-11-01,Soybean oil,1118,$/mt
+2023-11-01,Sunflower oil,944,$/mt
+2023-11-01,Palm oil,830,$/mt
+2023-11-01,"Sugar, world",0.57,$/kg
+2023-11-01,"Crude oil, Brent",83.2,$/bbl
+2023-11-01,"Natural gas, Europe",14.49,$/mmbtu
+2023-11-01,"Liquefied natural gas, Japan",12.72,$/mmbtu
+2023-11-01,DAP,535.6,$/mt
+2023-11-01,Urea,385.5,$/mt
+2023-11-01,Gold,1984,$/troy oz
+2023-12-01,"Wheat, US SRW",255,$/mt
+2023-12-01,"Wheat, US HRW",291.1,$/mt
+2023-12-01,Maize,206.5,$/mt
+2023-12-01,"Rice, Thai 5%",644,$/mt
+2023-12-01,Soybeans,547,$/mt
+2023-12-01,Soybean oil,1062,$/mt
+2023-12-01,Sunflower oil,944,$/mt
+2023-12-01,Palm oil,814,$/mt
+2023-12-01,"Sugar, world",0.48,$/kg
+2023-12-01,"Crude oil, Brent",77.9,$/bbl
+2023-12-01,"Natural gas, Europe",11.51,$/mmbtu
+2023-12-01,"Liquefied natural gas, Japan",14.44,$/mmbtu
+2023-12-01,DAP,563.8,$/mt
+2023-12-01,Urea,354,$/mt
+2023-12-01,Gold,2026,$/troy oz
+2024-01-01,"Wheat, US SRW",247.9,$/mt
+2024-01-01,"Wheat, US HRW",283.9,$/mt
+2024-01-01,Maize,198.6,$/mt
+2024-01-01,"Rice, Thai 5%",660,$/mt
+2024-01-01,Soybeans,547,$/mt
+2024-01-01,Soybean oil,971,$/mt
+2024-01-01,Sunflower oil,943,$/mt
+2024-01-01,Palm oil,845,$/mt
+2024-01-01,"Sugar, world",0.48,$/kg
+2024-01-01,"Crude oil, Brent",80.2,$/bbl
+2024-01-01,"Natural gas, Europe",9.56,$/mmbtu
+2024-01-01,"Liquefied natural gas, Japan",14.34,$/mmbtu
+2024-01-01,DAP,596.3,$/mt
+2024-01-01,Urea,335.4,$/mt
+2024-01-01,Gold,2034,$/troy oz
+2024-02-01,"Wheat, US SRW",246.2,$/mt
+2024-02-01,"Wheat, US HRW",278.5,$/mt
+2024-02-01,Maize,189.1,$/mt
+2024-02-01,"Rice, Thai 5%",624,$/mt
+2024-02-01,Soybeans,520,$/mt
+2024-02-01,Soybean oil,912,$/mt
+2024-02-01,Sunflower oil,925,$/mt
+2024-02-01,Palm oil,857,$/mt
+2024-02-01,"Sugar, world",0.5,$/kg
+2024-02-01,"Crude oil, Brent",83.8,$/bbl
+2024-02-01,"Natural gas, Europe",8.15,$/mmbtu
+2024-02-01,"Liquefied natural gas, Japan",13.64,$/mmbtu
+2024-02-01,DAP,583.8,$/mt
+2024-02-01,Urea,351.3,$/mt
+2024-02-01,Gold,2023,$/troy oz
+2024-03-01,"Wheat, US SRW",228.5,$/mt
+2024-03-01,"Wheat, US HRW",274.8,$/mt
+2024-03-01,Maize,190.6,$/mt
+2024-03-01,"Rice, Thai 5%",613,$/mt
+2024-03-01,Soybeans,487,$/mt
+2024-03-01,Soybean oil,965,$/mt
+2024-03-01,Sunflower oil,951,$/mt
+2024-03-01,Palm oil,943,$/mt
+2024-03-01,"Sugar, world",0.48,$/kg
+2024-03-01,"Crude oil, Brent",85.4,$/bbl
+2024-03-01,"Natural gas, Europe",8.55,$/mmbtu
+2024-03-01,"Liquefied natural gas, Japan",13.19,$/mmbtu
+2024-03-01,DAP,617.5,$/mt
+2024-03-01,Urea,330,$/mt
+2024-03-01,Gold,2158,$/troy oz
+2024-04-01,"Wheat, US SRW",227.8,$/mt
+2024-04-01,"Wheat, US HRW",272.3,$/mt
+2024-04-01,Maize,191.7,$/mt
+2024-04-01,"Rice, Thai 5%",592,$/mt
+2024-04-01,Soybeans,477,$/mt
+2024-04-01,Soybean oil,959,$/mt
+2024-04-01,Sunflower oil,971,$/mt
+2024-04-01,Palm oil,936,$/mt
+2024-04-01,"Sugar, world",0.45,$/kg
+2024-04-01,"Crude oil, Brent",90.1,$/bbl
+2024-04-01,"Natural gas, Europe",9.09,$/mmbtu
+2024-04-01,"Liquefied natural gas, Japan",11.88,$/mmbtu
+2024-04-01,DAP,545,$/mt
+2024-04-01,Urea,320,$/mt
+2024-04-01,Gold,2331,$/troy oz
+2024-05-01,"Wheat, US SRW",253.2,$/mt
+2024-05-01,"Wheat, US HRW",289.4,$/mt
+2024-05-01,Maize,197.8,$/mt
+2024-05-01,"Rice, Thai 5%",628,$/mt
+2024-05-01,Soybeans,490,$/mt
+2024-05-01,Soybean oil,988,$/mt
+2024-05-01,Sunflower oil,1006,$/mt
+2024-05-01,Palm oil,859,$/mt
+2024-05-01,"Sugar, world",0.42,$/kg
+2024-05-01,"Crude oil, Brent",82,$/bbl
+2024-05-01,"Natural gas, Europe",10.12,$/mmbtu
+2024-05-01,"Liquefied natural gas, Japan",12.16,$/mmbtu
+2024-05-01,DAP,522,$/mt
+2024-05-01,Urea,284.8,$/mt
+2024-05-01,Gold,2351,$/troy oz
+2024-06-01,"Wheat, US SRW",230.6,$/mt
+2024-06-01,"Wheat, US HRW",265.6,$/mt
+2024-06-01,Maize,192.5,$/mt
+2024-06-01,"Rice, Thai 5%",632,$/mt
+2024-06-01,Soybeans,480,$/mt
+2024-06-01,Soybean oil,1011,$/mt
+2024-06-01,Sunflower oil,1043,$/mt
+2024-06-01,Palm oil,874,$/mt
+2024-06-01,"Sugar, world",0.43,$/kg
+2024-06-01,"Crude oil, Brent",82.6,$/bbl
+2024-06-01,"Natural gas, Europe",10.87,$/mmbtu
+2024-06-01,"Liquefied natural gas, Japan",12.13,$/mmbtu
+2024-06-01,DAP,543,$/mt
+2024-06-01,Urea,336.3,$/mt
+2024-06-01,Gold,2326,$/troy oz
+2024-07-01,"Wheat, US SRW",218.8,$/mt
+2024-07-01,"Wheat, US HRW",260.3,$/mt
+2024-07-01,Maize,177.4,$/mt
+2024-07-01,"Rice, Thai 5%",590,$/mt
+2024-07-01,Soybeans,470,$/mt
+2024-07-01,Soybean oil,1079,$/mt
+2024-07-01,Sunflower oil,1069,$/mt
+2024-07-01,Palm oil,896,$/mt
+2024-07-01,"Sugar, world",0.43,$/kg
+2024-07-01,"Crude oil, Brent",85.3,$/bbl
+2024-07-01,"Natural gas, Europe",10.35,$/mmbtu
+2024-07-01,"Liquefied natural gas, Japan",12.49,$/mmbtu
+2024-07-01,DAP,539.4,$/mt
+2024-07-01,Urea,342.5,$/mt
+2024-07-01,Gold,2398,$/troy oz
+2024-08-01,"Wheat, US SRW",205.8,$/mt
+2024-08-01,"Wheat, US HRW",250.9,$/mt
+2024-08-01,Maize,170.3,$/mt
+2024-08-01,"Rice, Thai 5%",589,$/mt
+2024-08-01,Soybeans,400,$/mt
+2024-08-01,Soybean oil,1031,$/mt
+2024-08-01,Sunflower oil,1049,$/mt
+2024-08-01,Palm oil,933,$/mt
+2024-08-01,"Sugar, world",0.41,$/kg
+2024-08-01,"Crude oil, Brent",80.9,$/bbl
+2024-08-01,"Natural gas, Europe",12.37,$/mmbtu
+2024-08-01,"Liquefied natural gas, Japan",13.32,$/mmbtu
+2024-08-01,DAP,546,$/mt
+2024-08-01,Urea,342.5,$/mt
+2024-08-01,Gold,2470,$/troy oz
+2024-09-01,"Wheat, US SRW",219.2,$/mt
+2024-09-01,"Wheat, US HRW",269.7,$/mt
+2024-09-01,Maize,185,$/mt
+2024-09-01,"Rice, Thai 5%",580,$/mt
+2024-09-01,Soybeans,391,$/mt
+2024-09-01,Soybean oil,1044,$/mt
+2024-09-01,Sunflower oil,1068,$/mt
+2024-09-01,Palm oil,983,$/mt
+2024-09-01,"Sugar, world",0.45,$/kg
+2024-09-01,"Crude oil, Brent",74.3,$/bbl
+2024-09-01,"Natural gas, Europe",11.78,$/mmbtu
+2024-09-01,"Liquefied natural gas, Japan",12.97,$/mmbtu
+2024-09-01,DAP,554.8,$/mt
+2024-09-01,Urea,337.5,$/mt
+2024-09-01,Gold,2571,$/troy oz
+2024-10-01,"Wheat, US SRW",233.3,$/mt
+2024-10-01,"Wheat, US HRW",272.9,$/mt
+2024-10-01,Maize,190.3,$/mt
+2024-10-01,"Rice, Thai 5%",515,$/mt
+2024-10-01,Soybeans,442,$/mt
+2024-10-01,Soybean oil,1095,$/mt
+2024-10-01,Sunflower oil,1206,$/mt
+2024-10-01,Palm oil,1077,$/mt
+2024-10-01,"Sugar, world",0.46,$/kg
+2024-10-01,"Crude oil, Brent",75.7,$/bbl
+2024-10-01,"Natural gas, Europe",12.92,$/mmbtu
+2024-10-01,"Liquefied natural gas, Japan",12.54,$/mmbtu
+2024-10-01,DAP,573.4,$/mt
+2024-10-01,Urea,374.8,$/mt
+2024-10-01,Gold,2690,$/troy oz
+2024-11-01,"Wheat, US SRW",229,$/mt
+2024-11-01,"Wheat, US HRW",253.8,$/mt
+2024-11-01,Maize,201.3,$/mt
+2024-11-01,"Rice, Thai 5%",511,$/mt
+2024-11-01,Soybeans,436,$/mt
+2024-11-01,Soybean oil,1145,$/mt
+2024-11-01,Sunflower oil,1267,$/mt
+2024-11-01,Palm oil,1169,$/mt
+2024-11-01,"Sugar, world",0.45,$/kg
+2024-11-01,"Crude oil, Brent",74.4,$/bbl
+2024-11-01,"Natural gas, Europe",13.93,$/mmbtu
+2024-11-01,"Liquefied natural gas, Japan",12.82,$/mmbtu
+2024-11-01,DAP,574.5,$/mt
+2024-11-01,Urea,352.3,$/mt
+2024-11-01,Gold,2651,$/troy oz
+2024-12-01,"Wheat, US SRW",230.3,$/mt
+2024-12-01,"Wheat, US HRW",252.2,$/mt
+2024-12-01,Maize,202.6,$/mt
+2024-12-01,"Rice, Thai 5%",527,$/mt
+2024-12-01,Soybeans,409,$/mt
+2024-12-01,Soybean oil,1064,$/mt
+2024-12-01,Sunflower oil,1223,$/mt
+2024-12-01,Palm oil,1190,$/mt
+2024-12-01,"Sugar, world",0.44,$/kg
+2024-12-01,"Crude oil, Brent",73.8,$/bbl
+2024-12-01,"Natural gas, Europe",13.86,$/mmbtu
+2024-12-01,"Liquefied natural gas, Japan",12.64,$/mmbtu
+2024-12-01,DAP,568.3,$/mt
+2024-12-01,Urea,352,$/mt
+2024-12-01,Gold,2648,$/troy oz
+2025-01-01,"Wheat, US SRW",230.6,$/mt
+2025-01-01,"Wheat, US HRW",254.1,$/mt
+2025-01-01,Maize,214.4,$/mt
+2025-01-01,"Rice, Thai 5%",478,$/mt
+2025-01-01,Soybeans,411,$/mt
+2025-01-01,Soybean oil,1048,$/mt
+2025-01-01,Sunflower oil,1207,$/mt
+2025-01-01,Palm oil,1070,$/mt
+2025-01-01,"Sugar, world",0.4,$/kg
+2025-01-01,"Crude oil, Brent",79.2,$/bbl
+2025-01-01,"Natural gas, Europe",14.66,$/mmbtu
+2025-01-01,"Liquefied natural gas, Japan",13.19,$/mmbtu
+2025-01-01,DAP,582.7,$/mt
+2025-01-01,Urea,380.5,$/mt
+2025-01-01,Gold,2710,$/troy oz
+2025-02-01,"Wheat, US SRW",243.5,$/mt
+2025-02-01,"Wheat, US HRW",264.6,$/mt
+2025-02-01,Maize,220.9,$/mt
+2025-02-01,"Rice, Thai 5%",437,$/mt
+2025-02-01,Soybeans,412,$/mt
+2025-02-01,Soybean oil,1069,$/mt
+2025-02-01,Sunflower oil,1220,$/mt
+2025-02-01,Palm oil,1067,$/mt
+2025-02-01,"Sugar, world",0.42,$/kg
+2025-02-01,"Crude oil, Brent",75.2,$/bbl
+2025-02-01,"Natural gas, Europe",15.34,$/mmbtu
+2025-02-01,"Liquefied natural gas, Japan",12.78,$/mmbtu
+2025-02-01,DAP,603.8,$/mt
+2025-02-01,Urea,436.5,$/mt
+2025-02-01,Gold,2895,$/troy oz
+2025-03-01,"Wheat, US SRW",227.5,$/mt
+2025-03-01,"Wheat, US HRW",255.4,$/mt
+2025-03-01,Maize,207.4,$/mt
+2025-03-01,"Rice, Thai 5%",425,$/mt
+2025-03-01,Soybeans,401,$/mt
+2025-03-01,Soybean oil,1011,$/mt
+2025-03-01,Sunflower oil,1233,$/mt
+2025-03-01,Palm oil,1068,$/mt
+2025-03-01,"Sugar, world",0.42,$/kg
+2025-03-01,"Crude oil, Brent",72.6,$/bbl
+2025-03-01,"Natural gas, Europe",13.24,$/mmbtu
+2025-03-01,"Liquefied natural gas, Japan",12.55,$/mmbtu
+2025-03-01,DAP,615.1,$/mt
+2025-03-01,Urea,394.5,$/mt
+2025-03-01,Gold,2983,$/troy oz
+2025-04-01,"Wheat, US SRW",219.6,$/mt
+2025-04-01,"Wheat, US HRW",249.6,$/mt
+2025-04-01,Maize,215,$/mt
+2025-04-01,"Rice, Thai 5%",415,$/mt
+2025-04-01,Soybeans,408,$/mt
+2025-04-01,Soybean oil,1120,$/mt
+2025-04-01,Sunflower oil,1225,$/mt
+2025-04-01,Palm oil,994,$/mt
+2025-04-01,"Sugar, world",0.4,$/kg
+2025-04-01,"Crude oil, Brent",67.7,$/bbl
+2025-04-01,"Natural gas, Europe",11.59,$/mmbtu
+2025-04-01,"Liquefied natural gas, Japan",12.68,$/mmbtu
+2025-04-01,DAP,635,$/mt
+2025-04-01,Urea,386.9,$/mt
+2025-04-01,Gold,3218,$/troy oz
+2025-05-01,"Wheat, US SRW",221.3,$/mt
+2025-05-01,"Wheat, US HRW",237,$/mt
+2025-05-01,Maize,203.9,$/mt
+2025-05-01,"Rice, Thai 5%",431,$/mt
+2025-05-01,Soybeans,414,$/mt
+2025-05-01,Soybean oil,1163,$/mt
+2025-05-01,Sunflower oil,1208,$/mt
+2025-05-01,Palm oil,908,$/mt
+2025-05-01,"Sugar, world",0.39,$/kg
+2025-05-01,"Crude oil, Brent",64.2,$/bbl
+2025-05-01,"Natural gas, Europe",11.66,$/mmbtu
+2025-05-01,"Liquefied natural gas, Japan",12.32,$/mmbtu
+2025-05-01,DAP,669.2,$/mt
+2025-05-01,Urea,392,$/mt
+2025-05-01,Gold,3309,$/troy oz
+2025-06-01,"Wheat, US SRW",217.3,$/mt
+2025-06-01,"Wheat, US HRW",240.1,$/mt
+2025-06-01,Maize,196.1,$/mt
+2025-06-01,"Rice, Thai 5%",419,$/mt
+2025-06-01,Soybeans,416,$/mt
+2025-06-01,Soybean oil,1178,$/mt
+2025-06-01,Sunflower oil,1196,$/mt
+2025-06-01,Palm oil,935,$/mt
+2025-06-01,"Sugar, world",0.37,$/kg
+2025-06-01,"Crude oil, Brent",71.5,$/bbl
+2025-06-01,"Natural gas, Europe",12.37,$/mmbtu
+2025-06-01,"Liquefied natural gas, Japan",12.17,$/mmbtu
+2025-06-01,DAP,715.4,$/mt
+2025-06-01,Urea,420.5,$/mt
+2025-06-01,Gold,3353,$/troy oz
+2025-07-01,"Wheat, US SRW",210.6,$/mt
+2025-07-01,"Wheat, US HRW",235,$/mt
+2025-07-01,Maize,192,$/mt
+2025-07-01,"Rice, Thai 5%",392,$/mt
+2025-07-01,Soybeans,410,$/mt
+2025-07-01,Soybean oil,1307,$/mt
+2025-07-01,Sunflower oil,1214,$/mt
+2025-07-01,Palm oil,976,$/mt
+2025-07-01,"Sugar, world",0.37,$/kg
+2025-07-01,"Crude oil, Brent",71,$/bbl
+2025-07-01,"Natural gas, Europe",11.62,$/mmbtu
+2025-07-01,"Liquefied natural gas, Japan",11.91,$/mmbtu
+2025-07-01,DAP,736,$/mt
+2025-07-01,Urea,496,$/mt
+2025-07-01,Gold,3340,$/troy oz
+2025-08-01,"Wheat, US SRW",200.3,$/mt
+2025-08-01,"Wheat, US HRW",231.1,$/mt
+2025-08-01,Maize,185.5,$/mt
+2025-08-01,"Rice, Thai 5%",375,$/mt
+2025-08-01,Soybeans,407,$/mt
+2025-08-01,Soybean oil,1245,$/mt
+2025-08-01,Sunflower oil,1274,$/mt
+2025-08-01,Palm oil,1026,$/mt
+2025-08-01,"Sugar, world",0.37,$/kg
+2025-08-01,"Crude oil, Brent",68.2,$/bbl
+2025-08-01,"Natural gas, Europe",11.15,$/mmbtu
+2025-08-01,"Liquefied natural gas, Japan",11.79,$/mmbtu
+2025-08-01,DAP,795.1,$/mt
+2025-08-01,Urea,507.7,$/mt
+2025-08-01,Gold,3368,$/troy oz
+2025-09-01,"Wheat, US SRW",207,$/mt
+2025-09-01,"Wheat, US HRW",233.8,$/mt
+2025-09-01,Maize,197.4,$/mt
+2025-09-01,"Rice, Thai 5%",374,$/mt
+2025-09-01,Soybeans,404,$/mt
+2025-09-01,Soybean oil,1159,$/mt
+2025-09-01,Sunflower oil,1312,$/mt
+2025-09-01,Palm oil,1037,$/mt
+2025-09-01,"Sugar, world",0.35,$/kg
+2025-09-01,"Crude oil, Brent",68,$/bbl
+2025-09-01,"Natural gas, Europe",11.12,$/mmbtu
+2025-09-01,"Liquefied natural gas, Japan",11.47,$/mmbtu
+2025-09-01,DAP,780.6,$/mt
+2025-09-01,Urea,461.1,$/mt
+2025-09-01,Gold,3668,$/troy oz
+2025-10-01,"Wheat, US SRW",209.3,$/mt
+2025-10-01,"Wheat, US HRW",230.8,$/mt
+2025-10-01,Maize,198.1,$/mt
+2025-10-01,"Rice, Thai 5%",356,$/mt
+2025-10-01,Soybeans,404,$/mt
+2025-10-01,Soybean oil,1132,$/mt
+2025-10-01,Sunflower oil,1363,$/mt
+2025-10-01,Palm oil,1038,$/mt
+2025-10-01,"Sugar, world",0.34,$/kg
+2025-10-01,"Crude oil, Brent",64.7,$/bbl
+2025-10-01,"Natural gas, Europe",10.89,$/mmbtu
+2025-10-01,"Liquefied natural gas, Japan",11.1,$/mmbtu
+2025-10-01,DAP,754,$/mt
+2025-10-01,Urea,394.4,$/mt
+2025-10-01,Gold,4058,$/troy oz
+2025-11-01,"Wheat, US SRW",225.2,$/mt
+2025-11-01,"Wheat, US HRW",245.9,$/mt
+2025-11-01,Maize,202,$/mt
+2025-11-01,"Rice, Thai 5%",368,$/mt
+2025-11-01,Soybeans,446,$/mt
+2025-11-01,Soybean oil,1128,$/mt
+2025-11-01,Sunflower oil,1360,$/mt
+2025-11-01,Palm oil,983,$/mt
+2025-11-01,"Sugar, world",0.32,$/kg
+2025-11-01,"Crude oil, Brent",63.6,$/bbl
+2025-11-01,"Natural gas, Europe",10.42,$/mmbtu
+2025-11-01,"Liquefied natural gas, Japan",11.15,$/mmbtu
+2025-11-01,DAP,708.3,$/mt
+2025-11-01,Urea,409.3,$/mt
+2025-11-01,Gold,4087,$/troy oz
+2025-12-01,"Wheat, US SRW",223.2,$/mt
+2025-12-01,"Wheat, US HRW",242.8,$/mt
+2025-12-01,Maize,205.7,$/mt
+2025-12-01,"Rice, Thai 5%",424,$/mt
+2025-12-01,Soybeans,440,$/mt
+2025-12-01,Soybean oil,1116,$/mt
+2025-12-01,Sunflower oil,1352,$/mt
+2025-12-01,Palm oil,980,$/mt
+2025-12-01,"Sugar, world",0.32,$/kg
+2025-12-01,"Crude oil, Brent",62.7,$/bbl
+2025-12-01,"Natural gas, Europe",9.48,$/mmbtu
+2025-12-01,"Liquefied natural gas, Japan",11.32,$/mmbtu
+2025-12-01,DAP,627.5,$/mt
+2025-12-01,Urea,392.5,$/mt
+2025-12-01,Gold,4309,$/troy oz
+2026-01-01,"Wheat, US SRW",217.7,$/mt
+2026-01-01,"Wheat, US HRW",249.9,$/mt
+2026-01-01,Maize,204.5,$/mt
+2026-01-01,"Rice, Thai 5%",408,$/mt
+2026-01-01,Soybeans,425,$/mt
+2026-01-01,Soybean oil,1154,$/mt
+2026-01-01,Sunflower oil,1441,$/mt
+2026-01-01,Palm oil,1013,$/mt
+2026-01-01,"Sugar, world",0.32,$/kg
+2026-01-01,"Crude oil, Brent",66.8,$/bbl
+2026-01-01,"Natural gas, Europe",11.76,$/mmbtu
+2026-01-01,"Liquefied natural gas, Japan",11.49,$/mmbtu
+2026-01-01,DAP,619.2,$/mt
+2026-01-01,Urea,415.4,$/mt
+2026-01-01,Gold,4753,$/troy oz
+2026-02-01,"Wheat, US SRW",232.4,$/mt
+2026-02-01,"Wheat, US HRW",257.6,$/mt
+2026-02-01,Maize,209.6,$/mt
+2026-02-01,"Rice, Thai 5%",409,$/mt
+2026-02-01,Soybeans,459,$/mt
+2026-02-01,Soybean oil,1282,$/mt
+2026-02-01,Sunflower oil,1445,$/mt
+2026-02-01,Palm oil,1064,$/mt
+2026-02-01,"Sugar, world",0.31,$/kg
+2026-02-01,"Crude oil, Brent",71.1,$/bbl
+2026-02-01,"Natural gas, Europe",11.24,$/mmbtu
+2026-02-01,"Liquefied natural gas, Japan",11.32,$/mmbtu
+2026-02-01,DAP,626.5,$/mt
+2026-02-01,Urea,472,$/mt
+2026-02-01,Gold,5020,$/troy oz
+2026-03-01,"Wheat, US SRW",247.4,$/mt
+2026-03-01,"Wheat, US HRW",276,$/mt
+2026-03-01,Maize,212.7,$/mt
+2026-03-01,"Rice, Thai 5%",381,$/mt
+2026-03-01,Soybeans,473,$/mt
+2026-03-01,Soybean oil,1493,$/mt
+2026-03-01,Sunflower oil,1465,$/mt
+2026-03-01,Palm oil,1167,$/mt
+2026-03-01,"Sugar, world",0.33,$/kg
+2026-03-01,"Crude oil, Brent",103.7,$/bbl
+2026-03-01,"Natural gas, Europe",17.91,$/mmbtu
+2026-03-01,"Liquefied natural gas, Japan",11.42,$/mmbtu
+2026-03-01,DAP,658.3,$/mt
+2026-03-01,Urea,725.6,$/mt
+2026-03-01,Gold,4856,$/troy oz
+2026-04-01,"Wheat, US SRW",246.5,$/mt
+2026-04-01,"Wheat, US HRW",282,$/mt
+2026-04-01,Maize,214,$/mt
+2026-04-01,"Rice, Thai 5%",403,$/mt
+2026-04-01,Soybeans,463,$/mt
+2026-04-01,Soybean oil,1643,$/mt
+2026-04-01,Sunflower oil,1485,$/mt
+2026-04-01,Palm oil,1181,$/mt
+2026-04-01,"Sugar, world",0.32,$/kg
+2026-04-01,"Crude oil, Brent",120.4,$/bbl
+2026-04-01,"Natural gas, Europe",15.41,$/mmbtu
+2026-04-01,"Liquefied natural gas, Japan",15.65,$/mmbtu
+2026-04-01,DAP,725.3,$/mt
+2026-04-01,Urea,856.9,$/mt
+2026-04-01,Gold,4721,$/troy oz
+2026-05-01,"Wheat, US SRW",259.5,$/mt
+2026-05-01,"Wheat, US HRW",303,$/mt
+2026-05-01,Maize,216.2,$/mt
+2026-05-01,"Rice, Thai 5%",440,$/mt
+2026-05-01,Soybeans,473,$/mt
+2026-05-01,Soybean oil,1781,$/mt
+2026-05-01,Sunflower oil,1503,$/mt
+2026-05-01,Palm oil,1168,$/mt
+2026-05-01,"Sugar, world",0.34,$/kg
+2026-05-01,"Crude oil, Brent",107.5,$/bbl
+2026-05-01,"Natural gas, Europe",16.17,$/mmbtu
+2026-05-01,"Liquefied natural gas, Japan",12.88,$/mmbtu
+2026-05-01,DAP,769.5,$/mt
+2026-05-01,Urea,770.5,$/mt
+2026-05-01,Gold,4587,$/troy oz
+2026-06-01,"Wheat, US SRW",237.5,$/mt
+2026-06-01,"Wheat, US HRW",286,$/mt
+2026-06-01,Maize,197.1,$/mt
+2026-06-01,"Rice, Thai 5%",494,$/mt
+2026-06-01,Soybeans,464,$/mt
+2026-06-01,Soybean oil,1740,$/mt
+2026-06-01,Sunflower oil,1508,$/mt
+2026-06-01,Palm oil,1142,$/mt
+2026-06-01,"Sugar, world",0.32,$/kg
+2026-06-01,"Crude oil, Brent",85.4,$/bbl
+2026-06-01,"Natural gas, Europe",15.17,$/mmbtu
+2026-06-01,"Liquefied natural gas, Japan",11.79,$/mmbtu
+2026-06-01,DAP,783.8,$/mt
+2026-06-01,Urea,453.1,$/mt
+2026-06-01,Gold,4228,$/troy oz
+2026-07-01,"Wheat, US SRW",258.1,$/mt
+2026-07-01,"Wheat, US HRW",310,$/mt
+2026-07-01,Maize,213.4,$/mt
+2026-07-01,"Rice, Thai 5%",467,$/mt
+2026-07-01,Soybeans,478,$/mt
+2026-07-01,Soybean oil,1658,$/mt
+2026-07-01,Sunflower oil,1497,$/mt
+2026-07-01,Palm oil,1133,$/mt
+2026-07-01,"Sugar, world",0.34,$/kg
+2026-07-01,"Crude oil, Brent",83.4,$/bbl
+2026-07-01,"Natural gas, Europe",18.06,$/mmbtu
+2026-07-01,"Liquefied natural gas, Japan",13.85,$/mmbtu
+2026-07-01,DAP,781.3,$/mt
+2026-07-01,Urea,400,$/mt
+2026-07-01,Gold,4073,$/troy oz
+2026-08-01,"Wheat, US SRW",263.2,$/mt
+2026-08-01,"Wheat, US HRW",330,$/mt
+2026-08-01,Maize,224,$/mt
+2026-08-01,"Rice, Thai 5%",471,$/mt
+2026-08-01,Soybeans,482,$/mt
+2026-08-01,Soybean oil,1639,$/mt
+2026-08-01,Sunflower oil,1484,$/mt
+2026-08-01,Palm oil,1132,$/mt
+2026-08-01,"Sugar, world",0.38,$/kg
+2026-08-01,"Crude oil, Brent",90.9,$/bbl
+2026-08-01,"Natural gas, Europe",21.11,$/mmbtu
+2026-08-01,"Liquefied natural gas, Japan",15.27,$/mmbtu
+2026-08-01,DAP,793.5,$/mt
+2026-08-01,Urea,390,$/mt
+2026-08-01,Gold,4411,$/troy oz
+2026-09-01,"Wheat, US SRW",278.6,$/mt
+2026-09-01,"Wheat, US HRW",347,$/mt
+2026-09-01,Maize,239.6,$/mt
+2026-09-01,"Rice, Thai 5%",482,$/mt
+2026-09-01,Soybeans,524,$/mt
+2026-09-01,Soybean oil,1615,$/mt
+2026-09-01,Sunflower oil,1393,$/mt
+2026-09-01,Palm oil,1180,$/mt
+2026-09-01,"Sugar, world",0.41,$/kg
+2026-09-01,"Crude oil, Brent",116.8,$/bbl
+2026-09-01,"Natural gas, Europe",25.42,$/mmbtu
+2026-09-01,"Liquefied natural gas, Japan",16.26,$/mmbtu
+2026-09-01,DAP,800.6,$/mt
+2026-09-01,Urea,407.5,$/mt
+2026-09-01,Gold,4319,$/troy oz
+2026-10-01,"Wheat, US SRW",260.3,$/mt
+2026-10-01,"Wheat, US HRW",317,$/mt
+2026-10-01,Maize,220.3,$/mt
+2026-10-01,"Rice, Thai 5%",489,$/mt
+2026-10-01,Soybeans,515,$/mt
+2026-10-01,Soybean oil,1546,$/mt
+2026-10-01,Sunflower oil,1428,$/mt
+2026-10-01,Palm oil,1125,$/mt
+2026-10-01,"Sugar, world",0.43,$/kg
+2026-10-01,"Crude oil, Brent",125,$/bbl
+2026-10-01,"Natural gas, Europe",28.5,$/mmbtu
+2026-10-01,"Liquefied natural gas, Japan",16.2,$/mmbtu
+2026-10-01,DAP,803.1,$/mt
+2026-10-01,Urea,420,$/mt
+2026-10-01,Gold,4105,$/troy oz
+2026-11-01,"Wheat, US SRW",239.4,$/mt
+2026-11-01,"Wheat, US HRW",281,$/mt
+2026-11-01,Maize,211.8,$/mt
+2026-11-01,"Rice, Thai 5%",512,$/mt
+2026-11-01,Soybeans,508,$/mt
+2026-11-01,Soybean oil,1420,$/mt
+2026-11-01,Sunflower oil,1463,$/mt
+2026-11-01,Palm oil,1086,$/mt
+2026-11-01,"Sugar, world",0.39,$/kg
+2026-11-01,"Crude oil, Brent",95.3,$/bbl
+2026-11-01,"Natural gas, Europe",28.37,$/mmbtu
+2026-11-01,"Liquefied natural gas, Japan",16.66,$/mmbtu
+2026-11-01,DAP,779.8,$/mt
+2026-11-01,Urea,414.4,$/mt
+2026-11-01,Gold,3821,$/troy oz

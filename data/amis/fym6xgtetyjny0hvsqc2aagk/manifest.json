@@ -1,0 +1,426 @@
+{
+  "page": "https://www.amis-outlook.org/list-details/resources/fym6xgtetyjny0hvsqc2aagk",
+  "checked_at": "2026-12-23T22:13:38.464352+00:00",
+  "files": [
+    {
+      "url": "https://storage.googleapis.com/amis-9189b-strapi/File_02068faf8f/File_02068faf8f.pdf",
+      "path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\File_02068faf8f.pdf",
+      "bytes": 402559,
+      "tables": 1,
+      "text_path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\File_02068faf8f.txt"
+    },
+    {
+      "url": "https://storage.googleapis.com/amis-9189b-strapi/MNS_50_Dec_26_d0d825b19b/MNS_50_Dec_26_d0d825b19b.pdf",
+      "path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\MNS_50_Dec_26_d0d825b19b.pdf",
+      "bytes": 400810,
+      "tables": 1,
+      "text_path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\MNS_50_Dec_26_d0d825b19b.txt"
+    },
+    {
+      "url": "https://storage.googleapis.com/amis-9189b-strapi/AMIS_news_summary_Week_31_b2fcbd6552/AMIS_news_summary_Week_31_b2fcbd6552.pdf",
+      "path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\AMIS_news_summary_Week_31_b2fcbd6552.pdf",
+      "bytes": 1694325,
+      "tables": 1,
+      "text_path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\AMIS_news_summary_Week_31_b2fcbd6552.txt"
+    },
+    {
+      "url": "https://storage.googleapis.com/amis-9189b-strapi/AMIS_news_summary_Week_33_c49f91420b/AMIS_news_summary_Week_33_c49f91420b.pdf",
+      "path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\AMIS_news_summary_Week_33_c49f91420b.pdf",
+      "bytes": 1691526,
+      "tables": 1,
+      "text_path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\AMIS_news_summary_Week_33_c49f91420b.txt"
+    },
+    {
+      "url": "https://storage.googleapis.com/amis-9189b-strapi/AMIS_news_summary_Week_32_88ce4df4bc/AMIS_news_summary_Week_32_88ce4df4bc.pdf",
+      "path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\AMIS_news_summary_Week_32_88ce4df4bc.pdf",
+      "bytes": 1695236,
+      "tables": 1,
+      "text_path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\AMIS_news_summary_Week_32_88ce4df4bc.txt"
+    },
+    {
+      "url": "https://storage.googleapis.com/amis-9189b-strapi/File_7b0d999ef4/File_7b0d999ef4.pdf",
+      "path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\File_7b0d999ef4.pdf",
+      "bytes": 399727,
+      "tables": 1,
+      "text_path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\File_7b0d999ef4.txt"
+    },
+    {
+      "url": "https://storage.googleapis.com/amis-9189b-strapi/File_1_6875b33688/File_1_6875b33688.pdf",
+      "path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\File_1_6875b33688.pdf",
+      "bytes": 411242,
+      "tables": 1,
+      "text_path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\File_1_6875b33688.txt"
+    },
+    {
+      "url": "https://storage.googleapis.com/amis-9189b-strapi/File_85583b7512/File_85583b7512.pdf",
+      "path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\File_85583b7512.pdf",
+      "bytes": 523963,
+      "tables": 4,
+      "text_path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\File_85583b7512.txt"
+    },
+    {
+      "url": "https://storage.googleapis.com/amis-9189b-strapi/MNS_week_44_2026_07bfdc56f4/MNS_week_44_2026_07bfdc56f4.pdf",
+      "path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\MNS_week_44_2026_07bfdc56f4.pdf",
+      "bytes": 525736,
+      "tables": 4,
+      "text_path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\MNS_week_44_2026_07bfdc56f4.txt"
+    },
+    {
+      "url": "https://storage.googleapis.com/amis-9189b-strapi/Weekly_news_43_23_oct_2026_60ae0396ef/Weekly_news_43_23_oct_2026_60ae0396ef.pdf",
+      "path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\Weekly_news_43_23_oct_2026_60ae0396ef.pdf",
+      "bytes": 524445,
+      "tables": 4,
+      "text_path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\Weekly_news_43_23_oct_2026_60ae0396ef.txt"
+    },
+    {
+      "url": "https://storage.googleapis.com/amis-9189b-strapi/Market_news_summary_week_42_oct_26_de3e7155c5/Market_news_summary_week_42_oct_26_de3e7155c5.pdf",
+      "path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\Market_news_summary_week_42_oct_26_de3e7155c5.pdf",
+      "bytes": 524108,
+      "tables": 4,
+      "text_path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\Market_news_summary_week_42_oct_26_de3e7155c5.txt"
+    },
+    {
+      "url": "https://storage.googleapis.com/amis-9189b-strapi/News_summary_week_41_2026_c206e238b2/News_summary_week_41_2026_c206e238b2.pdf",
+      "path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\News_summary_week_41_2026_c206e238b2.pdf",
+      "bytes": 524007,
+      "tables": 4,
+      "text_path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\News_summary_week_41_2026_c206e238b2.txt"
+    },
+    {
+      "url": "https://storage.googleapis.com/amis-9189b-strapi/Week_39_25_Sept_2026_8fb3d2ea56/Week_39_25_Sept_2026_8fb3d2ea56.pdf",
+      "path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\Week_39_25_Sept_2026_8fb3d2ea56.pdf",
+      "bytes": 523523,
+      "tables": 4,
+      "text_path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\Week_39_25_Sept_2026_8fb3d2ea56.txt"
+    },
+    {
+      "url": "https://storage.googleapis.com/amis-9189b-strapi/Week_38_sept_2026_e1a3013777/Week_38_sept_2026_e1a3013777.pdf",
+      "path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\Week_38_sept_2026_e1a3013777.pdf",
+      "bytes": 526660,
+      "tables": 4,
+      "text_path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\Week_38_sept_2026_e1a3013777.txt"
+    },
+    {
+      "url": "https://storage.googleapis.com/amis-9189b-strapi/AMIS_news_summary_Week_29_757e0f6a50/AMIS_news_summary_Week_29_757e0f6a50.pdf",
+      "path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\AMIS_news_summary_Week_29_757e0f6a50.pdf",
+      "bytes": 1696359,
+      "tables": 1,
+      "text_path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\AMIS_news_summary_Week_29_757e0f6a50.txt"
+    },
+    {
+      "url": "https://storage.googleapis.com/amis-9189b-strapi/AMIS_summary_of_market_news_week_37_11sept26_b1cd9872cb/AMIS_summary_of_market_news_week_37_11sept26_b1cd9872cb.pdf",
+      "path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\AMIS_summary_of_market_news_week_37_11sept26_b1cd9872cb.pdf",
+      "bytes": 525663,
+      "tables": 4,
+      "text_path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\AMIS_summary_of_market_news_week_37_11sept26_b1cd9872cb.txt"
+    },
+    {
+      "url": "https://storage.googleapis.com/amis-9189b-strapi/AMIS_news_summary_Week_28_17bb81abf2/AMIS_news_summary_Week_28_17bb81abf2.pdf",
+      "path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\AMIS_news_summary_Week_28_17bb81abf2.pdf",
+      "bytes": 1698508,
+      "tables": 1,
+      "text_path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\AMIS_news_summary_Week_28_17bb81abf2.txt"
+    },
+    {
+      "url": "https://storage.googleapis.com/amis-9189b-strapi/AMIS_news_summary_Week_30_faee04a52c/AMIS_news_summary_Week_30_faee04a52c.pdf",
+      "path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\AMIS_news_summary_Week_30_faee04a52c.pdf",
+      "bytes": 1697294,
+      "tables": 1,
+      "text_path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\AMIS_news_summary_Week_30_faee04a52c.txt"
+    },
+    {
+      "url": "https://storage.googleapis.com/amis-9189b-strapi/AMIS_summary_of_market_news_week_35_Aug_2026_f48b5b3231/AMIS_summary_of_market_news_week_35_Aug_2026_f48b5b3231.pdf",
+      "path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\AMIS_summary_of_market_news_week_35_Aug_2026_f48b5b3231.pdf",
+      "bytes": 524148,
+      "tables": 4,
+      "text_path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\AMIS_summary_of_market_news_week_35_Aug_2026_f48b5b3231.txt"
+    },
+    {
+      "url": "https://storage.googleapis.com/amis-9189b-strapi/AMIS_summary_of_market_news_Week_34_August_2026_e19b1a5ed7/AMIS_summary_of_market_news_Week_34_August_2026_e19b1a5ed7.pdf",
+      "path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\AMIS_summary_of_market_news_Week_34_August_2026_e19b1a5ed7.pdf",
+      "bytes": 524243,
+      "tables": 4,
+      "text_path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\AMIS_summary_of_market_news_Week_34_August_2026_e19b1a5ed7.txt"
+    },
+    {
+      "url": "https://storage.googleapis.com/amis-9189b-strapi/News_Summary_Week_33_e9b36158ae/News_Summary_Week_33_e9b36158ae.pdf",
+      "path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\News_Summary_Week_33_e9b36158ae.pdf",
+      "bytes": 526064,
+      "tables": 4,
+      "text_path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\News_Summary_Week_33_e9b36158ae.txt"
+    },
+    {
+      "url": "https://storage.googleapis.com/amis-9189b-strapi/AMIS_market_news_week_32_August_2026_7581c5230a/AMIS_market_news_week_32_August_2026_7581c5230a.pdf",
+      "path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\AMIS_market_news_week_32_August_2026_7581c5230a.pdf",
+      "bytes": 709402,
+      "tables": 4,
+      "text_path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\AMIS_market_news_week_32_August_2026_7581c5230a.txt"
+    },
+    {
+      "url": "https://storage.googleapis.com/amis-9189b-strapi/AMIS_Weekly_News31_2026_c8febe17d5/AMIS_Weekly_News31_2026_c8febe17d5.pdf",
+      "path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\AMIS_Weekly_News31_2026_c8febe17d5.pdf",
+      "bytes": 523614,
+      "tables": 4,
+      "text_path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\AMIS_Weekly_News31_2026_c8febe17d5.txt"
+    },
+    {
+      "url": "https://storage.googleapis.com/amis-9189b-strapi/News_summary_week_30_539649e304/News_summary_week_30_539649e304.pdf",
+      "path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\News_summary_week_30_539649e304.pdf",
+      "bytes": 525790,
+      "tables": 4,
+      "text_path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\News_summary_week_30_539649e304.txt"
+    },
+    {
+      "url": "https://storage.googleapis.com/amis-9189b-strapi/File_2576b5bf8b/File_2576b5bf8b.pdf",
+      "path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\File_2576b5bf8b.pdf",
+      "bytes": 523529,
+      "tables": 4,
+      "text_path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\File_2576b5bf8b.txt"
+    },
+    {
+      "url": "https://storage.googleapis.com/amis-9189b-strapi/AMIS_weekly_news_100726_17e5126bb7/AMIS_weekly_news_100726_17e5126bb7.pdf",
+      "path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\AMIS_weekly_news_100726_17e5126bb7.pdf",
+      "bytes": 526010,
+      "tables": 4,
+      "text_path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\AMIS_weekly_news_100726_17e5126bb7.txt"
+    },
+    {
+      "url": "https://storage.googleapis.com/amis-9189b-strapi/Market_news_summary_Week_26_0a7ff4e43e/Market_news_summary_Week_26_0a7ff4e43e.pdf",
+      "path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\Market_news_summary_Week_26_0a7ff4e43e.pdf",
+      "bytes": 546986,
+      "tables": 4,
+      "text_path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\Market_news_summary_Week_26_0a7ff4e43e.txt"
+    },
+    {
+      "url": "https://storage.googleapis.com/amis-9189b-strapi/AMIS_market_news_week_25_469d5e4422/AMIS_market_news_week_25_469d5e4422.pdf",
+      "path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\AMIS_market_news_week_25_469d5e4422.pdf",
+      "bytes": 523829,
+      "tables": 4,
+      "text_path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\AMIS_market_news_week_25_469d5e4422.txt"
+    },
+    {
+      "url": "https://storage.googleapis.com/amis-9189b-strapi/Market_news_summary_week_24_7cb3650afb/Market_news_summary_week_24_7cb3650afb.pdf",
+      "path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\Market_news_summary_week_24_7cb3650afb.pdf",
+      "bytes": 72621,
+      "tables": 1,
+      "text_path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\Market_news_summary_week_24_7cb3650afb.txt"
+    },
+    {
+      "url": "https://storage.googleapis.com/amis-9189b-strapi/News_summary_week_22_aa20512104/News_summary_week_22_aa20512104.pdf",
+      "path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\News_summary_week_22_aa20512104.pdf",
+      "bytes": 526428,
+      "tables": 4,
+      "text_path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\News_summary_week_22_aa20512104.txt"
+    },
+    {
+      "url": "https://storage.googleapis.com/amis-9189b-strapi/News_summary_week_21_0e67bd2721/News_summary_week_21_0e67bd2721.pdf",
+      "path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\News_summary_week_21_0e67bd2721.pdf",
+      "bytes": 538074,
+      "tables": 4,
+      "text_path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\News_summary_week_21_0e67bd2721.txt"
+    },
+    {
+      "url": "https://storage.googleapis.com/amis-9189b-strapi/News_summary_week_20_1d9c61a850/News_summary_week_20_1d9c61a850.pdf",
+      "path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\News_summary_week_20_1d9c61a850.pdf",
+      "bytes": 526648,
+      "tables": 4,
+      "text_path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\News_summary_week_20_1d9c61a850.txt"
+    },
+    {
+      "url": "https://storage.googleapis.com/amis-9189b-strapi/News_summary_week_18_3591f76a66/News_summary_week_18_3591f76a66.pdf",
+      "path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\News_summary_week_18_3591f76a66.pdf",
+      "bytes": 548817,
+      "tables": 4,
+      "text_path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\News_summary_week_18_3591f76a66.txt"
+    },
+    {
+      "url": "https://storage.googleapis.com/amis-9189b-strapi/News_summary_week_17_e8d520920b/News_summary_week_17_e8d520920b.pdf",
+      "path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\News_summary_week_17_e8d520920b.pdf",
+      "bytes": 547924,
+      "tables": 4,
+      "text_path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\News_summary_week_17_e8d520920b.txt"
+    },
+    {
+      "url": "https://storage.googleapis.com/amis-9189b-strapi/News_summary_week_16_2026_ed53ef8b75/News_summary_week_16_2026_ed53ef8b75.pdf",
+      "path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\News_summary_week_16_2026_ed53ef8b75.pdf",
+      "bytes": 546923,
+      "tables": 4,
+      "text_path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\News_summary_week_16_2026_ed53ef8b75.txt"
+    },
+    {
+      "url": "https://storage.googleapis.com/amis-9189b-strapi/News_summary_week_15_2026_5e04d0f979/News_summary_week_15_2026_5e04d0f979.pdf",
+      "path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\News_summary_week_15_2026_5e04d0f979.pdf",
+      "bytes": 524417,
+      "tables": 4,
+      "text_path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\News_summary_week_15_2026_5e04d0f979.txt"
+    },
+    {
+      "url": "https://storage.googleapis.com/amis-9189b-strapi/News_summary_week_13_26_c570e41f23/News_summary_week_13_26_c570e41f23.pdf",
+      "path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\News_summary_week_13_26_c570e41f23.pdf",
+      "bytes": 545869,
+      "tables": 4,
+      "text_path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\News_summary_week_13_26_c570e41f23.txt"
+    },
+    {
+      "url": "https://storage.googleapis.com/amis-9189b-strapi/News_summary_week_12_26_4130dcef5a/News_summary_week_12_26_4130dcef5a.pdf",
+      "path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\News_summary_week_12_26_4130dcef5a.pdf",
+      "bytes": 523944,
+      "tables": 4,
+      "text_path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\News_summary_week_12_26_4130dcef5a.txt"
+    },
+    {
+      "url": "https://storage.googleapis.com/amis-9189b-strapi/File_19_7f9700395d/File_19_7f9700395d.pdf",
+      "path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\File_19_7f9700395d.pdf",
+      "bytes": 544318,
+      "tables": 4,
+      "text_path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\File_19_7f9700395d.txt"
+    },
+    {
+      "url": "https://storage.googleapis.com/amis-9189b-strapi/File_18_90163d9ebe/File_18_90163d9ebe.pdf",
+      "path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\File_18_90163d9ebe.pdf",
+      "bytes": 521528,
+      "tables": 4,
+      "text_path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\File_18_90163d9ebe.txt"
+    },
+    {
+      "url": "https://storage.googleapis.com/amis-9189b-strapi/File_17_8f0379fa9e/File_17_8f0379fa9e.pdf",
+      "path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\File_17_8f0379fa9e.pdf",
+      "bytes": 522561,
+      "tables": 4,
+      "text_path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\File_17_8f0379fa9e.txt"
+    },
+    {
+      "url": "https://storage.googleapis.com/amis-9189b-strapi/File_16_7a14709392/File_16_7a14709392.pdf",
+      "path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\File_16_7a14709392.pdf",
+      "bytes": 541883,
+      "tables": 4,
+      "text_path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\File_16_7a14709392.txt"
+    },
+    {
+      "url": "https://storage.googleapis.com/amis-9189b-strapi/File_15_fd60eb559e/File_15_fd60eb559e.pdf",
+      "path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\File_15_fd60eb559e.pdf",
+      "bytes": 521695,
+      "tables": 4,
+      "text_path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\File_15_fd60eb559e.txt"
+    },
+    {
+      "url": "https://storage.googleapis.com/amis-9189b-strapi/File_14_6bc8e304c2/File_14_6bc8e304c2.pdf",
+      "path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\File_14_6bc8e304c2.pdf",
+      "bytes": 522449,
+      "tables": 4,
+      "text_path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\File_14_6bc8e304c2.txt"
+    },
+    {
+      "url": "https://storage.googleapis.com/amis-9189b-strapi/File_13_95e953f9a9/File_13_95e953f9a9.pdf",
+      "path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\File_13_95e953f9a9.pdf",
+      "bytes": 524546,
+      "tables": 4,
+      "text_path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\File_13_95e953f9a9.txt"
+    },
+    {
+      "url": "https://storage.googleapis.com/amis-9189b-strapi/File_12_e3fd178ed1/File_12_e3fd178ed1.pdf",
+      "path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\File_12_e3fd178ed1.pdf",
+      "bytes": 521802,
+      "tables": 4,
+      "text_path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\File_12_e3fd178ed1.txt"
+    },
+    {
+      "url": "https://storage.googleapis.com/amis-9189b-strapi/File_11_08b9d1710d/File_11_08b9d1710d.pdf",
+      "path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\File_11_08b9d1710d.pdf",
+      "bytes": 522742,
+      "tables": 4,
+      "text_path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\File_11_08b9d1710d.txt"
+    },
+    {
+      "url": "https://storage.googleapis.com/amis-9189b-strapi/File_10_dabc8aa83d/File_10_dabc8aa83d.pdf",
+      "path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\File_10_dabc8aa83d.pdf",
+      "bytes": 537403,
+      "tables": 4,
+      "text_path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\File_10_dabc8aa83d.txt"
+    },
+    {
+      "url": "https://storage.googleapis.com/amis-9189b-strapi/AMIS_news_summary_Week_50_d0a98d9f64/AMIS_news_summary_Week_50_d0a98d9f64.pdf",
+      "path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\AMIS_news_summary_Week_50_d0a98d9f64.pdf",
+      "bytes": 525291,
+      "tables": 4,
+      "text_path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\AMIS_news_summary_Week_50_d0a98d9f64.txt"
+    },
+    {
+      "url": "https://storage.googleapis.com/amis-9189b-strapi/AMIS_news_summary_Week_48_994db795de/AMIS_news_summary_Week_48_994db795de.pdf",
+      "path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\AMIS_news_summary_Week_48_994db795de.pdf",
+      "bytes": 523765,
+      "tables": 4,
+      "text_path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\AMIS_news_summary_Week_48_994db795de.txt"
+    },
+    {
+      "url": "https://storage.googleapis.com/amis-9189b-strapi/AMIS_news_summary_Week_43_b970b127e7/AMIS_news_summary_Week_43_b970b127e7.pdf",
+      "path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\AMIS_news_summary_Week_43_b970b127e7.pdf",
+      "bytes": 523955,
+      "tables": 4,
+      "text_path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\AMIS_news_summary_Week_43_b970b127e7.txt"
+    },
+    {
+      "url": "https://storage.googleapis.com/amis-9189b-strapi/File_5_7530643473/File_5_7530643473.pdf",
+      "path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\File_5_7530643473.pdf",
+      "bytes": 522842,
+      "tables": 4,
+      "text_path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\File_5_7530643473.txt"
+    },
+    {
+      "url": "https://storage.googleapis.com/amis-9189b-strapi/Market_News_Summary_Week_44_October_2025_e1c9f9018a/Market_News_Summary_Week_44_October_2025_e1c9f9018a.pdf",
+      "path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\Market_News_Summary_Week_44_October_2025_e1c9f9018a.pdf",
+      "bytes": 523159,
+      "tables": 4,
+      "text_path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\Market_News_Summary_Week_44_October_2025_e1c9f9018a.txt"
+    },
+    {
+      "url": "https://storage.googleapis.com/amis-9189b-strapi/AMIS_news_summary_Week_42_68272ba236/AMIS_news_summary_Week_42_68272ba236.pdf",
+      "path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\AMIS_news_summary_Week_42_68272ba236.pdf",
+      "bytes": 524759,
+      "tables": 4,
+      "text_path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\AMIS_news_summary_Week_42_68272ba236.txt"
+    },
+    {
+      "url": "https://storage.googleapis.com/amis-9189b-strapi/AMIS_news_summary_Week_41_5dbf3e23d5/AMIS_news_summary_Week_41_5dbf3e23d5.pdf",
+      "path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\AMIS_news_summary_Week_41_5dbf3e23d5.pdf",
+      "bytes": 524784,
+      "tables": 4,
+      "text_path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\AMIS_news_summary_Week_41_5dbf3e23d5.txt"
+    },
+    {
+      "url": "https://storage.googleapis.com/amis-9189b-strapi/AMIS_news_summary_Week_39_58187ea112/AMIS_news_summary_Week_39_58187ea112.pdf",
+      "path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\AMIS_news_summary_Week_39_58187ea112.pdf",
+      "bytes": 524059,
+      "tables": 4,
+      "text_path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\AMIS_news_summary_Week_39_58187ea112.txt"
+    },
+    {
+      "url": "https://storage.googleapis.com/amis-9189b-strapi/AMIS_news_summary_Week_38_a8b582d943/AMIS_news_summary_Week_38_a8b582d943.pdf",
+      "path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\AMIS_news_summary_Week_38_a8b582d943.pdf",
+      "bytes": 521187,
+      "tables": 4,
+      "text_path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\AMIS_news_summary_Week_38_a8b582d943.txt"
+    },
+    {
+      "url": "https://storage.googleapis.com/amis-9189b-strapi/AMIS_news_summary_Week_37_7ddc6d975e/AMIS_news_summary_Week_37_7ddc6d975e.pdf",
+      "path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\AMIS_news_summary_Week_37_7ddc6d975e.pdf",
+      "bytes": 535768,
+      "tables": 4,
+      "text_path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\AMIS_news_summary_Week_37_7ddc6d975e.txt"
+    },
+    {
+      "url": "https://storage.googleapis.com/amis-9189b-strapi/AMIS_news_summary_Week_35_0b50701bde/AMIS_news_summary_Week_35_0b50701bde.pdf",
+      "path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\AMIS_news_summary_Week_35_0b50701bde.pdf",
+      "bytes": 522707,
+      "tables": 4,
+      "text_path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\AMIS_news_summary_Week_35_0b50701bde.txt"
+    },
+    {
+      "url": "https://storage.googleapis.com/amis-9189b-strapi/AMIS_news_summary_Week_34_1a1ab91059/AMIS_news_summary_Week_34_1a1ab91059.pdf",
+      "path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\AMIS_news_summary_Week_34_1a1ab91059.pdf",
+      "bytes": 523465,
+      "tables": 4,
+      "text_path": "data\\amis\\fym6xgtetyjny0hvsqc2aagk\\AMIS_news_summary_Week_34_1a1ab91059.txt"
+    }
+  ]
+}
