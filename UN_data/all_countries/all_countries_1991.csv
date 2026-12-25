@@ -1,0 +1,1110 @@
+﻿refYear,reporterCode,reporterISO,reporterDesc,partnerCode,partnerISO,partnerDesc,flowCode,flowDesc,classificationCode,cmdCode,cmdDesc,primaryValue,cifvalue,fobvalue,netWgt,qty,qtyUnitAbbr
+1991,36,AUS,Australia,0,W00,World,M,Import,H0,25,"Salt; sulphur; earths, stone; plastering materials, lime and cement",82715185.0,,82715185.0,,,N/A
+1991,36,AUS,Australia,0,W00,World,X,Export,H0,25,"Salt; sulphur; earths, stone; plastering materials, lime and cement",227255482.0,,227255482.0,,,N/A
+1991,50,BGD,Bangladesh,0,W00,World,M,Import,H0,25,"Salt; sulphur; earths, stone; plastering materials, lime and cement",140540320.0,140540320.0,,,,N/A
+1991,76,BRA,Brazil,0,W00,World,M,Import,H0,25,"Salt; sulphur; earths, stone; plastering materials, lime and cement",165421440.0,165421440.0,,,,N/A
+1991,76,BRA,Brazil,0,W00,World,X,Export,H0,25,"Salt; sulphur; earths, stone; plastering materials, lime and cement",139253456.0,,139253456.0,,,N/A
+1991,36,AUS,Australia,0,W00,World,M,Import,H0,26,"Ores, slag and ash",70011471.0,,70011471.0,,,N/A
+1991,36,AUS,Australia,0,W00,World,X,Export,H0,26,"Ores, slag and ash",3797393280.0,,3797393280.0,,,N/A
+1991,50,BGD,Bangladesh,0,W00,World,M,Import,H0,26,"Ores, slag and ash",217274.0,217274.0,,,,N/A
+1991,76,BRA,Brazil,0,W00,World,M,Import,H0,26,"Ores, slag and ash",352142144.0,352142144.0,,,,N/A
+1991,76,BRA,Brazil,0,W00,World,X,Export,H0,26,"Ores, slag and ash",2869615616.0,,2869615616.0,,,N/A
+1991,36,AUS,Australia,0,W00,World,M,Import,H0,27,"Mineral fuels, mineral oils and products of their distillation; bituminous substances; mineral waxes",2292457970.0,,2292457970.0,,,N/A
+1991,36,AUS,Australia,0,W00,World,X,Export,H0,27,"Mineral fuels, mineral oils and products of their distillation; bituminous substances; mineral waxes",8445304676.0,,8445304676.0,,,N/A
+1991,50,BGD,Bangladesh,0,W00,World,M,Import,H0,27,"Mineral fuels, mineral oils and products of their distillation; bituminous substances; mineral waxes",362396238.0,362396238.0,,,,N/A
+1991,50,BGD,Bangladesh,0,W00,World,X,Export,H0,27,"Mineral fuels, mineral oils and products of their distillation; bituminous substances; mineral waxes",34856248.0,,34856248.0,,,N/A
+1991,76,BRA,Brazil,0,W00,World,M,Import,H0,27,"Mineral fuels, mineral oils and products of their distillation; bituminous substances; mineral waxes",5496079360.0,5496079360.0,,,,N/A
+1991,76,BRA,Brazil,0,W00,World,X,Export,H0,27,"Mineral fuels, mineral oils and products of their distillation; bituminous substances; mineral waxes",436336448.0,,436336448.0,,,N/A
+1991,36,AUS,Australia,0,W00,World,M,Import,H0,71,"Natural, cultured pearls; precious, semi-precious stones; precious metals, metals clad with precious metal, and articles thereof; imitation jewellery; coin",981815431.0,,981815431.0,,,N/A
+1991,36,AUS,Australia,0,W00,World,X,Export,H0,71,"Natural, cultured pearls; precious, semi-precious stones; precious metals, metals clad with precious metal, and articles thereof; imitation jewellery; coin",3272372886.0,,3272372886.0,,,N/A
+1991,50,BGD,Bangladesh,0,W00,World,M,Import,H0,71,"Natural, cultured pearls; precious, semi-precious stones; precious metals, metals clad with precious metal, and articles thereof; imitation jewellery; coin",240493.0,240493.0,,,,N/A
+1991,76,BRA,Brazil,0,W00,World,M,Import,H0,71,"Natural, cultured pearls; precious, semi-precious stones; precious metals, metals clad with precious metal, and articles thereof; imitation jewellery; coin",48842196.0,48842196.0,,,,N/A
+1991,76,BRA,Brazil,0,W00,World,X,Export,H0,71,"Natural, cultured pearls; precious, semi-precious stones; precious metals, metals clad with precious metal, and articles thereof; imitation jewellery; coin",160373120.0,,160373120.0,,,N/A
+1991,36,AUS,Australia,0,W00,World,M,Import,H0,72,Iron and steel,518212448.0,,518212448.0,,,N/A
+1991,36,AUS,Australia,0,W00,World,X,Export,H0,72,Iron and steel,919355375.0,,919355375.0,,,N/A
+1991,50,BGD,Bangladesh,0,W00,World,M,Import,H0,72,Iron and steel,124040793.0,124040793.0,,,,N/A
+1991,76,BRA,Brazil,0,W00,World,M,Import,H0,72,Iron and steel,188271520.0,188271520.0,,,,N/A
+1991,76,BRA,Brazil,0,W00,World,X,Export,H0,72,Iron and steel,3850473216.0,,3850473216.0,,,N/A
+1991,36,AUS,Australia,0,W00,World,M,Import,H0,73,Iron or steel articles,583659792.0,,583659792.0,,,N/A
+1991,36,AUS,Australia,0,W00,World,X,Export,H0,73,Iron or steel articles,314892490.0,,314892490.0,,,N/A
+1991,50,BGD,Bangladesh,0,W00,World,M,Import,H0,73,Iron or steel articles,97382415.0,97382415.0,,,,N/A
+1991,50,BGD,Bangladesh,0,W00,World,X,Export,H0,73,Iron or steel articles,1883529.0,,1883529.0,,,N/A
+1991,76,BRA,Brazil,0,W00,World,M,Import,H0,73,Iron or steel articles,190221200.0,190221200.0,,,,N/A
+1991,76,BRA,Brazil,0,W00,World,X,Export,H0,73,Iron or steel articles,466510752.0,,466510752.0,,,N/A
+1991,36,AUS,Australia,0,W00,World,M,Import,H0,74,Copper and articles thereof,108528485.0,,108528485.0,,,N/A
+1991,36,AUS,Australia,0,W00,World,X,Export,H0,74,Copper and articles thereof,561986677.0,,561986677.0,,,N/A
+1991,50,BGD,Bangladesh,0,W00,World,M,Import,H0,74,Copper and articles thereof,6186439.0,6186439.0,,,,N/A
+1991,76,BRA,Brazil,0,W00,World,M,Import,H0,74,Copper and articles thereof,233695920.0,233695920.0,,,,N/A
+1991,76,BRA,Brazil,0,W00,World,X,Export,H0,74,Copper and articles thereof,220208352.0,,220208352.0,,,N/A
+1991,36,AUS,Australia,0,W00,World,M,Import,H0,75,Nickel and articles thereof,18916084.0,,18916084.0,,,N/A
+1991,36,AUS,Australia,0,W00,World,X,Export,H0,75,Nickel and articles thereof,418868127.0,,418868127.0,,,N/A
+1991,50,BGD,Bangladesh,0,W00,World,M,Import,H0,75,Nickel and articles thereof,233404.0,233404.0,,,,N/A
+1991,76,BRA,Brazil,0,W00,World,M,Import,H0,75,Nickel and articles thereof,46231120.0,46231120.0,,,,N/A
+1991,76,BRA,Brazil,0,W00,World,X,Export,H0,75,Nickel and articles thereof,22327554.0,,22327554.0,,,N/A
+1991,36,AUS,Australia,0,W00,World,M,Import,H0,76,Aluminium and articles thereof,160832516.0,,160832516.0,,,N/A
+1991,36,AUS,Australia,0,W00,World,X,Export,H0,76,Aluminium and articles thereof,1665962800.0,,1665962800.0,,,N/A
+1991,50,BGD,Bangladesh,0,W00,World,M,Import,H0,76,Aluminium and articles thereof,34341548.0,34341548.0,,,,N/A
+1991,50,BGD,Bangladesh,0,W00,World,X,Export,H0,76,Aluminium and articles thereof,23477.0,,23477.0,,,N/A
+1991,76,BRA,Brazil,0,W00,World,M,Import,H0,76,Aluminium and articles thereof,95695072.0,95695072.0,,,,N/A
+1991,76,BRA,Brazil,0,W00,World,X,Export,H0,76,Aluminium and articles thereof,1146786304.0,,1146786304.0,,,N/A
+1991,36,AUS,Australia,0,W00,World,M,Import,H0,78,Lead and articles thereof,1879262.0,,1879262.0,,,N/A
+1991,36,AUS,Australia,0,W00,World,X,Export,H0,78,Lead and articles thereof,221739336.0,,221739336.0,,,N/A
+1991,50,BGD,Bangladesh,0,W00,World,M,Import,H0,78,Lead and articles thereof,1105602.0,1105602.0,,,,N/A
+1991,50,BGD,Bangladesh,0,W00,World,X,Export,H0,78,Lead and articles thereof,36622.0,,36622.0,,,N/A
+1991,76,BRA,Brazil,0,W00,World,M,Import,H0,78,Lead and articles thereof,15632140.0,15632140.0,,,,N/A
+1991,76,BRA,Brazil,0,W00,World,X,Export,H0,78,Lead and articles thereof,1595749.0,,1595749.0,,,N/A
+1991,36,AUS,Australia,0,W00,World,M,Import,H0,79,Zinc and articles thereof,3731973.0,,3731973.0,,,N/A
+1991,36,AUS,Australia,0,W00,World,X,Export,H0,79,Zinc and articles thereof,274044843.0,,274044843.0,,,N/A
+1991,50,BGD,Bangladesh,0,W00,World,M,Import,H0,79,Zinc and articles thereof,18800352.0,18800352.0,,,,N/A
+1991,76,BRA,Brazil,0,W00,World,M,Import,H0,79,Zinc and articles thereof,15227988.0,15227988.0,,,,N/A
+1991,76,BRA,Brazil,0,W00,World,X,Export,H0,79,Zinc and articles thereof,56291132.0,,56291132.0,,,N/A
+1991,36,AUS,Australia,0,W00,World,M,Import,H0,80,Tin; articles thereof,14483432.0,,14483432.0,,,N/A
+1991,36,AUS,Australia,0,W00,World,X,Export,H0,80,Tin; articles thereof,6693022.0,,6693022.0,,,N/A
+1991,50,BGD,Bangladesh,0,W00,World,M,Import,H0,80,Tin; articles thereof,973715.0,973715.0,,,,N/A
+1991,76,BRA,Brazil,0,W00,World,M,Import,H0,80,Tin; articles thereof,242271.0,242271.0,,,,N/A
+1991,76,BRA,Brazil,0,W00,World,X,Export,H0,80,Tin; articles thereof,104817016.0,,104817016.0,,,N/A
+1991,36,AUS,Australia,0,W00,World,M,Import,H0,81,"Metals; n.e.s., cermets and articles thereof",34682051.0,,34682051.0,,,N/A
+1991,36,AUS,Australia,0,W00,World,X,Export,H0,81,"Metals; n.e.s., cermets and articles thereof",7858353.0,,7858353.0,,,N/A
+1991,50,BGD,Bangladesh,0,W00,World,M,Import,H0,81,"Metals; n.e.s., cermets and articles thereof",615121.0,615121.0,,,,N/A
+1991,76,BRA,Brazil,0,W00,World,M,Import,H0,81,"Metals; n.e.s., cermets and articles thereof",47029904.0,47029904.0,,,,N/A
+1991,76,BRA,Brazil,0,W00,World,X,Export,H0,81,"Metals; n.e.s., cermets and articles thereof",12112124.0,,12112124.0,,,N/A
+1991,36,AUS,Australia,0,W00,World,M,Import,H0,82,"Tools, implements, cutlery, spoons and forks, of base metal; parts thereof, of base metal",290570316.0,,290570316.0,,,N/A
+1991,36,AUS,Australia,0,W00,World,X,Export,H0,82,"Tools, implements, cutlery, spoons and forks, of base metal; parts thereof, of base metal",38788231.0,,38788231.0,,,N/A
+1991,50,BGD,Bangladesh,0,W00,World,M,Import,H0,82,"Tools, implements, cutlery, spoons and forks, of base metal; parts thereof, of base metal",5272275.0,5272275.0,,,,N/A
+1991,50,BGD,Bangladesh,0,W00,World,X,Export,H0,82,"Tools, implements, cutlery, spoons and forks, of base metal; parts thereof, of base metal",12429.0,,12429.0,,,N/A
+1991,76,BRA,Brazil,0,W00,World,M,Import,H0,82,"Tools, implements, cutlery, spoons and forks, of base metal; parts thereof, of base metal",116616120.0,116616120.0,,,,N/A
+1991,76,BRA,Brazil,0,W00,World,X,Export,H0,82,"Tools, implements, cutlery, spoons and forks, of base metal; parts thereof, of base metal",145722720.0,,145722720.0,,,N/A
+1991,36,AUS,Australia,0,W00,World,M,Import,H0,83,Metal; miscellaneous products of base metal,191746617.0,,191746617.0,,,N/A
+1991,36,AUS,Australia,0,W00,World,X,Export,H0,83,Metal; miscellaneous products of base metal,48832052.0,,48832052.0,,,N/A
+1991,50,BGD,Bangladesh,0,W00,World,M,Import,H0,83,Metal; miscellaneous products of base metal,3205885.0,3205885.0,,,,N/A
+1991,50,BGD,Bangladesh,0,W00,World,X,Export,H0,83,Metal; miscellaneous products of base metal,765.0,,765.0,,,N/A
+1991,76,BRA,Brazil,0,W00,World,M,Import,H0,83,Metal; miscellaneous products of base metal,24139710.0,24139710.0,,,,N/A
+1991,76,BRA,Brazil,0,W00,World,X,Export,H0,83,Metal; miscellaneous products of base metal,30908872.0,,30908872.0,,,N/A
+1991,124,CAN,Canada,0,W00,World,M,Import,H0,25,"Salt; sulphur; earths, stone; plastering materials, lime and cement",337005032.0,,337005032.0,,,N/A
+1991,124,CAN,Canada,0,W00,World,X,Export,H0,25,"Salt; sulphur; earths, stone; plastering materials, lime and cement",1189869432.0,,1189869432.0,,,N/A
+1991,144,LKA,Sri Lanka,0,W00,World,M,Import,H0,25,"Salt; sulphur; earths, stone; plastering materials, lime and cement",48140470.0,48140470.0,,,,N/A
+1991,144,LKA,Sri Lanka,0,W00,World,X,Export,H0,25,"Salt; sulphur; earths, stone; plastering materials, lime and cement",5058363.0,,5058363.0,,,N/A
+1991,152,CHL,Chile,0,W00,World,M,Import,H0,25,"Salt; sulphur; earths, stone; plastering materials, lime and cement",30644500.0,30644500.0,,,,N/A
+1991,152,CHL,Chile,0,W00,World,X,Export,H0,25,"Salt; sulphur; earths, stone; plastering materials, lime and cement",13968218.0,,13968218.0,,,N/A
+1991,170,COL,Colombia,0,W00,World,M,Import,H0,25,"Salt; sulphur; earths, stone; plastering materials, lime and cement",41256040.0,41256040.0,,,,N/A
+1991,170,COL,Colombia,0,W00,World,X,Export,H0,25,"Salt; sulphur; earths, stone; plastering materials, lime and cement",49506812.0,,49506812.0,,,N/A
+1991,196,CYP,Cyprus,0,W00,World,M,Import,H0,25,"Salt; sulphur; earths, stone; plastering materials, lime and cement",10587876.0,10587876.0,,,,N/A
+1991,196,CYP,Cyprus,0,W00,World,X,Export,H0,25,"Salt; sulphur; earths, stone; plastering materials, lime and cement",15302251.0,,15302251.0,,,N/A
+1991,208,DNK,Denmark,0,W00,World,M,Import,H0,25,"Salt; sulphur; earths, stone; plastering materials, lime and cement",118940488.0,118940488.0,,,,N/A
+1991,208,DNK,Denmark,0,W00,World,X,Export,H0,25,"Salt; sulphur; earths, stone; plastering materials, lime and cement",126297384.0,,126297384.0,,,N/A
+1991,124,CAN,Canada,0,W00,World,M,Import,H0,26,"Ores, slag and ash",630568038.0,,630568038.0,,,N/A
+1991,124,CAN,Canada,0,W00,World,X,Export,H0,26,"Ores, slag and ash",2157842868.0,,2157842868.0,,,N/A
+1991,144,LKA,Sri Lanka,0,W00,World,M,Import,H0,26,"Ores, slag and ash",530548.0,530548.0,,,,N/A
+1991,144,LKA,Sri Lanka,0,W00,World,X,Export,H0,26,"Ores, slag and ash",1102004.0,,1102004.0,,,N/A
+1991,152,CHL,Chile,0,W00,World,M,Import,H0,26,"Ores, slag and ash",5025502.0,5025502.0,,,,N/A
+1991,152,CHL,Chile,0,W00,World,X,Export,H0,26,"Ores, slag and ash",1183833856.0,,1183833856.0,,,N/A
+1991,170,COL,Colombia,0,W00,World,M,Import,H0,26,"Ores, slag and ash",3806544.0,3806544.0,,,,N/A
+1991,170,COL,Colombia,0,W00,World,X,Export,H0,26,"Ores, slag and ash",5964868.0,,5964868.0,,,N/A
+1991,196,CYP,Cyprus,0,W00,World,M,Import,H0,26,"Ores, slag and ash",29.0,29.0,,,,N/A
+1991,196,CYP,Cyprus,0,W00,World,X,Export,H0,26,"Ores, slag and ash",68942.0,,68942.0,,,N/A
+1991,208,DNK,Denmark,0,W00,World,M,Import,H0,26,"Ores, slag and ash",7768359.0,7768359.0,,,,N/A
+1991,208,DNK,Denmark,0,W00,World,X,Export,H0,26,"Ores, slag and ash",3543500.0,,3543500.0,,,N/A
+1991,124,CAN,Canada,0,W00,World,M,Import,H0,27,"Mineral fuels, mineral oils and products of their distillation; bituminous substances; mineral waxes",5750782048.0,,5750782048.0,,,N/A
+1991,124,CAN,Canada,0,W00,World,X,Export,H0,27,"Mineral fuels, mineral oils and products of their distillation; bituminous substances; mineral waxes",13676075305.0,,13676075305.0,,,N/A
+1991,144,LKA,Sri Lanka,0,W00,World,M,Import,H0,27,"Mineral fuels, mineral oils and products of their distillation; bituminous substances; mineral waxes",339252762.0,339252762.0,,,,N/A
+1991,144,LKA,Sri Lanka,0,W00,World,X,Export,H0,27,"Mineral fuels, mineral oils and products of their distillation; bituminous substances; mineral waxes",27466442.0,,27466442.0,,,N/A
+1991,152,CHL,Chile,0,W00,World,M,Import,H0,27,"Mineral fuels, mineral oils and products of their distillation; bituminous substances; mineral waxes",1111505280.0,1111505280.0,,,,N/A
+1991,152,CHL,Chile,0,W00,World,X,Export,H0,27,"Mineral fuels, mineral oils and products of their distillation; bituminous substances; mineral waxes",45481256.0,,45481256.0,,,N/A
+1991,170,COL,Colombia,0,W00,World,M,Import,H0,27,"Mineral fuels, mineral oils and products of their distillation; bituminous substances; mineral waxes",297330592.0,297330592.0,,,,N/A
+1991,170,COL,Colombia,0,W00,World,X,Export,H0,27,"Mineral fuels, mineral oils and products of their distillation; bituminous substances; mineral waxes",2090862976.0,,2090862976.0,,,N/A
+1991,196,CYP,Cyprus,0,W00,World,M,Import,H0,27,"Mineral fuels, mineral oils and products of their distillation; bituminous substances; mineral waxes",270095744.0,270095744.0,,,,N/A
+1991,196,CYP,Cyprus,0,W00,World,X,Export,H0,27,"Mineral fuels, mineral oils and products of their distillation; bituminous substances; mineral waxes",43607328.0,,43607328.0,,,N/A
+1991,208,DNK,Denmark,0,W00,World,M,Import,H0,27,"Mineral fuels, mineral oils and products of their distillation; bituminous substances; mineral waxes",1697593472.0,1697593472.0,,,,N/A
+1991,208,DNK,Denmark,0,W00,World,X,Export,H0,27,"Mineral fuels, mineral oils and products of their distillation; bituminous substances; mineral waxes",1288517888.0,,1288517888.0,,,N/A
+1991,124,CAN,Canada,0,W00,World,M,Import,H0,71,"Natural, cultured pearls; precious, semi-precious stones; precious metals, metals clad with precious metal, and articles thereof; imitation jewellery; coin",979795047.0,,979795047.0,,,N/A
+1991,124,CAN,Canada,0,W00,World,X,Export,H0,71,"Natural, cultured pearls; precious, semi-precious stones; precious metals, metals clad with precious metal, and articles thereof; imitation jewellery; coin",2282864558.0,,2282864558.0,,,N/A
+1991,144,LKA,Sri Lanka,0,W00,World,M,Import,H0,71,"Natural, cultured pearls; precious, semi-precious stones; precious metals, metals clad with precious metal, and articles thereof; imitation jewellery; coin",79908382.0,79908382.0,,,,N/A
+1991,144,LKA,Sri Lanka,0,W00,World,X,Export,H0,71,"Natural, cultured pearls; precious, semi-precious stones; precious metals, metals clad with precious metal, and articles thereof; imitation jewellery; coin",132557078.0,,132557078.0,,,N/A
+1991,152,CHL,Chile,0,W00,World,M,Import,H0,71,"Natural, cultured pearls; precious, semi-precious stones; precious metals, metals clad with precious metal, and articles thereof; imitation jewellery; coin",4561039.0,4561039.0,,,,N/A
+1991,152,CHL,Chile,0,W00,World,X,Export,H0,71,"Natural, cultured pearls; precious, semi-precious stones; precious metals, metals clad with precious metal, and articles thereof; imitation jewellery; coin",474852544.0,,474852544.0,,,N/A
+1991,170,COL,Colombia,0,W00,World,M,Import,H0,71,"Natural, cultured pearls; precious, semi-precious stones; precious metals, metals clad with precious metal, and articles thereof; imitation jewellery; coin",4341855.0,4341855.0,,,,N/A
+1991,170,COL,Colombia,0,W00,World,X,Export,H0,71,"Natural, cultured pearls; precious, semi-precious stones; precious metals, metals clad with precious metal, and articles thereof; imitation jewellery; coin",162749280.0,,162749280.0,,,N/A
+1991,196,CYP,Cyprus,0,W00,World,M,Import,H0,71,"Natural, cultured pearls; precious, semi-precious stones; precious metals, metals clad with precious metal, and articles thereof; imitation jewellery; coin",44856408.0,44856408.0,,,,N/A
+1991,196,CYP,Cyprus,0,W00,World,X,Export,H0,71,"Natural, cultured pearls; precious, semi-precious stones; precious metals, metals clad with precious metal, and articles thereof; imitation jewellery; coin",5636442.0,,5636442.0,,,N/A
+1991,208,DNK,Denmark,0,W00,World,M,Import,H0,71,"Natural, cultured pearls; precious, semi-precious stones; precious metals, metals clad with precious metal, and articles thereof; imitation jewellery; coin",68924208.0,68924208.0,,,,N/A
+1991,208,DNK,Denmark,0,W00,World,X,Export,H0,71,"Natural, cultured pearls; precious, semi-precious stones; precious metals, metals clad with precious metal, and articles thereof; imitation jewellery; coin",73106680.0,,73106680.0,,,N/A
+1991,124,CAN,Canada,0,W00,World,M,Import,H0,72,Iron and steel,1567514774.0,,1567514774.0,,,N/A
+1991,124,CAN,Canada,0,W00,World,X,Export,H0,72,Iron and steel,1902360350.0,,1902360350.0,,,N/A
+1991,144,LKA,Sri Lanka,0,W00,World,M,Import,H0,72,Iron and steel,73034514.0,73034514.0,,,,N/A
+1991,144,LKA,Sri Lanka,0,W00,World,X,Export,H0,72,Iron and steel,4471236.0,,4471236.0,,,N/A
+1991,152,CHL,Chile,0,W00,World,M,Import,H0,72,Iron and steel,200532512.0,200532512.0,,,,N/A
+1991,152,CHL,Chile,0,W00,World,X,Export,H0,72,Iron and steel,76090592.0,,76090592.0,,,N/A
+1991,170,COL,Colombia,0,W00,World,M,Import,H0,72,Iron and steel,225706128.0,225706128.0,,,,N/A
+1991,170,COL,Colombia,0,W00,World,X,Export,H0,72,Iron and steel,176047168.0,,176047168.0,,,N/A
+1991,196,CYP,Cyprus,0,W00,World,M,Import,H0,72,Iron and steel,71325040.0,71325040.0,,,,N/A
+1991,196,CYP,Cyprus,0,W00,World,X,Export,H0,72,Iron and steel,1984074.0,,1984074.0,,,N/A
+1991,208,DNK,Denmark,0,W00,World,M,Import,H0,72,Iron and steel,998751616.0,998751616.0,,,,N/A
+1991,208,DNK,Denmark,0,W00,World,X,Export,H0,72,Iron and steel,338774688.0,,338774688.0,,,N/A
+1991,124,CAN,Canada,0,W00,World,M,Import,H0,73,Iron or steel articles,2197455297.0,,2197455297.0,,,N/A
+1991,124,CAN,Canada,0,W00,World,X,Export,H0,73,Iron or steel articles,1469954853.0,,1469954853.0,,,N/A
+1991,144,LKA,Sri Lanka,0,W00,World,M,Import,H0,73,Iron or steel articles,46125783.0,46125783.0,,,,N/A
+1991,144,LKA,Sri Lanka,0,W00,World,X,Export,H0,73,Iron or steel articles,9657795.0,,9657795.0,,,N/A
+1991,152,CHL,Chile,0,W00,World,M,Import,H0,73,Iron or steel articles,127734032.0,127734032.0,,,,N/A
+1991,152,CHL,Chile,0,W00,World,X,Export,H0,73,Iron or steel articles,15905524.0,,15905524.0,,,N/A
+1991,170,COL,Colombia,0,W00,World,M,Import,H0,73,Iron or steel articles,116712280.0,116712280.0,,,,N/A
+1991,170,COL,Colombia,0,W00,World,X,Export,H0,73,Iron or steel articles,24655336.0,,24655336.0,,,N/A
+1991,196,CYP,Cyprus,0,W00,World,M,Import,H0,73,Iron or steel articles,50869696.0,50869696.0,,,,N/A
+1991,196,CYP,Cyprus,0,W00,World,X,Export,H0,73,Iron or steel articles,5131596.0,,5131596.0,,,N/A
+1991,208,DNK,Denmark,0,W00,World,M,Import,H0,73,Iron or steel articles,799341632.0,799341632.0,,,,N/A
+1991,208,DNK,Denmark,0,W00,World,X,Export,H0,73,Iron or steel articles,842519872.0,,842519872.0,,,N/A
+1991,124,CAN,Canada,0,W00,World,M,Import,H0,74,Copper and articles thereof,389024767.0,,389024767.0,,,N/A
+1991,124,CAN,Canada,0,W00,World,X,Export,H0,74,Copper and articles thereof,1251843223.0,,1251843223.0,,,N/A
+1991,144,LKA,Sri Lanka,0,W00,World,M,Import,H0,74,Copper and articles thereof,8299543.0,8299543.0,,,,N/A
+1991,144,LKA,Sri Lanka,0,W00,World,X,Export,H0,74,Copper and articles thereof,2329672.0,,2329672.0,,,N/A
+1991,152,CHL,Chile,0,W00,World,M,Import,H0,74,Copper and articles thereof,4096698.0,4096698.0,,,,N/A
+1991,152,CHL,Chile,0,W00,World,X,Export,H0,74,Copper and articles thereof,2914264832.0,,2914264832.0,,,N/A
+1991,170,COL,Colombia,0,W00,World,M,Import,H0,74,Copper and articles thereof,50706280.0,50706280.0,,,,N/A
+1991,170,COL,Colombia,0,W00,World,X,Export,H0,74,Copper and articles thereof,6678431.0,,6678431.0,,,N/A
+1991,196,CYP,Cyprus,0,W00,World,M,Import,H0,74,Copper and articles thereof,9391080.0,9391080.0,,,,N/A
+1991,196,CYP,Cyprus,0,W00,World,X,Export,H0,74,Copper and articles thereof,2067797.0,,2067797.0,,,N/A
+1991,208,DNK,Denmark,0,W00,World,M,Import,H0,74,Copper and articles thereof,177539696.0,177539696.0,,,,N/A
+1991,208,DNK,Denmark,0,W00,World,X,Export,H0,74,Copper and articles thereof,83566304.0,,83566304.0,,,N/A
+1991,124,CAN,Canada,0,W00,World,M,Import,H0,75,Nickel and articles thereof,233300858.0,,233300858.0,,,N/A
+1991,124,CAN,Canada,0,W00,World,X,Export,H0,75,Nickel and articles thereof,1238359745.0,,1238359745.0,,,N/A
+1991,144,LKA,Sri Lanka,0,W00,World,M,Import,H0,75,Nickel and articles thereof,232583.0,232583.0,,,,N/A
+1991,152,CHL,Chile,0,W00,World,M,Import,H0,75,Nickel and articles thereof,1754745.0,1754745.0,,,,N/A
+1991,152,CHL,Chile,0,W00,World,X,Export,H0,75,Nickel and articles thereof,5460.0,,5460.0,,,N/A
+1991,170,COL,Colombia,0,W00,World,M,Import,H0,75,Nickel and articles thereof,3907092.0,3907092.0,,,,N/A
+1991,170,COL,Colombia,0,W00,World,X,Export,H0,75,Nickel and articles thereof,6990.0,,6990.0,,,N/A
+1991,196,CYP,Cyprus,0,W00,World,M,Import,H0,75,Nickel and articles thereof,111679.0,111679.0,,,,N/A
+1991,208,DNK,Denmark,0,W00,World,M,Import,H0,75,Nickel and articles thereof,7918995.0,7918995.0,,,,N/A
+1991,208,DNK,Denmark,0,W00,World,X,Export,H0,75,Nickel and articles thereof,351687.0,,351687.0,,,N/A
+1991,124,CAN,Canada,0,W00,World,M,Import,H0,76,Aluminium and articles thereof,1163157356.0,,1163157356.0,,,N/A
+1991,124,CAN,Canada,0,W00,World,X,Export,H0,76,Aluminium and articles thereof,2915550177.0,,2915550177.0,,,N/A
+1991,144,LKA,Sri Lanka,0,W00,World,M,Import,H0,76,Aluminium and articles thereof,24409705.0,24409705.0,,,,N/A
+1991,144,LKA,Sri Lanka,0,W00,World,X,Export,H0,76,Aluminium and articles thereof,466964.0,,466964.0,,,N/A
+1991,152,CHL,Chile,0,W00,World,M,Import,H0,76,Aluminium and articles thereof,63496424.0,63496424.0,,,,N/A
+1991,152,CHL,Chile,0,W00,World,X,Export,H0,76,Aluminium and articles thereof,4183012.0,,4183012.0,,,N/A
+1991,170,COL,Colombia,0,W00,World,M,Import,H0,76,Aluminium and articles thereof,73663616.0,73663616.0,,,,N/A
+1991,170,COL,Colombia,0,W00,World,X,Export,H0,76,Aluminium and articles thereof,12901418.0,,12901418.0,,,N/A
+1991,196,CYP,Cyprus,0,W00,World,M,Import,H0,76,Aluminium and articles thereof,32840248.0,32840248.0,,,,N/A
+1991,196,CYP,Cyprus,0,W00,World,X,Export,H0,76,Aluminium and articles thereof,3877423.0,,3877423.0,,,N/A
+1991,208,DNK,Denmark,0,W00,World,M,Import,H0,76,Aluminium and articles thereof,412778144.0,412778144.0,,,,N/A
+1991,208,DNK,Denmark,0,W00,World,X,Export,H0,76,Aluminium and articles thereof,333445280.0,,333445280.0,,,N/A
+1991,124,CAN,Canada,0,W00,World,M,Import,H0,78,Lead and articles thereof,17676557.0,,17676557.0,,,N/A
+1991,124,CAN,Canada,0,W00,World,X,Export,H0,78,Lead and articles thereof,75907634.0,,75907634.0,,,N/A
+1991,144,LKA,Sri Lanka,0,W00,World,M,Import,H0,78,Lead and articles thereof,1006845.0,1006845.0,,,,N/A
+1991,144,LKA,Sri Lanka,0,W00,World,X,Export,H0,78,Lead and articles thereof,8847.0,,8847.0,,,N/A
+1991,152,CHL,Chile,0,W00,World,M,Import,H0,78,Lead and articles thereof,6946674.0,6946674.0,,,,N/A
+1991,152,CHL,Chile,0,W00,World,X,Export,H0,78,Lead and articles thereof,421556.0,,421556.0,,,N/A
+1991,170,COL,Colombia,0,W00,World,M,Import,H0,78,Lead and articles thereof,2079830.0,2079830.0,,,,N/A
+1991,170,COL,Colombia,0,W00,World,X,Export,H0,78,Lead and articles thereof,221694.0,,221694.0,,,N/A
+1991,196,CYP,Cyprus,0,W00,World,M,Import,H0,78,Lead and articles thereof,1117815.0,1117815.0,,,,N/A
+1991,196,CYP,Cyprus,0,W00,World,X,Export,H0,78,Lead and articles thereof,213117.0,,213117.0,,,N/A
+1991,208,DNK,Denmark,0,W00,World,M,Import,H0,78,Lead and articles thereof,10944355.0,10944355.0,,,,N/A
+1991,208,DNK,Denmark,0,W00,World,X,Export,H0,78,Lead and articles thereof,5742568.0,,5742568.0,,,N/A
+1991,124,CAN,Canada,0,W00,World,M,Import,H0,79,Zinc and articles thereof,21239621.0,,21239621.0,,,N/A
+1991,124,CAN,Canada,0,W00,World,X,Export,H0,79,Zinc and articles thereof,663069344.0,,663069344.0,,,N/A
+1991,144,LKA,Sri Lanka,0,W00,World,M,Import,H0,79,Zinc and articles thereof,2648592.0,2648592.0,,,,N/A
+1991,152,CHL,Chile,0,W00,World,M,Import,H0,79,Zinc and articles thereof,7243941.0,7243941.0,,,,N/A
+1991,152,CHL,Chile,0,W00,World,X,Export,H0,79,Zinc and articles thereof,88468.0,,88468.0,,,N/A
+1991,170,COL,Colombia,0,W00,World,M,Import,H0,79,Zinc and articles thereof,20469744.0,20469744.0,,,,N/A
+1991,170,COL,Colombia,0,W00,World,X,Export,H0,79,Zinc and articles thereof,27830.0,,27830.0,,,N/A
+1991,196,CYP,Cyprus,0,W00,World,M,Import,H0,79,Zinc and articles thereof,542146.0,542146.0,,,,N/A
+1991,196,CYP,Cyprus,0,W00,World,X,Export,H0,79,Zinc and articles thereof,84417.0,,84417.0,,,N/A
+1991,208,DNK,Denmark,0,W00,World,M,Import,H0,79,Zinc and articles thereof,31006268.0,31006268.0,,,,N/A
+1991,208,DNK,Denmark,0,W00,World,X,Export,H0,79,Zinc and articles thereof,6344570.0,,6344570.0,,,N/A
+1991,124,CAN,Canada,0,W00,World,M,Import,H0,80,Tin; articles thereof,29118633.0,,29118633.0,,,N/A
+1991,124,CAN,Canada,0,W00,World,X,Export,H0,80,Tin; articles thereof,8059203.0,,8059203.0,,,N/A
+1991,144,LKA,Sri Lanka,0,W00,World,M,Import,H0,80,Tin; articles thereof,94871.0,94871.0,,,,N/A
+1991,144,LKA,Sri Lanka,0,W00,World,X,Export,H0,80,Tin; articles thereof,100878.0,,100878.0,,,N/A
+1991,152,CHL,Chile,0,W00,World,M,Import,H0,80,Tin; articles thereof,3256972.0,3256972.0,,,,N/A
+1991,152,CHL,Chile,0,W00,World,X,Export,H0,80,Tin; articles thereof,5483.0,,5483.0,,,N/A
+1991,170,COL,Colombia,0,W00,World,M,Import,H0,80,Tin; articles thereof,2582714.0,2582714.0,,,,N/A
+1991,170,COL,Colombia,0,W00,World,X,Export,H0,80,Tin; articles thereof,12000.0,,12000.0,,,N/A
+1991,196,CYP,Cyprus,0,W00,World,M,Import,H0,80,Tin; articles thereof,46834.0,46834.0,,,,N/A
+1991,208,DNK,Denmark,0,W00,World,M,Import,H0,80,Tin; articles thereof,2291741.0,2291741.0,,,,N/A
+1991,208,DNK,Denmark,0,W00,World,X,Export,H0,80,Tin; articles thereof,791386.0,,791386.0,,,N/A
+1991,124,CAN,Canada,0,W00,World,M,Import,H0,81,"Metals; n.e.s., cermets and articles thereof",161353835.0,,161353835.0,,,N/A
+1991,124,CAN,Canada,0,W00,World,X,Export,H0,81,"Metals; n.e.s., cermets and articles thereof",218674762.0,,218674762.0,,,N/A
+1991,144,LKA,Sri Lanka,0,W00,World,M,Import,H0,81,"Metals; n.e.s., cermets and articles thereof",153527.0,153527.0,,,,N/A
+1991,152,CHL,Chile,0,W00,World,M,Import,H0,81,"Metals; n.e.s., cermets and articles thereof",1990704.0,1990704.0,,,,N/A
+1991,152,CHL,Chile,0,W00,World,X,Export,H0,81,"Metals; n.e.s., cermets and articles thereof",10492718.0,,10492718.0,,,N/A
+1991,170,COL,Colombia,0,W00,World,M,Import,H0,81,"Metals; n.e.s., cermets and articles thereof",1339702.0,1339702.0,,,,N/A
+1991,170,COL,Colombia,0,W00,World,X,Export,H0,81,"Metals; n.e.s., cermets and articles thereof",344551.0,,344551.0,,,N/A
+1991,196,CYP,Cyprus,0,W00,World,M,Import,H0,81,"Metals; n.e.s., cermets and articles thereof",26903.0,26903.0,,,,N/A
+1991,208,DNK,Denmark,0,W00,World,M,Import,H0,81,"Metals; n.e.s., cermets and articles thereof",7999128.0,7999128.0,,,,N/A
+1991,208,DNK,Denmark,0,W00,World,X,Export,H0,81,"Metals; n.e.s., cermets and articles thereof",725871.0,,725871.0,,,N/A
+1991,124,CAN,Canada,0,W00,World,M,Import,H0,82,"Tools, implements, cutlery, spoons and forks, of base metal; parts thereof, of base metal",688768416.0,,688768416.0,,,N/A
+1991,124,CAN,Canada,0,W00,World,X,Export,H0,82,"Tools, implements, cutlery, spoons and forks, of base metal; parts thereof, of base metal",194956597.0,,194956597.0,,,N/A
+1991,144,LKA,Sri Lanka,0,W00,World,M,Import,H0,82,"Tools, implements, cutlery, spoons and forks, of base metal; parts thereof, of base metal",13914389.0,13914389.0,,,,N/A
+1991,144,LKA,Sri Lanka,0,W00,World,X,Export,H0,82,"Tools, implements, cutlery, spoons and forks, of base metal; parts thereof, of base metal",7456920.0,,7456920.0,,,N/A
+1991,152,CHL,Chile,0,W00,World,M,Import,H0,82,"Tools, implements, cutlery, spoons and forks, of base metal; parts thereof, of base metal",57549872.0,57549872.0,,,,N/A
+1991,152,CHL,Chile,0,W00,World,X,Export,H0,82,"Tools, implements, cutlery, spoons and forks, of base metal; parts thereof, of base metal",1908833.0,,1908833.0,,,N/A
+1991,170,COL,Colombia,0,W00,World,M,Import,H0,82,"Tools, implements, cutlery, spoons and forks, of base metal; parts thereof, of base metal",19233240.0,19233240.0,,,,N/A
+1991,170,COL,Colombia,0,W00,World,X,Export,H0,82,"Tools, implements, cutlery, spoons and forks, of base metal; parts thereof, of base metal",20137774.0,,20137774.0,,,N/A
+1991,196,CYP,Cyprus,0,W00,World,M,Import,H0,82,"Tools, implements, cutlery, spoons and forks, of base metal; parts thereof, of base metal",15512460.0,15512460.0,,,,N/A
+1991,196,CYP,Cyprus,0,W00,World,X,Export,H0,82,"Tools, implements, cutlery, spoons and forks, of base metal; parts thereof, of base metal",3067667.0,,3067667.0,,,N/A
+1991,208,DNK,Denmark,0,W00,World,M,Import,H0,82,"Tools, implements, cutlery, spoons and forks, of base metal; parts thereof, of base metal",176765856.0,176765856.0,,,,N/A
+1991,208,DNK,Denmark,0,W00,World,X,Export,H0,82,"Tools, implements, cutlery, spoons and forks, of base metal; parts thereof, of base metal",74145552.0,,74145552.0,,,N/A
+1991,124,CAN,Canada,0,W00,World,M,Import,H0,83,Metal; miscellaneous products of base metal,670180802.0,,670180802.0,,,N/A
+1991,124,CAN,Canada,0,W00,World,X,Export,H0,83,Metal; miscellaneous products of base metal,232513978.0,,232513978.0,,,N/A
+1991,144,LKA,Sri Lanka,0,W00,World,M,Import,H0,83,Metal; miscellaneous products of base metal,9670818.0,9670818.0,,,,N/A
+1991,144,LKA,Sri Lanka,0,W00,World,X,Export,H0,83,Metal; miscellaneous products of base metal,529996.0,,529996.0,,,N/A
+1991,152,CHL,Chile,0,W00,World,M,Import,H0,83,Metal; miscellaneous products of base metal,19753180.0,19753180.0,,,,N/A
+1991,152,CHL,Chile,0,W00,World,X,Export,H0,83,Metal; miscellaneous products of base metal,2830892.0,,2830892.0,,,N/A
+1991,170,COL,Colombia,0,W00,World,M,Import,H0,83,Metal; miscellaneous products of base metal,7136374.0,7136374.0,,,,N/A
+1991,170,COL,Colombia,0,W00,World,X,Export,H0,83,Metal; miscellaneous products of base metal,11559722.0,,11559722.0,,,N/A
+1991,196,CYP,Cyprus,0,W00,World,M,Import,H0,83,Metal; miscellaneous products of base metal,14363656.0,14363656.0,,,,N/A
+1991,196,CYP,Cyprus,0,W00,World,X,Export,H0,83,Metal; miscellaneous products of base metal,1518284.0,,1518284.0,,,N/A
+1991,208,DNK,Denmark,0,W00,World,M,Import,H0,83,Metal; miscellaneous products of base metal,187719984.0,187719984.0,,,,N/A
+1991,208,DNK,Denmark,0,W00,World,X,Export,H0,83,Metal; miscellaneous products of base metal,136060320.0,,136060320.0,,,N/A
+1991,218,ECU,Ecuador,0,W00,World,M,Import,H0,25,"Salt; sulphur; earths, stone; plastering materials, lime and cement",14286996.0,14286996.0,,,,N/A
+1991,218,ECU,Ecuador,0,W00,World,X,Export,H0,25,"Salt; sulphur; earths, stone; plastering materials, lime and cement",2802903.0,,2802903.0,,,N/A
+1991,246,FIN,Finland,0,W00,World,M,Import,H0,25,"Salt; sulphur; earths, stone; plastering materials, lime and cement",239269840.0,239269840.0,,,,N/A
+1991,246,FIN,Finland,0,W00,World,X,Export,H0,25,"Salt; sulphur; earths, stone; plastering materials, lime and cement",75825944.0,,75825944.0,,,N/A
+1991,218,ECU,Ecuador,0,W00,World,M,Import,H0,26,"Ores, slag and ash",879236.0,879236.0,,,,N/A
+1991,246,FIN,Finland,0,W00,World,M,Import,H0,26,"Ores, slag and ash",372525856.0,372525856.0,,,,N/A
+1991,246,FIN,Finland,0,W00,World,X,Export,H0,26,"Ores, slag and ash",25370052.0,,25370052.0,,,N/A
+1991,218,ECU,Ecuador,0,W00,World,M,Import,H0,27,"Mineral fuels, mineral oils and products of their distillation; bituminous substances; mineral waxes",25320288.0,25320288.0,,,,N/A
+1991,218,ECU,Ecuador,0,W00,World,X,Export,H0,27,"Mineral fuels, mineral oils and products of their distillation; bituminous substances; mineral waxes",1152017792.0,,1152017792.0,,,N/A
+1991,246,FIN,Finland,0,W00,World,M,Import,H0,27,"Mineral fuels, mineral oils and products of their distillation; bituminous substances; mineral waxes",2904987904.0,2904987904.0,,,,N/A
+1991,246,FIN,Finland,0,W00,World,X,Export,H0,27,"Mineral fuels, mineral oils and products of their distillation; bituminous substances; mineral waxes",700854976.0,,700854976.0,,,N/A
+1991,218,ECU,Ecuador,0,W00,World,M,Import,H0,71,"Natural, cultured pearls; precious, semi-precious stones; precious metals, metals clad with precious metal, and articles thereof; imitation jewellery; coin",540872.0,540872.0,,,,N/A
+1991,218,ECU,Ecuador,0,W00,World,X,Export,H0,71,"Natural, cultured pearls; precious, semi-precious stones; precious metals, metals clad with precious metal, and articles thereof; imitation jewellery; coin",255102.0,,255102.0,,,N/A
+1991,246,FIN,Finland,0,W00,World,M,Import,H0,71,"Natural, cultured pearls; precious, semi-precious stones; precious metals, metals clad with precious metal, and articles thereof; imitation jewellery; coin",70073920.0,70073920.0,,,,N/A
+1991,246,FIN,Finland,0,W00,World,X,Export,H0,71,"Natural, cultured pearls; precious, semi-precious stones; precious metals, metals clad with precious metal, and articles thereof; imitation jewellery; coin",51192764.0,,51192764.0,,,N/A
+1991,218,ECU,Ecuador,0,W00,World,M,Import,H0,72,Iron and steel,152834912.0,152834912.0,,,,N/A
+1991,218,ECU,Ecuador,0,W00,World,X,Export,H0,72,Iron and steel,135904.0,,135904.0,,,N/A
+1991,246,FIN,Finland,0,W00,World,M,Import,H0,72,Iron and steel,602087232.0,602087232.0,,,,N/A
+1991,246,FIN,Finland,0,W00,World,X,Export,H0,72,Iron and steel,1309511552.0,,1309511552.0,,,N/A
+1991,218,ECU,Ecuador,0,W00,World,M,Import,H0,73,Iron or steel articles,58536888.0,58536888.0,,,,N/A
+1991,218,ECU,Ecuador,0,W00,World,X,Export,H0,73,Iron or steel articles,4687866.0,,4687866.0,,,N/A
+1991,246,FIN,Finland,0,W00,World,M,Import,H0,73,Iron or steel articles,432264768.0,432264768.0,,,,N/A
+1991,246,FIN,Finland,0,W00,World,X,Export,H0,73,Iron or steel articles,401529408.0,,401529408.0,,,N/A
+1991,218,ECU,Ecuador,0,W00,World,M,Import,H0,74,Copper and articles thereof,11307434.0,11307434.0,,,,N/A
+1991,218,ECU,Ecuador,0,W00,World,X,Export,H0,74,Copper and articles thereof,171120.0,,171120.0,,,N/A
+1991,246,FIN,Finland,0,W00,World,M,Import,H0,74,Copper and articles thereof,160161440.0,160161440.0,,,,N/A
+1991,246,FIN,Finland,0,W00,World,X,Export,H0,74,Copper and articles thereof,371265760.0,,371265760.0,,,N/A
+1991,218,ECU,Ecuador,0,W00,World,M,Import,H0,75,Nickel and articles thereof,551123.0,551123.0,,,,N/A
+1991,218,ECU,Ecuador,0,W00,World,X,Export,H0,75,Nickel and articles thereof,187.0,,187.0,,,N/A
+1991,246,FIN,Finland,0,W00,World,M,Import,H0,75,Nickel and articles thereof,84433864.0,84433864.0,,,,N/A
+1991,246,FIN,Finland,0,W00,World,X,Export,H0,75,Nickel and articles thereof,57737900.0,,57737900.0,,,N/A
+1991,218,ECU,Ecuador,0,W00,World,M,Import,H0,76,Aluminium and articles thereof,20976636.0,20976636.0,,,,N/A
+1991,218,ECU,Ecuador,0,W00,World,X,Export,H0,76,Aluminium and articles thereof,6433853.0,,6433853.0,,,N/A
+1991,246,FIN,Finland,0,W00,World,M,Import,H0,76,Aluminium and articles thereof,198396672.0,198396672.0,,,,N/A
+1991,246,FIN,Finland,0,W00,World,X,Export,H0,76,Aluminium and articles thereof,95109392.0,,95109392.0,,,N/A
+1991,218,ECU,Ecuador,0,W00,World,M,Import,H0,78,Lead and articles thereof,1253065.0,1253065.0,,,,N/A
+1991,246,FIN,Finland,0,W00,World,M,Import,H0,78,Lead and articles thereof,9561190.0,9561190.0,,,,N/A
+1991,246,FIN,Finland,0,W00,World,X,Export,H0,78,Lead and articles thereof,1894767.0,,1894767.0,,,N/A
+1991,218,ECU,Ecuador,0,W00,World,M,Import,H0,79,Zinc and articles thereof,5023875.0,5023875.0,,,,N/A
+1991,246,FIN,Finland,0,W00,World,M,Import,H0,79,Zinc and articles thereof,2751561.0,2751561.0,,,,N/A
+1991,246,FIN,Finland,0,W00,World,X,Export,H0,79,Zinc and articles thereof,174232496.0,,174232496.0,,,N/A
+1991,218,ECU,Ecuador,0,W00,World,M,Import,H0,80,Tin; articles thereof,176056.0,176056.0,,,,N/A
+1991,246,FIN,Finland,0,W00,World,M,Import,H0,80,Tin; articles thereof,2822393.0,2822393.0,,,,N/A
+1991,246,FIN,Finland,0,W00,World,X,Export,H0,80,Tin; articles thereof,515531.0,,515531.0,,,N/A
+1991,218,ECU,Ecuador,0,W00,World,M,Import,H0,81,"Metals; n.e.s., cermets and articles thereof",228485.0,228485.0,,,,N/A
+1991,246,FIN,Finland,0,W00,World,M,Import,H0,81,"Metals; n.e.s., cermets and articles thereof",5263966.0,5263966.0,,,,N/A
+1991,246,FIN,Finland,0,W00,World,X,Export,H0,81,"Metals; n.e.s., cermets and articles thereof",21275636.0,,21275636.0,,,N/A
+1991,218,ECU,Ecuador,0,W00,World,M,Import,H0,82,"Tools, implements, cutlery, spoons and forks, of base metal; parts thereof, of base metal",18563240.0,18563240.0,,,,N/A
+1991,218,ECU,Ecuador,0,W00,World,X,Export,H0,82,"Tools, implements, cutlery, spoons and forks, of base metal; parts thereof, of base metal",55610.0,,55610.0,,,N/A
+1991,246,FIN,Finland,0,W00,World,M,Import,H0,82,"Tools, implements, cutlery, spoons and forks, of base metal; parts thereof, of base metal",110773456.0,110773456.0,,,,N/A
+1991,246,FIN,Finland,0,W00,World,X,Export,H0,82,"Tools, implements, cutlery, spoons and forks, of base metal; parts thereof, of base metal",48775448.0,,48775448.0,,,N/A
+1991,218,ECU,Ecuador,0,W00,World,M,Import,H0,83,Metal; miscellaneous products of base metal,5427212.0,5427212.0,,,,N/A
+1991,218,ECU,Ecuador,0,W00,World,X,Export,H0,83,Metal; miscellaneous products of base metal,85247.0,,85247.0,,,N/A
+1991,246,FIN,Finland,0,W00,World,M,Import,H0,83,Metal; miscellaneous products of base metal,100798232.0,100798232.0,,,,N/A
+1991,246,FIN,Finland,0,W00,World,X,Export,H0,83,Metal; miscellaneous products of base metal,34692772.0,,34692772.0,,,N/A
+1991,276,DEU,Germany,0,W00,World,M,Import,H0,25,"Salt; sulphur; earths, stone; plastering materials, lime and cement",1431746944.0,1431746944.0,,,,N/A
+1991,276,DEU,Germany,0,W00,World,X,Export,H0,25,"Salt; sulphur; earths, stone; plastering materials, lime and cement",1060657024.0,,1060657024.0,,,N/A
+1991,328,GUY,Guyana,0,W00,World,M,Import,H0,25,"Salt; sulphur; earths, stone; plastering materials, lime and cement",2908803.0,2908803.0,,,,N/A
+1991,332,HTI,Haiti,0,W00,World,X,Export,H0,25,"Salt; sulphur; earths, stone; plastering materials, lime and cement",24325.0,,24325.0,,,N/A
+1991,276,DEU,Germany,0,W00,World,M,Import,H0,26,"Ores, slag and ash",2702812928.0,2702812928.0,,,,N/A
+1991,276,DEU,Germany,0,W00,World,X,Export,H0,26,"Ores, slag and ash",200198000.0,,200198000.0,,,N/A
+1991,328,GUY,Guyana,0,W00,World,M,Import,H0,26,"Ores, slag and ash",3622.0,3622.0,,,,N/A
+1991,276,DEU,Germany,0,W00,World,M,Import,H0,27,"Mineral fuels, mineral oils and products of their distillation; bituminous substances; mineral waxes",32487895040.0,32487895040.0,,,,N/A
+1991,276,DEU,Germany,0,W00,World,X,Export,H0,27,"Mineral fuels, mineral oils and products of their distillation; bituminous substances; mineral waxes",5035381760.0,,5035381760.0,,,N/A
+1991,328,GUY,Guyana,0,W00,World,M,Import,H0,27,"Mineral fuels, mineral oils and products of their distillation; bituminous substances; mineral waxes",33520368.0,33520368.0,,,,N/A
+1991,332,HTI,Haiti,0,W00,World,X,Export,H0,27,"Mineral fuels, mineral oils and products of their distillation; bituminous substances; mineral waxes",20805.0,,20805.0,,,N/A
+1991,276,DEU,Germany,0,W00,World,M,Import,H0,71,"Natural, cultured pearls; precious, semi-precious stones; precious metals, metals clad with precious metal, and articles thereof; imitation jewellery; coin",3743137024.0,3743137024.0,,,,N/A
+1991,276,DEU,Germany,0,W00,World,X,Export,H0,71,"Natural, cultured pearls; precious, semi-precious stones; precious metals, metals clad with precious metal, and articles thereof; imitation jewellery; coin",2614854912.0,,2614854912.0,,,N/A
+1991,328,GUY,Guyana,0,W00,World,M,Import,H0,71,"Natural, cultured pearls; precious, semi-precious stones; precious metals, metals clad with precious metal, and articles thereof; imitation jewellery; coin",3019.0,3019.0,,,,N/A
+1991,332,HTI,Haiti,0,W00,World,X,Export,H0,71,"Natural, cultured pearls; precious, semi-precious stones; precious metals, metals clad with precious metal, and articles thereof; imitation jewellery; coin",541164.0,,541164.0,,,N/A
+1991,276,DEU,Germany,0,W00,World,M,Import,H0,72,Iron and steel,10267224064.0,10267224064.0,,,,N/A
+1991,276,DEU,Germany,0,W00,World,X,Export,H0,72,Iron and steel,11561491456.0,,11561491456.0,,,N/A
+1991,328,GUY,Guyana,0,W00,World,M,Import,H0,72,Iron and steel,4281354.0,4281354.0,,,,N/A
+1991,332,HTI,Haiti,0,W00,World,X,Export,H0,72,Iron and steel,283.0,,283.0,,,N/A
+1991,276,DEU,Germany,0,W00,World,M,Import,H0,73,Iron or steel articles,7042483200.0,7042483200.0,,,,N/A
+1991,276,DEU,Germany,0,W00,World,X,Export,H0,73,Iron or steel articles,9889470464.0,,9889470464.0,,,N/A
+1991,328,GUY,Guyana,0,W00,World,M,Import,H0,73,Iron or steel articles,4367106.0,4367106.0,,,,N/A
+1991,332,HTI,Haiti,0,W00,World,X,Export,H0,73,Iron or steel articles,142194.0,,142194.0,,,N/A
+1991,276,DEU,Germany,0,W00,World,M,Import,H0,74,Copper and articles thereof,3692946944.0,3692946944.0,,,,N/A
+1991,276,DEU,Germany,0,W00,World,X,Export,H0,74,Copper and articles thereof,3033681920.0,,3033681920.0,,,N/A
+1991,328,GUY,Guyana,0,W00,World,M,Import,H0,74,Copper and articles thereof,122862.0,122862.0,,,,N/A
+1991,332,HTI,Haiti,0,W00,World,X,Export,H0,74,Copper and articles thereof,673.0,,673.0,,,N/A
+1991,276,DEU,Germany,0,W00,World,M,Import,H0,75,Nickel and articles thereof,710174016.0,710174016.0,,,,N/A
+1991,276,DEU,Germany,0,W00,World,X,Export,H0,75,Nickel and articles thereof,352283008.0,,352283008.0,,,N/A
+1991,328,GUY,Guyana,0,W00,World,M,Import,H0,75,Nickel and articles thereof,20093.0,20093.0,,,,N/A
+1991,276,DEU,Germany,0,W00,World,M,Import,H0,76,Aluminium and articles thereof,4970661888.0,4970661888.0,,,,N/A
+1991,276,DEU,Germany,0,W00,World,X,Export,H0,76,Aluminium and articles thereof,4657268224.0,,4657268224.0,,,N/A
+1991,328,GUY,Guyana,0,W00,World,M,Import,H0,76,Aluminium and articles thereof,612063.0,612063.0,,,,N/A
+1991,332,HTI,Haiti,0,W00,World,X,Export,H0,76,Aluminium and articles thereof,957.0,,957.0,,,N/A
+1991,276,DEU,Germany,0,W00,World,M,Import,H0,78,Lead and articles thereof,127275000.0,127275000.0,,,,N/A
+1991,276,DEU,Germany,0,W00,World,X,Export,H0,78,Lead and articles thereof,106135000.0,,106135000.0,,,N/A
+1991,328,GUY,Guyana,0,W00,World,M,Import,H0,78,Lead and articles thereof,3815.0,3815.0,,,,N/A
+1991,276,DEU,Germany,0,W00,World,M,Import,H0,79,Zinc and articles thereof,479737984.0,479737984.0,,,,N/A
+1991,276,DEU,Germany,0,W00,World,X,Export,H0,79,Zinc and articles thereof,252171008.0,,252171008.0,,,N/A
+1991,328,GUY,Guyana,0,W00,World,M,Import,H0,79,Zinc and articles thereof,26258.0,26258.0,,,,N/A
+1991,276,DEU,Germany,0,W00,World,M,Import,H0,80,Tin; articles thereof,138668992.0,138668992.0,,,,N/A
+1991,276,DEU,Germany,0,W00,World,X,Export,H0,80,Tin; articles thereof,35186000.0,,35186000.0,,,N/A
+1991,328,GUY,Guyana,0,W00,World,M,Import,H0,80,Tin; articles thereof,178981.0,178981.0,,,,N/A
+1991,276,DEU,Germany,0,W00,World,M,Import,H0,81,"Metals; n.e.s., cermets and articles thereof",401832000.0,401832000.0,,,,N/A
+1991,276,DEU,Germany,0,W00,World,X,Export,H0,81,"Metals; n.e.s., cermets and articles thereof",214672000.0,,214672000.0,,,N/A
+1991,328,GUY,Guyana,0,W00,World,M,Import,H0,81,"Metals; n.e.s., cermets and articles thereof",1706.0,1706.0,,,,N/A
+1991,332,HTI,Haiti,0,W00,World,X,Export,H0,81,"Metals; n.e.s., cermets and articles thereof",147455.0,,147455.0,,,N/A
+1991,276,DEU,Germany,0,W00,World,M,Import,H0,82,"Tools, implements, cutlery, spoons and forks, of base metal; parts thereof, of base metal",2112081024.0,2112081024.0,,,,N/A
+1991,276,DEU,Germany,0,W00,World,X,Export,H0,82,"Tools, implements, cutlery, spoons and forks, of base metal; parts thereof, of base metal",2897551872.0,,2897551872.0,,,N/A
+1991,328,GUY,Guyana,0,W00,World,M,Import,H0,82,"Tools, implements, cutlery, spoons and forks, of base metal; parts thereof, of base metal",939963.0,939963.0,,,,N/A
+1991,276,DEU,Germany,0,W00,World,M,Import,H0,83,Metal; miscellaneous products of base metal,1190824960.0,1190824960.0,,,,N/A
+1991,276,DEU,Germany,0,W00,World,X,Export,H0,83,Metal; miscellaneous products of base metal,2402156032.0,,2402156032.0,,,N/A
+1991,328,GUY,Guyana,0,W00,World,M,Import,H0,83,Metal; miscellaneous products of base metal,1924979.0,1924979.0,,,,N/A
+1991,332,HTI,Haiti,0,W00,World,X,Export,H0,83,Metal; miscellaneous products of base metal,396035.0,,396035.0,,,N/A
+1991,352,ISL,Iceland,0,W00,World,M,Import,H0,25,"Salt; sulphur; earths, stone; plastering materials, lime and cement",10644096.0,10644096.0,,,,N/A
+1991,352,ISL,Iceland,0,W00,World,X,Export,H0,25,"Salt; sulphur; earths, stone; plastering materials, lime and cement",8795048.0,,8795048.0,,,N/A
+1991,360,IDN,Indonesia,0,W00,World,M,Import,H0,25,"Salt; sulphur; earths, stone; plastering materials, lime and cement",269794048.0,269794048.0,,,,N/A
+1991,360,IDN,Indonesia,0,W00,World,X,Export,H0,25,"Salt; sulphur; earths, stone; plastering materials, lime and cement",108624744.0,,108624744.0,,,N/A
+1991,388,JAM,Jamaica,0,W00,World,M,Import,H0,25,"Salt; sulphur; earths, stone; plastering materials, lime and cement",3156987.0,3156987.0,,,,N/A
+1991,388,JAM,Jamaica,0,W00,World,X,Export,H0,25,"Salt; sulphur; earths, stone; plastering materials, lime and cement",2244700.0,,2244700.0,,,N/A
+1991,392,JPN,Japan,0,W00,World,M,Import,H0,25,"Salt; sulphur; earths, stone; plastering materials, lime and cement",1793138775.0,1793138775.0,,,,N/A
+1991,392,JPN,Japan,0,W00,World,X,Export,H0,25,"Salt; sulphur; earths, stone; plastering materials, lime and cement",443767826.0,,443767826.0,,,N/A
+1991,410,KOR,Rep. of Korea,0,W00,World,M,Import,H0,25,"Salt; sulphur; earths, stone; plastering materials, lime and cement",856323008.0,856323008.0,,,,N/A
+1991,410,KOR,Rep. of Korea,0,W00,World,X,Export,H0,25,"Salt; sulphur; earths, stone; plastering materials, lime and cement",169070912.0,,169070912.0,,,N/A
+1991,446,MAC,"China, Macao SAR",0,W00,World,M,Import,H0,25,"Salt; sulphur; earths, stone; plastering materials, lime and cement",28869328.0,28869328.0,,,,N/A
+1991,446,MAC,"China, Macao SAR",0,W00,World,X,Export,H0,25,"Salt; sulphur; earths, stone; plastering materials, lime and cement",12751075.0,,12751075.0,,,N/A
+1991,450,MDG,Madagascar,0,W00,World,M,Import,H0,25,"Salt; sulphur; earths, stone; plastering materials, lime and cement",6778294.0,6778294.0,,,,N/A
+1991,450,MDG,Madagascar,0,W00,World,X,Export,H0,25,"Salt; sulphur; earths, stone; plastering materials, lime and cement",11067775.0,,11067775.0,,,N/A
+1991,454,MWI,Malawi,0,W00,World,M,Import,H0,25,"Salt; sulphur; earths, stone; plastering materials, lime and cement",8638887.0,8638887.0,,,,N/A
+1991,454,MWI,Malawi,0,W00,World,X,Export,H0,25,"Salt; sulphur; earths, stone; plastering materials, lime and cement",38063.0,,38063.0,,,N/A
+1991,458,MYS,Malaysia,0,W00,World,M,Import,H0,25,"Salt; sulphur; earths, stone; plastering materials, lime and cement",147383812.0,147383812.0,,,,N/A
+1991,458,MYS,Malaysia,0,W00,World,X,Export,H0,25,"Salt; sulphur; earths, stone; plastering materials, lime and cement",63937471.0,,63937471.0,,,N/A
+1991,484,MEX,Mexico,0,W00,World,M,Import,H0,25,"Salt; sulphur; earths, stone; plastering materials, lime and cement",239107824.0,,239107824.0,,,N/A
+1991,484,MEX,Mexico,0,W00,World,X,Export,H0,25,"Salt; sulphur; earths, stone; plastering materials, lime and cement",368142880.0,,368142880.0,,,N/A
+1991,352,ISL,Iceland,0,W00,World,M,Import,H0,26,"Ores, slag and ash",1023213.0,1023213.0,,,,N/A
+1991,360,IDN,Indonesia,0,W00,World,M,Import,H0,26,"Ores, slag and ash",111680856.0,111680856.0,,,,N/A
+1991,360,IDN,Indonesia,0,W00,World,X,Export,H0,26,"Ores, slag and ash",556143040.0,,556143040.0,,,N/A
+1991,388,JAM,Jamaica,0,W00,World,M,Import,H0,26,"Ores, slag and ash",2886.0,2886.0,,,,N/A
+1991,388,JAM,Jamaica,0,W00,World,X,Export,H0,26,"Ores, slag and ash",113033344.0,,113033344.0,,,N/A
+1991,392,JPN,Japan,0,W00,World,M,Import,H0,26,"Ores, slag and ash",7489575674.0,7489575674.0,,,,N/A
+1991,392,JPN,Japan,0,W00,World,X,Export,H0,26,"Ores, slag and ash",24894786.0,,24894786.0,,,N/A
+1991,410,KOR,Rep. of Korea,0,W00,World,M,Import,H0,26,"Ores, slag and ash",1430641280.0,1430641280.0,,,,N/A
+1991,410,KOR,Rep. of Korea,0,W00,World,X,Export,H0,26,"Ores, slag and ash",17964088.0,,17964088.0,,,N/A
+1991,446,MAC,"China, Macao SAR",0,W00,World,M,Import,H0,26,"Ores, slag and ash",4849.0,4849.0,,,,N/A
+1991,450,MDG,Madagascar,0,W00,World,M,Import,H0,26,"Ores, slag and ash",3228.0,3228.0,,,,N/A
+1991,450,MDG,Madagascar,0,W00,World,X,Export,H0,26,"Ores, slag and ash",9439303.0,,9439303.0,,,N/A
+1991,454,MWI,Malawi,0,W00,World,M,Import,H0,26,"Ores, slag and ash",72690.0,72690.0,,,,N/A
+1991,458,MYS,Malaysia,0,W00,World,M,Import,H0,26,"Ores, slag and ash",203089324.0,203089324.0,,,,N/A
+1991,458,MYS,Malaysia,0,W00,World,X,Export,H0,26,"Ores, slag and ash",83593100.0,,83593100.0,,,N/A
+1991,484,MEX,Mexico,0,W00,World,M,Import,H0,26,"Ores, slag and ash",79062008.0,,79062008.0,,,N/A
+1991,484,MEX,Mexico,0,W00,World,X,Export,H0,26,"Ores, slag and ash",221435216.0,,221435216.0,,,N/A
+1991,352,ISL,Iceland,0,W00,World,M,Import,H0,27,"Mineral fuels, mineral oils and products of their distillation; bituminous substances; mineral waxes",145539760.0,145539760.0,,,,N/A
+1991,352,ISL,Iceland,0,W00,World,X,Export,H0,27,"Mineral fuels, mineral oils and products of their distillation; bituminous substances; mineral waxes",773712.0,,773712.0,,,N/A
+1991,360,IDN,Indonesia,0,W00,World,M,Import,H0,27,"Mineral fuels, mineral oils and products of their distillation; bituminous substances; mineral waxes",2324412416.0,2324412416.0,,,,N/A
+1991,360,IDN,Indonesia,0,W00,World,X,Export,H0,27,"Mineral fuels, mineral oils and products of their distillation; bituminous substances; mineral waxes",11169464320.0,,11169464320.0,,,N/A
+1991,388,JAM,Jamaica,0,W00,World,M,Import,H0,27,"Mineral fuels, mineral oils and products of their distillation; bituminous substances; mineral waxes",327203840.0,327203840.0,,,,N/A
+1991,388,JAM,Jamaica,0,W00,World,X,Export,H0,27,"Mineral fuels, mineral oils and products of their distillation; bituminous substances; mineral waxes",10864078.0,,10864078.0,,,N/A
+1991,392,JPN,Japan,0,W00,World,M,Import,H0,27,"Mineral fuels, mineral oils and products of their distillation; bituminous substances; mineral waxes",55093980831.0,55093980831.0,,,,N/A
+1991,392,JPN,Japan,0,W00,World,X,Export,H0,27,"Mineral fuels, mineral oils and products of their distillation; bituminous substances; mineral waxes",1297663532.0,,1297663532.0,,,N/A
+1991,410,KOR,Rep. of Korea,0,W00,World,M,Import,H0,27,"Mineral fuels, mineral oils and products of their distillation; bituminous substances; mineral waxes",12748087296.0,12748087296.0,,,,N/A
+1991,410,KOR,Rep. of Korea,0,W00,World,X,Export,H0,27,"Mineral fuels, mineral oils and products of their distillation; bituminous substances; mineral waxes",1508638848.0,,1508638848.0,,,N/A
+1991,446,MAC,"China, Macao SAR",0,W00,World,M,Import,H0,27,"Mineral fuels, mineral oils and products of their distillation; bituminous substances; mineral waxes",81206688.0,81206688.0,,,,N/A
+1991,446,MAC,"China, Macao SAR",0,W00,World,X,Export,H0,27,"Mineral fuels, mineral oils and products of their distillation; bituminous substances; mineral waxes",288312.0,,288312.0,,,N/A
+1991,450,MDG,Madagascar,0,W00,World,M,Import,H0,27,"Mineral fuels, mineral oils and products of their distillation; bituminous substances; mineral waxes",49182940.0,49182940.0,,,,N/A
+1991,450,MDG,Madagascar,0,W00,World,X,Export,H0,27,"Mineral fuels, mineral oils and products of their distillation; bituminous substances; mineral waxes",1350761.0,,1350761.0,,,N/A
+1991,454,MWI,Malawi,0,W00,World,M,Import,H0,27,"Mineral fuels, mineral oils and products of their distillation; bituminous substances; mineral waxes",71106304.0,71106304.0,,,,N/A
+1991,454,MWI,Malawi,0,W00,World,X,Export,H0,27,"Mineral fuels, mineral oils and products of their distillation; bituminous substances; mineral waxes",110903.0,,110903.0,,,N/A
+1991,458,MYS,Malaysia,0,W00,World,M,Import,H0,27,"Mineral fuels, mineral oils and products of their distillation; bituminous substances; mineral waxes",1547794574.0,1547794574.0,,,,N/A
+1991,458,MYS,Malaysia,0,W00,World,X,Export,H0,27,"Mineral fuels, mineral oils and products of their distillation; bituminous substances; mineral waxes",5328705981.0,,5328705981.0,,,N/A
+1991,484,MEX,Mexico,0,W00,World,M,Import,H0,27,"Mineral fuels, mineral oils and products of their distillation; bituminous substances; mineral waxes",1391284352.0,,1391284352.0,,,N/A
+1991,484,MEX,Mexico,0,W00,World,X,Export,H0,27,"Mineral fuels, mineral oils and products of their distillation; bituminous substances; mineral waxes",8090491904.0,,8090491904.0,,,N/A
+1991,352,ISL,Iceland,0,W00,World,M,Import,H0,71,"Natural, cultured pearls; precious, semi-precious stones; precious metals, metals clad with precious metal, and articles thereof; imitation jewellery; coin",4553864.0,4553864.0,,,,N/A
+1991,352,ISL,Iceland,0,W00,World,X,Export,H0,71,"Natural, cultured pearls; precious, semi-precious stones; precious metals, metals clad with precious metal, and articles thereof; imitation jewellery; coin",10637.0,,10637.0,,,N/A
+1991,360,IDN,Indonesia,0,W00,World,M,Import,H0,71,"Natural, cultured pearls; precious, semi-precious stones; precious metals, metals clad with precious metal, and articles thereof; imitation jewellery; coin",21496430.0,21496430.0,,,,N/A
+1991,360,IDN,Indonesia,0,W00,World,X,Export,H0,71,"Natural, cultured pearls; precious, semi-precious stones; precious metals, metals clad with precious metal, and articles thereof; imitation jewellery; coin",195928752.0,,195928752.0,,,N/A
+1991,388,JAM,Jamaica,0,W00,World,M,Import,H0,71,"Natural, cultured pearls; precious, semi-precious stones; precious metals, metals clad with precious metal, and articles thereof; imitation jewellery; coin",15206358.0,15206358.0,,,,N/A
+1991,388,JAM,Jamaica,0,W00,World,X,Export,H0,71,"Natural, cultured pearls; precious, semi-precious stones; precious metals, metals clad with precious metal, and articles thereof; imitation jewellery; coin",31767.0,,31767.0,,,N/A
+1991,392,JPN,Japan,0,W00,World,M,Import,H0,71,"Natural, cultured pearls; precious, semi-precious stones; precious metals, metals clad with precious metal, and articles thereof; imitation jewellery; coin",8363504737.0,8363504737.0,,,,N/A
+1991,392,JPN,Japan,0,W00,World,X,Export,H0,71,"Natural, cultured pearls; precious, semi-precious stones; precious metals, metals clad with precious metal, and articles thereof; imitation jewellery; coin",695547575.0,,695547575.0,,,N/A
+1991,410,KOR,Rep. of Korea,0,W00,World,M,Import,H0,71,"Natural, cultured pearls; precious, semi-precious stones; precious metals, metals clad with precious metal, and articles thereof; imitation jewellery; coin",507592992.0,507592992.0,,,,N/A
+1991,410,KOR,Rep. of Korea,0,W00,World,X,Export,H0,71,"Natural, cultured pearls; precious, semi-precious stones; precious metals, metals clad with precious metal, and articles thereof; imitation jewellery; coin",565984896.0,,565984896.0,,,N/A
+1991,446,MAC,"China, Macao SAR",0,W00,World,M,Import,H0,71,"Natural, cultured pearls; precious, semi-precious stones; precious metals, metals clad with precious metal, and articles thereof; imitation jewellery; coin",3478821.0,3478821.0,,,,N/A
+1991,446,MAC,"China, Macao SAR",0,W00,World,X,Export,H0,71,"Natural, cultured pearls; precious, semi-precious stones; precious metals, metals clad with precious metal, and articles thereof; imitation jewellery; coin",2836779.0,,2836779.0,,,N/A
+1991,450,MDG,Madagascar,0,W00,World,M,Import,H0,71,"Natural, cultured pearls; precious, semi-precious stones; precious metals, metals clad with precious metal, and articles thereof; imitation jewellery; coin",92099.0,92099.0,,,,N/A
+1991,450,MDG,Madagascar,0,W00,World,X,Export,H0,71,"Natural, cultured pearls; precious, semi-precious stones; precious metals, metals clad with precious metal, and articles thereof; imitation jewellery; coin",4660983.0,,4660983.0,,,N/A
+1991,454,MWI,Malawi,0,W00,World,M,Import,H0,71,"Natural, cultured pearls; precious, semi-precious stones; precious metals, metals clad with precious metal, and articles thereof; imitation jewellery; coin",48112.0,48112.0,,,,N/A
+1991,454,MWI,Malawi,0,W00,World,X,Export,H0,71,"Natural, cultured pearls; precious, semi-precious stones; precious metals, metals clad with precious metal, and articles thereof; imitation jewellery; coin",23385.0,,23385.0,,,N/A
+1991,458,MYS,Malaysia,0,W00,World,M,Import,H0,71,"Natural, cultured pearls; precious, semi-precious stones; precious metals, metals clad with precious metal, and articles thereof; imitation jewellery; coin",1513180970.0,1513180970.0,,,,N/A
+1991,458,MYS,Malaysia,0,W00,World,X,Export,H0,71,"Natural, cultured pearls; precious, semi-precious stones; precious metals, metals clad with precious metal, and articles thereof; imitation jewellery; coin",611111003.0,,611111003.0,,,N/A
+1991,484,MEX,Mexico,0,W00,World,M,Import,H0,71,"Natural, cultured pearls; precious, semi-precious stones; precious metals, metals clad with precious metal, and articles thereof; imitation jewellery; coin",56707884.0,,56707884.0,,,N/A
+1991,484,MEX,Mexico,0,W00,World,X,Export,H0,71,"Natural, cultured pearls; precious, semi-precious stones; precious metals, metals clad with precious metal, and articles thereof; imitation jewellery; coin",309375168.0,,309375168.0,,,N/A
+1991,352,ISL,Iceland,0,W00,World,M,Import,H0,72,Iron and steel,22687520.0,22687520.0,,,,N/A
+1991,352,ISL,Iceland,0,W00,World,X,Export,H0,72,Iron and steel,32241458.0,,32241458.0,,,N/A
+1991,360,IDN,Indonesia,0,W00,World,M,Import,H0,72,Iron and steel,1120286336.0,1120286336.0,,,,N/A
+1991,360,IDN,Indonesia,0,W00,World,X,Export,H0,72,Iron and steel,275048128.0,,275048128.0,,,N/A
+1991,388,JAM,Jamaica,0,W00,World,M,Import,H0,72,Iron and steel,36066312.0,36066312.0,,,,N/A
+1991,388,JAM,Jamaica,0,W00,World,X,Export,H0,72,Iron and steel,238831.0,,238831.0,,,N/A
+1991,392,JPN,Japan,0,W00,World,M,Import,H0,72,Iron and steel,5410869956.0,5410869956.0,,,,N/A
+1991,392,JPN,Japan,0,W00,World,X,Export,H0,72,Iron and steel,9747124758.0,,9747124758.0,,,N/A
+1991,410,KOR,Rep. of Korea,0,W00,World,M,Import,H0,72,Iron and steel,4757961216.0,4757961216.0,,,,N/A
+1991,410,KOR,Rep. of Korea,0,W00,World,X,Export,H0,72,Iron and steel,3286983936.0,,3286983936.0,,,N/A
+1991,446,MAC,"China, Macao SAR",0,W00,World,M,Import,H0,72,Iron and steel,22038208.0,22038208.0,,,,N/A
+1991,446,MAC,"China, Macao SAR",0,W00,World,X,Export,H0,72,Iron and steel,461907.0,,461907.0,,,N/A
+1991,450,MDG,Madagascar,0,W00,World,M,Import,H0,72,Iron and steel,9315620.0,9315620.0,,,,N/A
+1991,450,MDG,Madagascar,0,W00,World,X,Export,H0,72,Iron and steel,19791.0,,19791.0,,,N/A
+1991,454,MWI,Malawi,0,W00,World,M,Import,H0,72,Iron and steel,19857864.0,19857864.0,,,,N/A
+1991,454,MWI,Malawi,0,W00,World,X,Export,H0,72,Iron and steel,85219.0,,85219.0,,,N/A
+1991,458,MYS,Malaysia,0,W00,World,M,Import,H0,72,Iron and steel,1587552764.0,1587552764.0,,,,N/A
+1991,458,MYS,Malaysia,0,W00,World,X,Export,H0,72,Iron and steel,140169386.0,,140169386.0,,,N/A
+1991,484,MEX,Mexico,0,W00,World,M,Import,H0,72,Iron and steel,1345429760.0,,1345429760.0,,,N/A
+1991,484,MEX,Mexico,0,W00,World,X,Export,H0,72,Iron and steel,419146016.0,,419146016.0,,,N/A
+1991,352,ISL,Iceland,0,W00,World,M,Import,H0,73,Iron or steel articles,55274528.0,55274528.0,,,,N/A
+1991,352,ISL,Iceland,0,W00,World,X,Export,H0,73,Iron or steel articles,2167775.0,,2167775.0,,,N/A
+1991,360,IDN,Indonesia,0,W00,World,M,Import,H0,73,Iron or steel articles,887075392.0,887075392.0,,,,N/A
+1991,360,IDN,Indonesia,0,W00,World,X,Export,H0,73,Iron or steel articles,93742616.0,,93742616.0,,,N/A
+1991,388,JAM,Jamaica,0,W00,World,M,Import,H0,73,Iron or steel articles,56575060.0,56575060.0,,,,N/A
+1991,388,JAM,Jamaica,0,W00,World,X,Export,H0,73,Iron or steel articles,1943911.0,,1943911.0,,,N/A
+1991,392,JPN,Japan,0,W00,World,M,Import,H0,73,Iron or steel articles,1248020063.0,1248020063.0,,,,N/A
+1991,392,JPN,Japan,0,W00,World,X,Export,H0,73,Iron or steel articles,6415496193.0,,6415496193.0,,,N/A
+1991,410,KOR,Rep. of Korea,0,W00,World,M,Import,H0,73,Iron or steel articles,961514240.0,961514240.0,,,,N/A
+1991,410,KOR,Rep. of Korea,0,W00,World,X,Export,H0,73,Iron or steel articles,1723521152.0,,1723521152.0,,,N/A
+1991,446,MAC,"China, Macao SAR",0,W00,World,M,Import,H0,73,Iron or steel articles,21948404.0,21948404.0,,,,N/A
+1991,446,MAC,"China, Macao SAR",0,W00,World,X,Export,H0,73,Iron or steel articles,5360655.0,,5360655.0,,,N/A
+1991,450,MDG,Madagascar,0,W00,World,M,Import,H0,73,Iron or steel articles,13147944.0,13147944.0,,,,N/A
+1991,450,MDG,Madagascar,0,W00,World,X,Export,H0,73,Iron or steel articles,129010.0,,129010.0,,,N/A
+1991,454,MWI,Malawi,0,W00,World,M,Import,H0,73,Iron or steel articles,18300736.0,18300736.0,,,,N/A
+1991,454,MWI,Malawi,0,W00,World,X,Export,H0,73,Iron or steel articles,249248.0,,249248.0,,,N/A
+1991,458,MYS,Malaysia,0,W00,World,M,Import,H0,73,Iron or steel articles,899030102.0,899030102.0,,,,N/A
+1991,458,MYS,Malaysia,0,W00,World,X,Export,H0,73,Iron or steel articles,252144254.0,,252144254.0,,,N/A
+1991,484,MEX,Mexico,0,W00,World,M,Import,H0,73,Iron or steel articles,860391744.0,,860391744.0,,,N/A
+1991,484,MEX,Mexico,0,W00,World,X,Export,H0,73,Iron or steel articles,697782976.0,,697782976.0,,,N/A
+1991,352,ISL,Iceland,0,W00,World,M,Import,H0,74,Copper and articles thereof,2795268.0,2795268.0,,,,N/A
+1991,352,ISL,Iceland,0,W00,World,X,Export,H0,74,Copper and articles thereof,283604.0,,283604.0,,,N/A
+1991,360,IDN,Indonesia,0,W00,World,M,Import,H0,74,Copper and articles thereof,202831728.0,202831728.0,,,,N/A
+1991,360,IDN,Indonesia,0,W00,World,X,Export,H0,74,Copper and articles thereof,49234716.0,,49234716.0,,,N/A
+1991,388,JAM,Jamaica,0,W00,World,M,Import,H0,74,Copper and articles thereof,3413224.0,3413224.0,,,,N/A
+1991,388,JAM,Jamaica,0,W00,World,X,Export,H0,74,Copper and articles thereof,557499.0,,557499.0,,,N/A
+1991,392,JPN,Japan,0,W00,World,M,Import,H0,74,Copper and articles thereof,2202066686.0,2202066686.0,,,,N/A
+1991,392,JPN,Japan,0,W00,World,X,Export,H0,74,Copper and articles thereof,1262606927.0,,1262606927.0,,,N/A
+1991,410,KOR,Rep. of Korea,0,W00,World,M,Import,H0,74,Copper and articles thereof,1078527104.0,1078527104.0,,,,N/A
+1991,410,KOR,Rep. of Korea,0,W00,World,X,Export,H0,74,Copper and articles thereof,267523184.0,,267523184.0,,,N/A
+1991,446,MAC,"China, Macao SAR",0,W00,World,M,Import,H0,74,Copper and articles thereof,1521252.0,1521252.0,,,,N/A
+1991,446,MAC,"China, Macao SAR",0,W00,World,X,Export,H0,74,Copper and articles thereof,241636.0,,241636.0,,,N/A
+1991,450,MDG,Madagascar,0,W00,World,M,Import,H0,74,Copper and articles thereof,514723.0,514723.0,,,,N/A
+1991,450,MDG,Madagascar,0,W00,World,X,Export,H0,74,Copper and articles thereof,36552.0,,36552.0,,,N/A
+1991,454,MWI,Malawi,0,W00,World,M,Import,H0,74,Copper and articles thereof,984644.0,984644.0,,,,N/A
+1991,454,MWI,Malawi,0,W00,World,X,Export,H0,74,Copper and articles thereof,32226.0,,32226.0,,,N/A
+1991,458,MYS,Malaysia,0,W00,World,M,Import,H0,74,Copper and articles thereof,398224310.0,398224310.0,,,,N/A
+1991,458,MYS,Malaysia,0,W00,World,X,Export,H0,74,Copper and articles thereof,97482383.0,,97482383.0,,,N/A
+1991,484,MEX,Mexico,0,W00,World,M,Import,H0,74,Copper and articles thereof,182749072.0,,182749072.0,,,N/A
+1991,484,MEX,Mexico,0,W00,World,X,Export,H0,74,Copper and articles thereof,330124992.0,,330124992.0,,,N/A
+1991,352,ISL,Iceland,0,W00,World,M,Import,H0,75,Nickel and articles thereof,17393.0,17393.0,,,,N/A
+1991,360,IDN,Indonesia,0,W00,World,M,Import,H0,75,Nickel and articles thereof,11912180.0,11912180.0,,,,N/A
+1991,360,IDN,Indonesia,0,W00,World,X,Export,H0,75,Nickel and articles thereof,215119216.0,,215119216.0,,,N/A
+1991,388,JAM,Jamaica,0,W00,World,M,Import,H0,75,Nickel and articles thereof,180847.0,180847.0,,,,N/A
+1991,392,JPN,Japan,0,W00,World,M,Import,H0,75,Nickel and articles thereof,942525117.0,942525117.0,,,,N/A
+1991,392,JPN,Japan,0,W00,World,X,Export,H0,75,Nickel and articles thereof,107330342.0,,107330342.0,,,N/A
+1991,410,KOR,Rep. of Korea,0,W00,World,M,Import,H0,75,Nickel and articles thereof,256086176.0,256086176.0,,,,N/A
+1991,410,KOR,Rep. of Korea,0,W00,World,X,Export,H0,75,Nickel and articles thereof,10572892.0,,10572892.0,,,N/A
+1991,446,MAC,"China, Macao SAR",0,W00,World,M,Import,H0,75,Nickel and articles thereof,7118.0,7118.0,,,,N/A
+1991,450,MDG,Madagascar,0,W00,World,M,Import,H0,75,Nickel and articles thereof,20815.0,20815.0,,,,N/A
+1991,454,MWI,Malawi,0,W00,World,M,Import,H0,75,Nickel and articles thereof,28790.0,28790.0,,,,N/A
+1991,458,MYS,Malaysia,0,W00,World,M,Import,H0,75,Nickel and articles thereof,15436211.0,15436211.0,,,,N/A
+1991,458,MYS,Malaysia,0,W00,World,X,Export,H0,75,Nickel and articles thereof,1087954.0,,1087954.0,,,N/A
+1991,484,MEX,Mexico,0,W00,World,M,Import,H0,75,Nickel and articles thereof,26478628.0,,26478628.0,,,N/A
+1991,484,MEX,Mexico,0,W00,World,X,Export,H0,75,Nickel and articles thereof,196524.0,,196524.0,,,N/A
+1991,352,ISL,Iceland,0,W00,World,M,Import,H0,76,Aluminium and articles thereof,17043548.0,17043548.0,,,,N/A
+1991,352,ISL,Iceland,0,W00,World,X,Export,H0,76,Aluminium and articles thereof,144150144.0,,144150144.0,,,N/A
+1991,360,IDN,Indonesia,0,W00,World,M,Import,H0,76,Aluminium and articles thereof,220837552.0,220837552.0,,,,N/A
+1991,360,IDN,Indonesia,0,W00,World,X,Export,H0,76,Aluminium and articles thereof,225874304.0,,225874304.0,,,N/A
+1991,388,JAM,Jamaica,0,W00,World,M,Import,H0,76,Aluminium and articles thereof,12666040.0,12666040.0,,,,N/A
+1991,388,JAM,Jamaica,0,W00,World,X,Export,H0,76,Aluminium and articles thereof,1413649.0,,1413649.0,,,N/A
+1991,392,JPN,Japan,0,W00,World,M,Import,H0,76,Aluminium and articles thereof,5337905510.0,5337905510.0,,,,N/A
+1991,392,JPN,Japan,0,W00,World,X,Export,H0,76,Aluminium and articles thereof,863288140.0,,863288140.0,,,N/A
+1991,410,KOR,Rep. of Korea,0,W00,World,M,Import,H0,76,Aluminium and articles thereof,1137605248.0,1137605248.0,,,,N/A
+1991,410,KOR,Rep. of Korea,0,W00,World,X,Export,H0,76,Aluminium and articles thereof,218956816.0,,218956816.0,,,N/A
+1991,446,MAC,"China, Macao SAR",0,W00,World,M,Import,H0,76,Aluminium and articles thereof,8406473.0,8406473.0,,,,N/A
+1991,446,MAC,"China, Macao SAR",0,W00,World,X,Export,H0,76,Aluminium and articles thereof,418302.0,,418302.0,,,N/A
+1991,450,MDG,Madagascar,0,W00,World,M,Import,H0,76,Aluminium and articles thereof,2801483.0,2801483.0,,,,N/A
+1991,450,MDG,Madagascar,0,W00,World,X,Export,H0,76,Aluminium and articles thereof,26683.0,,26683.0,,,N/A
+1991,454,MWI,Malawi,0,W00,World,M,Import,H0,76,Aluminium and articles thereof,2624889.0,2624889.0,,,,N/A
+1991,454,MWI,Malawi,0,W00,World,X,Export,H0,76,Aluminium and articles thereof,25749.0,,25749.0,,,N/A
+1991,458,MYS,Malaysia,0,W00,World,M,Import,H0,76,Aluminium and articles thereof,271601110.0,271601110.0,,,,N/A
+1991,458,MYS,Malaysia,0,W00,World,X,Export,H0,76,Aluminium and articles thereof,98093709.0,,98093709.0,,,N/A
+1991,484,MEX,Mexico,0,W00,World,M,Import,H0,76,Aluminium and articles thereof,359314240.0,,359314240.0,,,N/A
+1991,484,MEX,Mexico,0,W00,World,X,Export,H0,76,Aluminium and articles thereof,54458052.0,,54458052.0,,,N/A
+1991,352,ISL,Iceland,0,W00,World,M,Import,H0,78,Lead and articles thereof,137784.0,137784.0,,,,N/A
+1991,352,ISL,Iceland,0,W00,World,X,Export,H0,78,Lead and articles thereof,55020.0,,55020.0,,,N/A
+1991,360,IDN,Indonesia,0,W00,World,M,Import,H0,78,Lead and articles thereof,31864792.0,31864792.0,,,,N/A
+1991,360,IDN,Indonesia,0,W00,World,X,Export,H0,78,Lead and articles thereof,11309301.0,,11309301.0,,,N/A
+1991,388,JAM,Jamaica,0,W00,World,M,Import,H0,78,Lead and articles thereof,317458.0,317458.0,,,,N/A
+1991,388,JAM,Jamaica,0,W00,World,X,Export,H0,78,Lead and articles thereof,47339.0,,47339.0,,,N/A
+1991,392,JPN,Japan,0,W00,World,M,Import,H0,78,Lead and articles thereof,82098629.0,82098629.0,,,,N/A
+1991,392,JPN,Japan,0,W00,World,X,Export,H0,78,Lead and articles thereof,11045687.0,,11045687.0,,,N/A
+1991,410,KOR,Rep. of Korea,0,W00,World,M,Import,H0,78,Lead and articles thereof,105678840.0,105678840.0,,,,N/A
+1991,410,KOR,Rep. of Korea,0,W00,World,X,Export,H0,78,Lead and articles thereof,5065825.0,,5065825.0,,,N/A
+1991,446,MAC,"China, Macao SAR",0,W00,World,M,Import,H0,78,Lead and articles thereof,36154.0,36154.0,,,,N/A
+1991,446,MAC,"China, Macao SAR",0,W00,World,X,Export,H0,78,Lead and articles thereof,4563.0,,4563.0,,,N/A
+1991,450,MDG,Madagascar,0,W00,World,M,Import,H0,78,Lead and articles thereof,470902.0,470902.0,,,,N/A
+1991,450,MDG,Madagascar,0,W00,World,X,Export,H0,78,Lead and articles thereof,240065.0,,240065.0,,,N/A
+1991,454,MWI,Malawi,0,W00,World,M,Import,H0,78,Lead and articles thereof,53161.0,53161.0,,,,N/A
+1991,454,MWI,Malawi,0,W00,World,X,Export,H0,78,Lead and articles thereof,39322.0,,39322.0,,,N/A
+1991,458,MYS,Malaysia,0,W00,World,M,Import,H0,78,Lead and articles thereof,66407173.0,66407173.0,,,,N/A
+1991,458,MYS,Malaysia,0,W00,World,X,Export,H0,78,Lead and articles thereof,2856068.0,,2856068.0,,,N/A
+1991,484,MEX,Mexico,0,W00,World,M,Import,H0,78,Lead and articles thereof,1796823.0,,1796823.0,,,N/A
+1991,484,MEX,Mexico,0,W00,World,X,Export,H0,78,Lead and articles thereof,52154228.0,,52154228.0,,,N/A
+1991,352,ISL,Iceland,0,W00,World,M,Import,H0,79,Zinc and articles thereof,411116.0,411116.0,,,,N/A
+1991,352,ISL,Iceland,0,W00,World,X,Export,H0,79,Zinc and articles thereof,686.0,,686.0,,,N/A
+1991,360,IDN,Indonesia,0,W00,World,M,Import,H0,79,Zinc and articles thereof,76399568.0,76399568.0,,,,N/A
+1991,360,IDN,Indonesia,0,W00,World,X,Export,H0,79,Zinc and articles thereof,149893.0,,149893.0,,,N/A
+1991,388,JAM,Jamaica,0,W00,World,M,Import,H0,79,Zinc and articles thereof,434363.0,434363.0,,,,N/A
+1991,388,JAM,Jamaica,0,W00,World,X,Export,H0,79,Zinc and articles thereof,1293.0,,1293.0,,,N/A
+1991,392,JPN,Japan,0,W00,World,M,Import,H0,79,Zinc and articles thereof,199446332.0,199446332.0,,,,N/A
+1991,392,JPN,Japan,0,W00,World,X,Export,H0,79,Zinc and articles thereof,56134708.0,,56134708.0,,,N/A
+1991,410,KOR,Rep. of Korea,0,W00,World,M,Import,H0,79,Zinc and articles thereof,29963888.0,29963888.0,,,,N/A
+1991,410,KOR,Rep. of Korea,0,W00,World,X,Export,H0,79,Zinc and articles thereof,40948356.0,,40948356.0,,,N/A
+1991,446,MAC,"China, Macao SAR",0,W00,World,M,Import,H0,79,Zinc and articles thereof,429135.0,429135.0,,,,N/A
+1991,446,MAC,"China, Macao SAR",0,W00,World,X,Export,H0,79,Zinc and articles thereof,39236.0,,39236.0,,,N/A
+1991,450,MDG,Madagascar,0,W00,World,M,Import,H0,79,Zinc and articles thereof,547759.0,547759.0,,,,N/A
+1991,450,MDG,Madagascar,0,W00,World,X,Export,H0,79,Zinc and articles thereof,399.0,,399.0,,,N/A
+1991,454,MWI,Malawi,0,W00,World,M,Import,H0,79,Zinc and articles thereof,666363.0,666363.0,,,,N/A
+1991,458,MYS,Malaysia,0,W00,World,M,Import,H0,79,Zinc and articles thereof,47830977.0,47830977.0,,,,N/A
+1991,458,MYS,Malaysia,0,W00,World,X,Export,H0,79,Zinc and articles thereof,2992489.0,,2992489.0,,,N/A
+1991,484,MEX,Mexico,0,W00,World,M,Import,H0,79,Zinc and articles thereof,11172668.0,,11172668.0,,,N/A
+1991,484,MEX,Mexico,0,W00,World,X,Export,H0,79,Zinc and articles thereof,98848440.0,,98848440.0,,,N/A
+1991,352,ISL,Iceland,0,W00,World,M,Import,H0,80,Tin; articles thereof,88933.0,88933.0,,,,N/A
+1991,360,IDN,Indonesia,0,W00,World,M,Import,H0,80,Tin; articles thereof,1910687.0,1910687.0,,,,N/A
+1991,360,IDN,Indonesia,0,W00,World,X,Export,H0,80,Tin; articles thereof,149358560.0,,149358560.0,,,N/A
+1991,388,JAM,Jamaica,0,W00,World,M,Import,H0,80,Tin; articles thereof,6529543.0,6529543.0,,,,N/A
+1991,388,JAM,Jamaica,0,W00,World,X,Export,H0,80,Tin; articles thereof,80012.0,,80012.0,,,N/A
+1991,392,JPN,Japan,0,W00,World,M,Import,H0,80,Tin; articles thereof,214559132.0,214559132.0,,,,N/A
+1991,392,JPN,Japan,0,W00,World,X,Export,H0,80,Tin; articles thereof,4533426.0,,4533426.0,,,N/A
+1991,410,KOR,Rep. of Korea,0,W00,World,M,Import,H0,80,Tin; articles thereof,39114372.0,39114372.0,,,,N/A
+1991,410,KOR,Rep. of Korea,0,W00,World,X,Export,H0,80,Tin; articles thereof,3523047.0,,3523047.0,,,N/A
+1991,446,MAC,"China, Macao SAR",0,W00,World,M,Import,H0,80,Tin; articles thereof,310356.0,310356.0,,,,N/A
+1991,446,MAC,"China, Macao SAR",0,W00,World,X,Export,H0,80,Tin; articles thereof,89042.0,,89042.0,,,N/A
+1991,450,MDG,Madagascar,0,W00,World,M,Import,H0,80,Tin; articles thereof,26215.0,26215.0,,,,N/A
+1991,450,MDG,Madagascar,0,W00,World,X,Export,H0,80,Tin; articles thereof,11.0,,11.0,,,N/A
+1991,454,MWI,Malawi,0,W00,World,M,Import,H0,80,Tin; articles thereof,82023.0,82023.0,,,,N/A
+1991,454,MWI,Malawi,0,W00,World,X,Export,H0,80,Tin; articles thereof,329.0,,329.0,,,N/A
+1991,458,MYS,Malaysia,0,W00,World,M,Import,H0,80,Tin; articles thereof,27743590.0,27743590.0,,,,N/A
+1991,458,MYS,Malaysia,0,W00,World,X,Export,H0,80,Tin; articles thereof,272999028.0,,272999028.0,,,N/A
+1991,484,MEX,Mexico,0,W00,World,M,Import,H0,80,Tin; articles thereof,6967075.0,,6967075.0,,,N/A
+1991,484,MEX,Mexico,0,W00,World,X,Export,H0,80,Tin; articles thereof,6138734.0,,6138734.0,,,N/A
+1991,352,ISL,Iceland,0,W00,World,M,Import,H0,81,"Metals; n.e.s., cermets and articles thereof",46089.0,46089.0,,,,N/A
+1991,360,IDN,Indonesia,0,W00,World,M,Import,H0,81,"Metals; n.e.s., cermets and articles thereof",5386886.0,5386886.0,,,,N/A
+1991,360,IDN,Indonesia,0,W00,World,X,Export,H0,81,"Metals; n.e.s., cermets and articles thereof",37315.0,,37315.0,,,N/A
+1991,388,JAM,Jamaica,0,W00,World,M,Import,H0,81,"Metals; n.e.s., cermets and articles thereof",62064.0,62064.0,,,,N/A
+1991,392,JPN,Japan,0,W00,World,M,Import,H0,81,"Metals; n.e.s., cermets and articles thereof",475937128.0,475937128.0,,,,N/A
+1991,392,JPN,Japan,0,W00,World,X,Export,H0,81,"Metals; n.e.s., cermets and articles thereof",225997487.0,,225997487.0,,,N/A
+1991,410,KOR,Rep. of Korea,0,W00,World,M,Import,H0,81,"Metals; n.e.s., cermets and articles thereof",89320184.0,89320184.0,,,,N/A
+1991,410,KOR,Rep. of Korea,0,W00,World,X,Export,H0,81,"Metals; n.e.s., cermets and articles thereof",10413850.0,,10413850.0,,,N/A
+1991,446,MAC,"China, Macao SAR",0,W00,World,M,Import,H0,81,"Metals; n.e.s., cermets and articles thereof",497862.0,497862.0,,,,N/A
+1991,446,MAC,"China, Macao SAR",0,W00,World,X,Export,H0,81,"Metals; n.e.s., cermets and articles thereof",6237.0,,6237.0,,,N/A
+1991,450,MDG,Madagascar,0,W00,World,M,Import,H0,81,"Metals; n.e.s., cermets and articles thereof",7782.0,7782.0,,,,N/A
+1991,454,MWI,Malawi,0,W00,World,M,Import,H0,81,"Metals; n.e.s., cermets and articles thereof",3590.0,3590.0,,,,N/A
+1991,454,MWI,Malawi,0,W00,World,X,Export,H0,81,"Metals; n.e.s., cermets and articles thereof",1562.0,,1562.0,,,N/A
+1991,458,MYS,Malaysia,0,W00,World,M,Import,H0,81,"Metals; n.e.s., cermets and articles thereof",5069403.0,5069403.0,,,,N/A
+1991,458,MYS,Malaysia,0,W00,World,X,Export,H0,81,"Metals; n.e.s., cermets and articles thereof",354115.0,,354115.0,,,N/A
+1991,484,MEX,Mexico,0,W00,World,M,Import,H0,81,"Metals; n.e.s., cermets and articles thereof",15520136.0,,15520136.0,,,N/A
+1991,484,MEX,Mexico,0,W00,World,X,Export,H0,81,"Metals; n.e.s., cermets and articles thereof",6240316.0,,6240316.0,,,N/A
+1991,352,ISL,Iceland,0,W00,World,M,Import,H0,82,"Tools, implements, cutlery, spoons and forks, of base metal; parts thereof, of base metal",11044473.0,11044473.0,,,,N/A
+1991,352,ISL,Iceland,0,W00,World,X,Export,H0,82,"Tools, implements, cutlery, spoons and forks, of base metal; parts thereof, of base metal",599.0,,599.0,,,N/A
+1991,360,IDN,Indonesia,0,W00,World,M,Import,H0,82,"Tools, implements, cutlery, spoons and forks, of base metal; parts thereof, of base metal",137600736.0,137600736.0,,,,N/A
+1991,360,IDN,Indonesia,0,W00,World,X,Export,H0,82,"Tools, implements, cutlery, spoons and forks, of base metal; parts thereof, of base metal",24575380.0,,24575380.0,,,N/A
+1991,388,JAM,Jamaica,0,W00,World,M,Import,H0,82,"Tools, implements, cutlery, spoons and forks, of base metal; parts thereof, of base metal",6810914.0,6810914.0,,,,N/A
+1991,388,JAM,Jamaica,0,W00,World,X,Export,H0,82,"Tools, implements, cutlery, spoons and forks, of base metal; parts thereof, of base metal",2326227.0,,2326227.0,,,N/A
+1991,392,JPN,Japan,0,W00,World,M,Import,H0,82,"Tools, implements, cutlery, spoons and forks, of base metal; parts thereof, of base metal",516056076.0,516056076.0,,,,N/A
+1991,392,JPN,Japan,0,W00,World,X,Export,H0,82,"Tools, implements, cutlery, spoons and forks, of base metal; parts thereof, of base metal",1895429834.0,,1895429834.0,,,N/A
+1991,410,KOR,Rep. of Korea,0,W00,World,M,Import,H0,82,"Tools, implements, cutlery, spoons and forks, of base metal; parts thereof, of base metal",278928032.0,278928032.0,,,,N/A
+1991,410,KOR,Rep. of Korea,0,W00,World,X,Export,H0,82,"Tools, implements, cutlery, spoons and forks, of base metal; parts thereof, of base metal",359740992.0,,359740992.0,,,N/A
+1991,446,MAC,"China, Macao SAR",0,W00,World,M,Import,H0,82,"Tools, implements, cutlery, spoons and forks, of base metal; parts thereof, of base metal",2296471.0,2296471.0,,,,N/A
+1991,446,MAC,"China, Macao SAR",0,W00,World,X,Export,H0,82,"Tools, implements, cutlery, spoons and forks, of base metal; parts thereof, of base metal",335784.0,,335784.0,,,N/A
+1991,450,MDG,Madagascar,0,W00,World,M,Import,H0,82,"Tools, implements, cutlery, spoons and forks, of base metal; parts thereof, of base metal",4377093.0,4377093.0,,,,N/A
+1991,450,MDG,Madagascar,0,W00,World,X,Export,H0,82,"Tools, implements, cutlery, spoons and forks, of base metal; parts thereof, of base metal",24478.0,,24478.0,,,N/A
+1991,454,MWI,Malawi,0,W00,World,M,Import,H0,82,"Tools, implements, cutlery, spoons and forks, of base metal; parts thereof, of base metal",3601527.0,3601527.0,,,,N/A
+1991,454,MWI,Malawi,0,W00,World,X,Export,H0,82,"Tools, implements, cutlery, spoons and forks, of base metal; parts thereof, of base metal",760047.0,,760047.0,,,N/A
+1991,458,MYS,Malaysia,0,W00,World,M,Import,H0,82,"Tools, implements, cutlery, spoons and forks, of base metal; parts thereof, of base metal",150702791.0,150702791.0,,,,N/A
+1991,458,MYS,Malaysia,0,W00,World,X,Export,H0,82,"Tools, implements, cutlery, spoons and forks, of base metal; parts thereof, of base metal",19108204.0,,19108204.0,,,N/A
+1991,484,MEX,Mexico,0,W00,World,M,Import,H0,82,"Tools, implements, cutlery, spoons and forks, of base metal; parts thereof, of base metal",325795296.0,,325795296.0,,,N/A
+1991,484,MEX,Mexico,0,W00,World,X,Export,H0,82,"Tools, implements, cutlery, spoons and forks, of base metal; parts thereof, of base metal",52356612.0,,52356612.0,,,N/A
+1991,352,ISL,Iceland,0,W00,World,M,Import,H0,83,Metal; miscellaneous products of base metal,14032918.0,14032918.0,,,,N/A
+1991,352,ISL,Iceland,0,W00,World,X,Export,H0,83,Metal; miscellaneous products of base metal,25757.0,,25757.0,,,N/A
+1991,360,IDN,Indonesia,0,W00,World,M,Import,H0,83,Metal; miscellaneous products of base metal,49101224.0,49101224.0,,,,N/A
+1991,360,IDN,Indonesia,0,W00,World,X,Export,H0,83,Metal; miscellaneous products of base metal,5754560.0,,5754560.0,,,N/A
+1991,388,JAM,Jamaica,0,W00,World,M,Import,H0,83,Metal; miscellaneous products of base metal,8089633.0,8089633.0,,,,N/A
+1991,388,JAM,Jamaica,0,W00,World,X,Export,H0,83,Metal; miscellaneous products of base metal,262367.0,,262367.0,,,N/A
+1991,392,JPN,Japan,0,W00,World,M,Import,H0,83,Metal; miscellaneous products of base metal,223388541.0,223388541.0,,,,N/A
+1991,392,JPN,Japan,0,W00,World,X,Export,H0,83,Metal; miscellaneous products of base metal,604511121.0,,604511121.0,,,N/A
+1991,410,KOR,Rep. of Korea,0,W00,World,M,Import,H0,83,Metal; miscellaneous products of base metal,109855536.0,109855536.0,,,,N/A
+1991,410,KOR,Rep. of Korea,0,W00,World,X,Export,H0,83,Metal; miscellaneous products of base metal,191950512.0,,191950512.0,,,N/A
+1991,446,MAC,"China, Macao SAR",0,W00,World,M,Import,H0,83,Metal; miscellaneous products of base metal,5729682.0,5729682.0,,,,N/A
+1991,446,MAC,"China, Macao SAR",0,W00,World,X,Export,H0,83,Metal; miscellaneous products of base metal,777947.0,,777947.0,,,N/A
+1991,450,MDG,Madagascar,0,W00,World,M,Import,H0,83,Metal; miscellaneous products of base metal,2199564.0,2199564.0,,,,N/A
+1991,450,MDG,Madagascar,0,W00,World,X,Export,H0,83,Metal; miscellaneous products of base metal,27628.0,,27628.0,,,N/A
+1991,454,MWI,Malawi,0,W00,World,M,Import,H0,83,Metal; miscellaneous products of base metal,6050635.0,6050635.0,,,,N/A
+1991,454,MWI,Malawi,0,W00,World,X,Export,H0,83,Metal; miscellaneous products of base metal,20130.0,,20130.0,,,N/A
+1991,458,MYS,Malaysia,0,W00,World,M,Import,H0,83,Metal; miscellaneous products of base metal,100756079.0,100756079.0,,,,N/A
+1991,458,MYS,Malaysia,0,W00,World,X,Export,H0,83,Metal; miscellaneous products of base metal,67852712.0,,67852712.0,,,N/A
+1991,484,MEX,Mexico,0,W00,World,M,Import,H0,83,Metal; miscellaneous products of base metal,116025904.0,,116025904.0,,,N/A
+1991,484,MEX,Mexico,0,W00,World,X,Export,H0,83,Metal; miscellaneous products of base metal,30589772.0,,30589772.0,,,N/A
+1991,512,OMN,Oman,0,W00,World,M,Import,H0,25,"Salt; sulphur; earths, stone; plastering materials, lime and cement",28090348.0,28090348.0,,,,N/A
+1991,512,OMN,Oman,0,W00,World,X,Export,H0,25,"Salt; sulphur; earths, stone; plastering materials, lime and cement",586867.0,,586867.0,,,N/A
+1991,554,NZL,New Zealand,0,W00,World,M,Import,H0,25,"Salt; sulphur; earths, stone; plastering materials, lime and cement",69917832.0,69917832.0,,,,N/A
+1991,554,NZL,New Zealand,0,W00,World,X,Export,H0,25,"Salt; sulphur; earths, stone; plastering materials, lime and cement",25669321.0,,25669321.0,,,N/A
+1991,600,PRY,Paraguay,0,W00,World,M,Import,H0,25,"Salt; sulphur; earths, stone; plastering materials, lime and cement",2856388.0,2856388.0,,,,N/A
+1991,600,PRY,Paraguay,0,W00,World,X,Export,H0,25,"Salt; sulphur; earths, stone; plastering materials, lime and cement",303135.0,,303135.0,,,N/A
+1991,620,PRT,Portugal,0,W00,World,M,Import,H0,25,"Salt; sulphur; earths, stone; plastering materials, lime and cement",71691760.0,71691760.0,,,,N/A
+1991,620,PRT,Portugal,0,W00,World,X,Export,H0,25,"Salt; sulphur; earths, stone; plastering materials, lime and cement",70407224.0,,70407224.0,,,N/A
+1991,642,ROU,Romania,0,W00,World,M,Import,H0,25,"Salt; sulphur; earths, stone; plastering materials, lime and cement",78801536.0,78801536.0,,,,N/A
+1991,642,ROU,Romania,0,W00,World,X,Export,H0,25,"Salt; sulphur; earths, stone; plastering materials, lime and cement",83243712.0,,83243712.0,,,N/A
+1991,682,SAU,Saudi Arabia,0,W00,World,M,Import,H0,25,"Salt; sulphur; earths, stone; plastering materials, lime and cement",51275576.0,51275576.0,,,,N/A
+1991,682,SAU,Saudi Arabia,0,W00,World,X,Export,H0,25,"Salt; sulphur; earths, stone; plastering materials, lime and cement",117104656.0,,117104656.0,,,N/A
+1991,512,OMN,Oman,0,W00,World,M,Import,H0,26,"Ores, slag and ash",798985.0,798985.0,,,,N/A
+1991,554,NZL,New Zealand,0,W00,World,M,Import,H0,26,"Ores, slag and ash",2049816.0,2049816.0,,,,N/A
+1991,554,NZL,New Zealand,0,W00,World,X,Export,H0,26,"Ores, slag and ash",14010423.0,,14010423.0,,,N/A
+1991,600,PRY,Paraguay,0,W00,World,M,Import,H0,26,"Ores, slag and ash",4961901.0,4961901.0,,,,N/A
+1991,600,PRY,Paraguay,0,W00,World,X,Export,H0,26,"Ores, slag and ash",201882.0,,201882.0,,,N/A
+1991,620,PRT,Portugal,0,W00,World,M,Import,H0,26,"Ores, slag and ash",26656430.0,26656430.0,,,,N/A
+1991,620,PRT,Portugal,0,W00,World,X,Export,H0,26,"Ores, slag and ash",258693552.0,,258693552.0,,,N/A
+1991,642,ROU,Romania,0,W00,World,M,Import,H0,26,"Ores, slag and ash",250177904.0,250177904.0,,,,N/A
+1991,642,ROU,Romania,0,W00,World,X,Export,H0,26,"Ores, slag and ash",3093340.0,,3093340.0,,,N/A
+1991,682,SAU,Saudi Arabia,0,W00,World,M,Import,H0,26,"Ores, slag and ash",94195624.0,94195624.0,,,,N/A
+1991,682,SAU,Saudi Arabia,0,W00,World,X,Export,H0,26,"Ores, slag and ash",3471.0,,3471.0,,,N/A
+1991,512,OMN,Oman,0,W00,World,M,Import,H0,27,"Mineral fuels, mineral oils and products of their distillation; bituminous substances; mineral waxes",57353672.0,57353672.0,,,,N/A
+1991,512,OMN,Oman,0,W00,World,X,Export,H0,27,"Mineral fuels, mineral oils and products of their distillation; bituminous substances; mineral waxes",4259567616.0,,4259567616.0,,,N/A
+1991,554,NZL,New Zealand,0,W00,World,M,Import,H0,27,"Mineral fuels, mineral oils and products of their distillation; bituminous substances; mineral waxes",645088781.0,645088781.0,,,,N/A
+1991,554,NZL,New Zealand,0,W00,World,X,Export,H0,27,"Mineral fuels, mineral oils and products of their distillation; bituminous substances; mineral waxes",308298592.0,,308298592.0,,,N/A
+1991,600,PRY,Paraguay,0,W00,World,M,Import,H0,27,"Mineral fuels, mineral oils and products of their distillation; bituminous substances; mineral waxes",175032304.0,175032304.0,,,,N/A
+1991,600,PRY,Paraguay,0,W00,World,X,Export,H0,27,"Mineral fuels, mineral oils and products of their distillation; bituminous substances; mineral waxes",707481.0,,707481.0,,,N/A
+1991,620,PRT,Portugal,0,W00,World,M,Import,H0,27,"Mineral fuels, mineral oils and products of their distillation; bituminous substances; mineral waxes",2397583616.0,2397583616.0,,,,N/A
+1991,620,PRT,Portugal,0,W00,World,X,Export,H0,27,"Mineral fuels, mineral oils and products of their distillation; bituminous substances; mineral waxes",448797536.0,,448797536.0,,,N/A
+1991,642,ROU,Romania,0,W00,World,M,Import,H0,27,"Mineral fuels, mineral oils and products of their distillation; bituminous substances; mineral waxes",2296857856.0,2296857856.0,,,,N/A
+1991,642,ROU,Romania,0,W00,World,X,Export,H0,27,"Mineral fuels, mineral oils and products of their distillation; bituminous substances; mineral waxes",534224640.0,,534224640.0,,,N/A
+1991,682,SAU,Saudi Arabia,0,W00,World,M,Import,H0,27,"Mineral fuels, mineral oils and products of their distillation; bituminous substances; mineral waxes",78046496.0,78046496.0,,,,N/A
+1991,682,SAU,Saudi Arabia,0,W00,World,X,Export,H0,27,"Mineral fuels, mineral oils and products of their distillation; bituminous substances; mineral waxes",43704020992.0,,43704020992.0,,,N/A
+1991,512,OMN,Oman,0,W00,World,M,Import,H0,71,"Natural, cultured pearls; precious, semi-precious stones; precious metals, metals clad with precious metal, and articles thereof; imitation jewellery; coin",109845224.0,109845224.0,,,,N/A
+1991,512,OMN,Oman,0,W00,World,X,Export,H0,71,"Natural, cultured pearls; precious, semi-precious stones; precious metals, metals clad with precious metal, and articles thereof; imitation jewellery; coin",435423.0,,435423.0,,,N/A
+1991,554,NZL,New Zealand,0,W00,World,M,Import,H0,71,"Natural, cultured pearls; precious, semi-precious stones; precious metals, metals clad with precious metal, and articles thereof; imitation jewellery; coin",42411095.0,42411095.0,,,,N/A
+1991,554,NZL,New Zealand,0,W00,World,X,Export,H0,71,"Natural, cultured pearls; precious, semi-precious stones; precious metals, metals clad with precious metal, and articles thereof; imitation jewellery; coin",88261890.0,,88261890.0,,,N/A
+1991,600,PRY,Paraguay,0,W00,World,M,Import,H0,71,"Natural, cultured pearls; precious, semi-precious stones; precious metals, metals clad with precious metal, and articles thereof; imitation jewellery; coin",1110846.0,1110846.0,,,,N/A
+1991,620,PRT,Portugal,0,W00,World,M,Import,H0,71,"Natural, cultured pearls; precious, semi-precious stones; precious metals, metals clad with precious metal, and articles thereof; imitation jewellery; coin",226030960.0,226030960.0,,,,N/A
+1991,620,PRT,Portugal,0,W00,World,X,Export,H0,71,"Natural, cultured pearls; precious, semi-precious stones; precious metals, metals clad with precious metal, and articles thereof; imitation jewellery; coin",115208488.0,,115208488.0,,,N/A
+1991,642,ROU,Romania,0,W00,World,M,Import,H0,71,"Natural, cultured pearls; precious, semi-precious stones; precious metals, metals clad with precious metal, and articles thereof; imitation jewellery; coin",6400533.0,6400533.0,,,,N/A
+1991,642,ROU,Romania,0,W00,World,X,Export,H0,71,"Natural, cultured pearls; precious, semi-precious stones; precious metals, metals clad with precious metal, and articles thereof; imitation jewellery; coin",2398968.0,,2398968.0,,,N/A
+1991,682,SAU,Saudi Arabia,0,W00,World,M,Import,H0,71,"Natural, cultured pearls; precious, semi-precious stones; precious metals, metals clad with precious metal, and articles thereof; imitation jewellery; coin",1476384768.0,1476384768.0,,,,N/A
+1991,682,SAU,Saudi Arabia,0,W00,World,X,Export,H0,71,"Natural, cultured pearls; precious, semi-precious stones; precious metals, metals clad with precious metal, and articles thereof; imitation jewellery; coin",3010647.0,,3010647.0,,,N/A
+1991,512,OMN,Oman,0,W00,World,M,Import,H0,72,Iron and steel,59995728.0,59995728.0,,,,N/A
+1991,512,OMN,Oman,0,W00,World,X,Export,H0,72,Iron and steel,4673038.0,,4673038.0,,,N/A
+1991,554,NZL,New Zealand,0,W00,World,M,Import,H0,72,Iron and steel,154985268.0,154985268.0,,,,N/A
+1991,554,NZL,New Zealand,0,W00,World,X,Export,H0,72,Iron and steel,198868683.0,,198868683.0,,,N/A
+1991,600,PRY,Paraguay,0,W00,World,M,Import,H0,72,Iron and steel,19679776.0,19679776.0,,,,N/A
+1991,600,PRY,Paraguay,0,W00,World,X,Export,H0,72,Iron and steel,6268364.0,,6268364.0,,,N/A
+1991,620,PRT,Portugal,0,W00,World,M,Import,H0,72,Iron and steel,700960768.0,700960768.0,,,,N/A
+1991,620,PRT,Portugal,0,W00,World,X,Export,H0,72,Iron and steel,86854912.0,,86854912.0,,,N/A
+1991,642,ROU,Romania,0,W00,World,M,Import,H0,72,Iron and steel,76709344.0,76709344.0,,,,N/A
+1991,642,ROU,Romania,0,W00,World,X,Export,H0,72,Iron and steel,346489184.0,,346489184.0,,,N/A
+1991,682,SAU,Saudi Arabia,0,W00,World,M,Import,H0,72,Iron and steel,671961024.0,671961024.0,,,,N/A
+1991,682,SAU,Saudi Arabia,0,W00,World,X,Export,H0,72,Iron and steel,74807168.0,,74807168.0,,,N/A
+1991,512,OMN,Oman,0,W00,World,M,Import,H0,73,Iron or steel articles,157564800.0,157564800.0,,,,N/A
+1991,512,OMN,Oman,0,W00,World,X,Export,H0,73,Iron or steel articles,6748481.0,,6748481.0,,,N/A
+1991,554,NZL,New Zealand,0,W00,World,M,Import,H0,73,Iron or steel articles,160342499.0,160342499.0,,,,N/A
+1991,554,NZL,New Zealand,0,W00,World,X,Export,H0,73,Iron or steel articles,63711444.0,,63711444.0,,,N/A
+1991,600,PRY,Paraguay,0,W00,World,M,Import,H0,73,Iron or steel articles,28677376.0,28677376.0,,,,N/A
+1991,600,PRY,Paraguay,0,W00,World,X,Export,H0,73,Iron or steel articles,16440.0,,16440.0,,,N/A
+1991,620,PRT,Portugal,0,W00,World,M,Import,H0,73,Iron or steel articles,353791072.0,353791072.0,,,,N/A
+1991,620,PRT,Portugal,0,W00,World,X,Export,H0,73,Iron or steel articles,218089536.0,,218089536.0,,,N/A
+1991,642,ROU,Romania,0,W00,World,M,Import,H0,73,Iron or steel articles,91949352.0,91949352.0,,,,N/A
+1991,642,ROU,Romania,0,W00,World,X,Export,H0,73,Iron or steel articles,142702272.0,,142702272.0,,,N/A
+1991,682,SAU,Saudi Arabia,0,W00,World,M,Import,H0,73,Iron or steel articles,1121915264.0,1121915264.0,,,,N/A
+1991,682,SAU,Saudi Arabia,0,W00,World,X,Export,H0,73,Iron or steel articles,109478912.0,,109478912.0,,,N/A
+1991,512,OMN,Oman,0,W00,World,M,Import,H0,74,Copper and articles thereof,3630027.0,3630027.0,,,,N/A
+1991,512,OMN,Oman,0,W00,World,X,Export,H0,74,Copper and articles thereof,30938200.0,,30938200.0,,,N/A
+1991,554,NZL,New Zealand,0,W00,World,M,Import,H0,74,Copper and articles thereof,46474511.0,46474511.0,,,,N/A
+1991,554,NZL,New Zealand,0,W00,World,X,Export,H0,74,Copper and articles thereof,42610266.0,,42610266.0,,,N/A
+1991,600,PRY,Paraguay,0,W00,World,M,Import,H0,74,Copper and articles thereof,2620998.0,2620998.0,,,,N/A
+1991,620,PRT,Portugal,0,W00,World,M,Import,H0,74,Copper and articles thereof,184803216.0,184803216.0,,,,N/A
+1991,620,PRT,Portugal,0,W00,World,X,Export,H0,74,Copper and articles thereof,53810528.0,,53810528.0,,,N/A
+1991,642,ROU,Romania,0,W00,World,M,Import,H0,74,Copper and articles thereof,19722994.0,19722994.0,,,,N/A
+1991,642,ROU,Romania,0,W00,World,X,Export,H0,74,Copper and articles thereof,994449.0,,994449.0,,,N/A
+1991,682,SAU,Saudi Arabia,0,W00,World,M,Import,H0,74,Copper and articles thereof,225976448.0,225976448.0,,,,N/A
+1991,682,SAU,Saudi Arabia,0,W00,World,X,Export,H0,74,Copper and articles thereof,40109920.0,,40109920.0,,,N/A
+1991,512,OMN,Oman,0,W00,World,M,Import,H0,75,Nickel and articles thereof,847.0,847.0,,,,N/A
+1991,554,NZL,New Zealand,0,W00,World,M,Import,H0,75,Nickel and articles thereof,1745960.0,1745960.0,,,,N/A
+1991,554,NZL,New Zealand,0,W00,World,X,Export,H0,75,Nickel and articles thereof,541015.0,,541015.0,,,N/A
+1991,600,PRY,Paraguay,0,W00,World,M,Import,H0,75,Nickel and articles thereof,399.0,399.0,,,,N/A
+1991,620,PRT,Portugal,0,W00,World,M,Import,H0,75,Nickel and articles thereof,7118720.0,7118720.0,,,,N/A
+1991,620,PRT,Portugal,0,W00,World,X,Export,H0,75,Nickel and articles thereof,122364.0,,122364.0,,,N/A
+1991,642,ROU,Romania,0,W00,World,M,Import,H0,75,Nickel and articles thereof,7551440.0,7551440.0,,,,N/A
+1991,682,SAU,Saudi Arabia,0,W00,World,M,Import,H0,75,Nickel and articles thereof,6807255.0,6807255.0,,,,N/A
+1991,682,SAU,Saudi Arabia,0,W00,World,X,Export,H0,75,Nickel and articles thereof,285116.0,,285116.0,,,N/A
+1991,512,OMN,Oman,0,W00,World,M,Import,H0,76,Aluminium and articles thereof,24042968.0,24042968.0,,,,N/A
+1991,512,OMN,Oman,0,W00,World,X,Export,H0,76,Aluminium and articles thereof,17083530.0,,17083530.0,,,N/A
+1991,554,NZL,New Zealand,0,W00,World,M,Import,H0,76,Aluminium and articles thereof,100208239.0,100208239.0,,,,N/A
+1991,554,NZL,New Zealand,0,W00,World,X,Export,H0,76,Aluminium and articles thereof,411207080.0,,411207080.0,,,N/A
+1991,600,PRY,Paraguay,0,W00,World,M,Import,H0,76,Aluminium and articles thereof,8096150.0,8096150.0,,,,N/A
+1991,600,PRY,Paraguay,0,W00,World,X,Export,H0,76,Aluminium and articles thereof,2417.0,,2417.0,,,N/A
+1991,620,PRT,Portugal,0,W00,World,M,Import,H0,76,Aluminium and articles thereof,242859808.0,242859808.0,,,,N/A
+1991,620,PRT,Portugal,0,W00,World,X,Export,H0,76,Aluminium and articles thereof,50179440.0,,50179440.0,,,N/A
+1991,642,ROU,Romania,0,W00,World,M,Import,H0,76,Aluminium and articles thereof,4560508.0,4560508.0,,,,N/A
+1991,642,ROU,Romania,0,W00,World,X,Export,H0,76,Aluminium and articles thereof,126868864.0,,126868864.0,,,N/A
+1991,682,SAU,Saudi Arabia,0,W00,World,M,Import,H0,76,Aluminium and articles thereof,326088480.0,326088480.0,,,,N/A
+1991,682,SAU,Saudi Arabia,0,W00,World,X,Export,H0,76,Aluminium and articles thereof,67554192.0,,67554192.0,,,N/A
+1991,512,OMN,Oman,0,W00,World,M,Import,H0,78,Lead and articles thereof,169337.0,169337.0,,,,N/A
+1991,554,NZL,New Zealand,0,W00,World,M,Import,H0,78,Lead and articles thereof,1771582.0,1771582.0,,,,N/A
+1991,554,NZL,New Zealand,0,W00,World,X,Export,H0,78,Lead and articles thereof,1196549.0,,1196549.0,,,N/A
+1991,620,PRT,Portugal,0,W00,World,M,Import,H0,78,Lead and articles thereof,17556442.0,17556442.0,,,,N/A
+1991,620,PRT,Portugal,0,W00,World,X,Export,H0,78,Lead and articles thereof,1365937.0,,1365937.0,,,N/A
+1991,642,ROU,Romania,0,W00,World,M,Import,H0,78,Lead and articles thereof,2134193.0,2134193.0,,,,N/A
+1991,642,ROU,Romania,0,W00,World,X,Export,H0,78,Lead and articles thereof,4039771.0,,4039771.0,,,N/A
+1991,682,SAU,Saudi Arabia,0,W00,World,M,Import,H0,78,Lead and articles thereof,2483447.0,2483447.0,,,,N/A
+1991,682,SAU,Saudi Arabia,0,W00,World,X,Export,H0,78,Lead and articles thereof,471739.0,,471739.0,,,N/A
+1991,512,OMN,Oman,0,W00,World,M,Import,H0,79,Zinc and articles thereof,68837.0,68837.0,,,,N/A
+1991,554,NZL,New Zealand,0,W00,World,M,Import,H0,79,Zinc and articles thereof,26553992.0,26553992.0,,,,N/A
+1991,554,NZL,New Zealand,0,W00,World,X,Export,H0,79,Zinc and articles thereof,706581.0,,706581.0,,,N/A
+1991,600,PRY,Paraguay,0,W00,World,M,Import,H0,79,Zinc and articles thereof,76855.0,76855.0,,,,N/A
+1991,620,PRT,Portugal,0,W00,World,M,Import,H0,79,Zinc and articles thereof,32232876.0,32232876.0,,,,N/A
+1991,620,PRT,Portugal,0,W00,World,X,Export,H0,79,Zinc and articles thereof,1065104.0,,1065104.0,,,N/A
+1991,642,ROU,Romania,0,W00,World,M,Import,H0,79,Zinc and articles thereof,5712181.0,5712181.0,,,,N/A
+1991,642,ROU,Romania,0,W00,World,X,Export,H0,79,Zinc and articles thereof,181584.0,,181584.0,,,N/A
+1991,682,SAU,Saudi Arabia,0,W00,World,M,Import,H0,79,Zinc and articles thereof,19366528.0,19366528.0,,,,N/A
+1991,682,SAU,Saudi Arabia,0,W00,World,X,Export,H0,79,Zinc and articles thereof,1873385.0,,1873385.0,,,N/A
+1991,512,OMN,Oman,0,W00,World,M,Import,H0,80,Tin; articles thereof,746510.0,746510.0,,,,N/A
+1991,554,NZL,New Zealand,0,W00,World,M,Import,H0,80,Tin; articles thereof,1562027.0,1562027.0,,,,N/A
+1991,554,NZL,New Zealand,0,W00,World,X,Export,H0,80,Tin; articles thereof,200325.0,,200325.0,,,N/A
+1991,600,PRY,Paraguay,0,W00,World,M,Import,H0,80,Tin; articles thereof,453.0,453.0,,,,N/A
+1991,600,PRY,Paraguay,0,W00,World,X,Export,H0,80,Tin; articles thereof,4000.0,,4000.0,,,N/A
+1991,620,PRT,Portugal,0,W00,World,M,Import,H0,80,Tin; articles thereof,5475367.0,5475367.0,,,,N/A
+1991,620,PRT,Portugal,0,W00,World,X,Export,H0,80,Tin; articles thereof,1812477.0,,1812477.0,,,N/A
+1991,642,ROU,Romania,0,W00,World,M,Import,H0,80,Tin; articles thereof,3201876.0,3201876.0,,,,N/A
+1991,682,SAU,Saudi Arabia,0,W00,World,M,Import,H0,80,Tin; articles thereof,2045744.0,2045744.0,,,,N/A
+1991,682,SAU,Saudi Arabia,0,W00,World,X,Export,H0,80,Tin; articles thereof,212829.0,,212829.0,,,N/A
+1991,512,OMN,Oman,0,W00,World,M,Import,H0,81,"Metals; n.e.s., cermets and articles thereof",2374.0,2374.0,,,,N/A
+1991,554,NZL,New Zealand,0,W00,World,M,Import,H0,81,"Metals; n.e.s., cermets and articles thereof",2871495.0,2871495.0,,,,N/A
+1991,554,NZL,New Zealand,0,W00,World,X,Export,H0,81,"Metals; n.e.s., cermets and articles thereof",64970.0,,64970.0,,,N/A
+1991,600,PRY,Paraguay,0,W00,World,M,Import,H0,81,"Metals; n.e.s., cermets and articles thereof",217.0,217.0,,,,N/A
+1991,620,PRT,Portugal,0,W00,World,M,Import,H0,81,"Metals; n.e.s., cermets and articles thereof",3619622.0,3619622.0,,,,N/A
+1991,620,PRT,Portugal,0,W00,World,X,Export,H0,81,"Metals; n.e.s., cermets and articles thereof",1297510.0,,1297510.0,,,N/A
+1991,642,ROU,Romania,0,W00,World,M,Import,H0,81,"Metals; n.e.s., cermets and articles thereof",7968707.0,7968707.0,,,,N/A
+1991,642,ROU,Romania,0,W00,World,X,Export,H0,81,"Metals; n.e.s., cermets and articles thereof",92611.0,,92611.0,,,N/A
+1991,682,SAU,Saudi Arabia,0,W00,World,M,Import,H0,81,"Metals; n.e.s., cermets and articles thereof",1870746.0,1870746.0,,,,N/A
+1991,682,SAU,Saudi Arabia,0,W00,World,X,Export,H0,81,"Metals; n.e.s., cermets and articles thereof",21215.0,,21215.0,,,N/A
+1991,512,OMN,Oman,0,W00,World,M,Import,H0,82,"Tools, implements, cutlery, spoons and forks, of base metal; parts thereof, of base metal",7432998.0,7432998.0,,,,N/A
+1991,512,OMN,Oman,0,W00,World,X,Export,H0,82,"Tools, implements, cutlery, spoons and forks, of base metal; parts thereof, of base metal",401872.0,,401872.0,,,N/A
+1991,554,NZL,New Zealand,0,W00,World,M,Import,H0,82,"Tools, implements, cutlery, spoons and forks, of base metal; parts thereof, of base metal",54906631.0,54906631.0,,,,N/A
+1991,554,NZL,New Zealand,0,W00,World,X,Export,H0,82,"Tools, implements, cutlery, spoons and forks, of base metal; parts thereof, of base metal",19369211.0,,19369211.0,,,N/A
+1991,600,PRY,Paraguay,0,W00,World,M,Import,H0,82,"Tools, implements, cutlery, spoons and forks, of base metal; parts thereof, of base metal",11433497.0,11433497.0,,,,N/A
+1991,620,PRT,Portugal,0,W00,World,M,Import,H0,82,"Tools, implements, cutlery, spoons and forks, of base metal; parts thereof, of base metal",121331816.0,121331816.0,,,,N/A
+1991,620,PRT,Portugal,0,W00,World,X,Export,H0,82,"Tools, implements, cutlery, spoons and forks, of base metal; parts thereof, of base metal",68567152.0,,68567152.0,,,N/A
+1991,642,ROU,Romania,0,W00,World,M,Import,H0,82,"Tools, implements, cutlery, spoons and forks, of base metal; parts thereof, of base metal",14914421.0,14914421.0,,,,N/A
+1991,642,ROU,Romania,0,W00,World,X,Export,H0,82,"Tools, implements, cutlery, spoons and forks, of base metal; parts thereof, of base metal",9596914.0,,9596914.0,,,N/A
+1991,682,SAU,Saudi Arabia,0,W00,World,M,Import,H0,82,"Tools, implements, cutlery, spoons and forks, of base metal; parts thereof, of base metal",106968776.0,106968776.0,,,,N/A
+1991,682,SAU,Saudi Arabia,0,W00,World,X,Export,H0,82,"Tools, implements, cutlery, spoons and forks, of base metal; parts thereof, of base metal",2580671.0,,2580671.0,,,N/A
+1991,512,OMN,Oman,0,W00,World,M,Import,H0,83,Metal; miscellaneous products of base metal,13615520.0,13615520.0,,,,N/A
+1991,512,OMN,Oman,0,W00,World,X,Export,H0,83,Metal; miscellaneous products of base metal,603631.0,,603631.0,,,N/A
+1991,554,NZL,New Zealand,0,W00,World,M,Import,H0,83,Metal; miscellaneous products of base metal,35903614.0,35903614.0,,,,N/A
+1991,554,NZL,New Zealand,0,W00,World,X,Export,H0,83,Metal; miscellaneous products of base metal,20676972.0,,20676972.0,,,N/A
+1991,600,PRY,Paraguay,0,W00,World,M,Import,H0,83,Metal; miscellaneous products of base metal,3747172.0,3747172.0,,,,N/A
+1991,620,PRT,Portugal,0,W00,World,M,Import,H0,83,Metal; miscellaneous products of base metal,95430448.0,95430448.0,,,,N/A
+1991,620,PRT,Portugal,0,W00,World,X,Export,H0,83,Metal; miscellaneous products of base metal,77485424.0,,77485424.0,,,N/A
+1991,642,ROU,Romania,0,W00,World,M,Import,H0,83,Metal; miscellaneous products of base metal,8086789.0,8086789.0,,,,N/A
+1991,642,ROU,Romania,0,W00,World,X,Export,H0,83,Metal; miscellaneous products of base metal,3303356.0,,3303356.0,,,N/A
+1991,682,SAU,Saudi Arabia,0,W00,World,M,Import,H0,83,Metal; miscellaneous products of base metal,163236608.0,163236608.0,,,,N/A
+1991,682,SAU,Saudi Arabia,0,W00,World,X,Export,H0,83,Metal; miscellaneous products of base metal,17523480.0,,17523480.0,,,N/A
+1991,699,IND,India,0,W00,World,M,Import,H0,25,"Salt; sulphur; earths, stone; plastering materials, lime and cement",400675904.0,400675904.0,,,,N/A
+1991,699,IND,India,0,W00,World,X,Export,H0,25,"Salt; sulphur; earths, stone; plastering materials, lime and cement",178397264.0,,178397264.0,,,N/A
+1991,702,SGP,Singapore,0,W00,World,M,Import,H0,25,"Salt; sulphur; earths, stone; plastering materials, lime and cement",195436512.0,195436512.0,,,,N/A
+1991,702,SGP,Singapore,0,W00,World,X,Export,H0,25,"Salt; sulphur; earths, stone; plastering materials, lime and cement",43299944.0,,43299944.0,,,N/A
+1991,699,IND,India,0,W00,World,M,Import,H0,26,"Ores, slag and ash",59129196.0,59129196.0,,,,N/A
+1991,699,IND,India,0,W00,World,X,Export,H0,26,"Ores, slag and ash",646571264.0,,646571264.0,,,N/A
+1991,702,SGP,Singapore,0,W00,World,M,Import,H0,26,"Ores, slag and ash",51537468.0,51537468.0,,,,N/A
+1991,702,SGP,Singapore,0,W00,World,X,Export,H0,26,"Ores, slag and ash",26043088.0,,26043088.0,,,N/A
+1991,699,IND,India,0,W00,World,M,Import,H0,27,"Mineral fuels, mineral oils and products of their distillation; bituminous substances; mineral waxes",5837405696.0,5837405696.0,,,,N/A
+1991,699,IND,India,0,W00,World,X,Export,H0,27,"Mineral fuels, mineral oils and products of their distillation; bituminous substances; mineral waxes",422982304.0,,422982304.0,,,N/A
+1991,702,SGP,Singapore,0,W00,World,M,Import,H0,27,"Mineral fuels, mineral oils and products of their distillation; bituminous substances; mineral waxes",9290904576.0,9290904576.0,,,,N/A
+1991,702,SGP,Singapore,0,W00,World,X,Export,H0,27,"Mineral fuels, mineral oils and products of their distillation; bituminous substances; mineral waxes",10049374208.0,,10049374208.0,,,N/A
+1991,699,IND,India,0,W00,World,M,Import,H0,71,"Natural, cultured pearls; precious, semi-precious stones; precious metals, metals clad with precious metal, and articles thereof; imitation jewellery; coin",1982076928.0,1982076928.0,,,,N/A
+1991,699,IND,India,0,W00,World,X,Export,H0,71,"Natural, cultured pearls; precious, semi-precious stones; precious metals, metals clad with precious metal, and articles thereof; imitation jewellery; coin",2747078912.0,,2747078912.0,,,N/A
+1991,702,SGP,Singapore,0,W00,World,M,Import,H0,71,"Natural, cultured pearls; precious, semi-precious stones; precious metals, metals clad with precious metal, and articles thereof; imitation jewellery; coin",546692288.0,546692288.0,,,,N/A
+1991,702,SGP,Singapore,0,W00,World,X,Export,H0,71,"Natural, cultured pearls; precious, semi-precious stones; precious metals, metals clad with precious metal, and articles thereof; imitation jewellery; coin",380065248.0,,380065248.0,,,N/A
+1991,699,IND,India,0,W00,World,M,Import,H0,72,Iron and steel,855432832.0,855432832.0,,,,N/A
+1991,699,IND,India,0,W00,World,X,Export,H0,72,Iron and steel,262569776.0,,262569776.0,,,N/A
+1991,702,SGP,Singapore,0,W00,World,M,Import,H0,72,Iron and steel,1351635200.0,1351635200.0,,,,N/A
+1991,702,SGP,Singapore,0,W00,World,X,Export,H0,72,Iron and steel,312937408.0,,312937408.0,,,N/A
+1991,699,IND,India,0,W00,World,M,Import,H0,73,Iron or steel articles,277131328.0,277131328.0,,,,N/A
+1991,699,IND,India,0,W00,World,X,Export,H0,73,Iron or steel articles,255563216.0,,255563216.0,,,N/A
+1991,702,SGP,Singapore,0,W00,World,M,Import,H0,73,Iron or steel articles,1359955072.0,1359955072.0,,,,N/A
+1991,702,SGP,Singapore,0,W00,World,X,Export,H0,73,Iron or steel articles,606767296.0,,606767296.0,,,N/A
+1991,699,IND,India,0,W00,World,M,Import,H0,74,Copper and articles thereof,297251328.0,297251328.0,,,,N/A
+1991,699,IND,India,0,W00,World,X,Export,H0,74,Copper and articles thereof,31876416.0,,31876416.0,,,N/A
+1991,702,SGP,Singapore,0,W00,World,M,Import,H0,74,Copper and articles thereof,531701952.0,531701952.0,,,,N/A
+1991,702,SGP,Singapore,0,W00,World,X,Export,H0,74,Copper and articles thereof,331904928.0,,331904928.0,,,N/A
+1991,699,IND,India,0,W00,World,M,Import,H0,75,Nickel and articles thereof,68858400.0,68858400.0,,,,N/A
+1991,699,IND,India,0,W00,World,X,Export,H0,75,Nickel and articles thereof,1699671.0,,1699671.0,,,N/A
+1991,702,SGP,Singapore,0,W00,World,M,Import,H0,75,Nickel and articles thereof,53762316.0,53762316.0,,,,N/A
+1991,702,SGP,Singapore,0,W00,World,X,Export,H0,75,Nickel and articles thereof,38403924.0,,38403924.0,,,N/A
+1991,699,IND,India,0,W00,World,M,Import,H0,76,Aluminium and articles thereof,43843188.0,43843188.0,,,,N/A
+1991,699,IND,India,0,W00,World,X,Export,H0,76,Aluminium and articles thereof,137204768.0,,137204768.0,,,N/A
+1991,702,SGP,Singapore,0,W00,World,M,Import,H0,76,Aluminium and articles thereof,411233632.0,411233632.0,,,,N/A
+1991,702,SGP,Singapore,0,W00,World,X,Export,H0,76,Aluminium and articles thereof,194610272.0,,194610272.0,,,N/A
+1991,699,IND,India,0,W00,World,M,Import,H0,78,Lead and articles thereof,15843851.0,15843851.0,,,,N/A
+1991,699,IND,India,0,W00,World,X,Export,H0,78,Lead and articles thereof,1156734.0,,1156734.0,,,N/A
+1991,702,SGP,Singapore,0,W00,World,M,Import,H0,78,Lead and articles thereof,18393596.0,18393596.0,,,,N/A
+1991,702,SGP,Singapore,0,W00,World,X,Export,H0,78,Lead and articles thereof,36310680.0,,36310680.0,,,N/A
+1991,699,IND,India,0,W00,World,M,Import,H0,79,Zinc and articles thereof,44205780.0,44205780.0,,,,N/A
+1991,699,IND,India,0,W00,World,X,Export,H0,79,Zinc and articles thereof,360930.0,,360930.0,,,N/A
+1991,702,SGP,Singapore,0,W00,World,M,Import,H0,79,Zinc and articles thereof,53800648.0,53800648.0,,,,N/A
+1991,702,SGP,Singapore,0,W00,World,X,Export,H0,79,Zinc and articles thereof,23575690.0,,23575690.0,,,N/A
+1991,699,IND,India,0,W00,World,M,Import,H0,80,Tin; articles thereof,9078116.0,9078116.0,,,,N/A
+1991,699,IND,India,0,W00,World,X,Export,H0,80,Tin; articles thereof,2180946.0,,2180946.0,,,N/A
+1991,702,SGP,Singapore,0,W00,World,M,Import,H0,80,Tin; articles thereof,42354588.0,42354588.0,,,,N/A
+1991,702,SGP,Singapore,0,W00,World,X,Export,H0,80,Tin; articles thereof,203038704.0,,203038704.0,,,N/A
+1991,699,IND,India,0,W00,World,M,Import,H0,81,"Metals; n.e.s., cermets and articles thereof",27246640.0,27246640.0,,,,N/A
+1991,699,IND,India,0,W00,World,X,Export,H0,81,"Metals; n.e.s., cermets and articles thereof",527781.0,,527781.0,,,N/A
+1991,702,SGP,Singapore,0,W00,World,M,Import,H0,81,"Metals; n.e.s., cermets and articles thereof",16603226.0,16603226.0,,,,N/A
+1991,702,SGP,Singapore,0,W00,World,X,Export,H0,81,"Metals; n.e.s., cermets and articles thereof",11204100.0,,11204100.0,,,N/A
+1991,699,IND,India,0,W00,World,M,Import,H0,82,"Tools, implements, cutlery, spoons and forks, of base metal; parts thereof, of base metal",39489104.0,39489104.0,,,,N/A
+1991,699,IND,India,0,W00,World,X,Export,H0,82,"Tools, implements, cutlery, spoons and forks, of base metal; parts thereof, of base metal",80148992.0,,80148992.0,,,N/A
+1991,702,SGP,Singapore,0,W00,World,M,Import,H0,82,"Tools, implements, cutlery, spoons and forks, of base metal; parts thereof, of base metal",303157856.0,303157856.0,,,,N/A
+1991,702,SGP,Singapore,0,W00,World,X,Export,H0,82,"Tools, implements, cutlery, spoons and forks, of base metal; parts thereof, of base metal",174314048.0,,174314048.0,,,N/A
+1991,699,IND,India,0,W00,World,M,Import,H0,83,Metal; miscellaneous products of base metal,13263631.0,13263631.0,,,,N/A
+1991,699,IND,India,0,W00,World,X,Export,H0,83,Metal; miscellaneous products of base metal,42597500.0,,42597500.0,,,N/A
+1991,702,SGP,Singapore,0,W00,World,M,Import,H0,83,Metal; miscellaneous products of base metal,220150112.0,220150112.0,,,,N/A
+1991,702,SGP,Singapore,0,W00,World,X,Export,H0,83,Metal; miscellaneous products of base metal,150600768.0,,150600768.0,,,N/A
+1991,724,ESP,Spain,0,W00,World,M,Import,H0,25,"Salt; sulphur; earths, stone; plastering materials, lime and cement",572602432.0,572602432.0,,,,N/A
+1991,724,ESP,Spain,0,W00,World,X,Export,H0,25,"Salt; sulphur; earths, stone; plastering materials, lime and cement",367559360.0,,367559360.0,,,N/A
+1991,724,ESP,Spain,0,W00,World,M,Import,H0,26,"Ores, slag and ash",687453248.0,687453248.0,,,,N/A
+1991,724,ESP,Spain,0,W00,World,X,Export,H0,26,"Ores, slag and ash",120356056.0,,120356056.0,,,N/A
+1991,724,ESP,Spain,0,W00,World,M,Import,H0,27,"Mineral fuels, mineral oils and products of their distillation; bituminous substances; mineral waxes",10179512320.0,10179512320.0,,,,N/A
+1991,724,ESP,Spain,0,W00,World,X,Export,H0,27,"Mineral fuels, mineral oils and products of their distillation; bituminous substances; mineral waxes",2619926272.0,,2619926272.0,,,N/A
+1991,724,ESP,Spain,0,W00,World,M,Import,H0,71,"Natural, cultured pearls; precious, semi-precious stones; precious metals, metals clad with precious metal, and articles thereof; imitation jewellery; coin",713834112.0,713834112.0,,,,N/A
+1991,724,ESP,Spain,0,W00,World,X,Export,H0,71,"Natural, cultured pearls; precious, semi-precious stones; precious metals, metals clad with precious metal, and articles thereof; imitation jewellery; coin",329130720.0,,329130720.0,,,N/A
+1991,724,ESP,Spain,0,W00,World,M,Import,H0,72,Iron and steel,2615357440.0,2615357440.0,,,,N/A
+1991,724,ESP,Spain,0,W00,World,X,Export,H0,72,Iron and steel,2449473024.0,,2449473024.0,,,N/A
+1991,724,ESP,Spain,0,W00,World,M,Import,H0,73,Iron or steel articles,1301144704.0,1301144704.0,,,,N/A
+1991,724,ESP,Spain,0,W00,World,X,Export,H0,73,Iron or steel articles,1316672256.0,,1316672256.0,,,N/A
+1991,724,ESP,Spain,0,W00,World,M,Import,H0,74,Copper and articles thereof,704750336.0,704750336.0,,,,N/A
+1991,724,ESP,Spain,0,W00,World,X,Export,H0,74,Copper and articles thereof,429843616.0,,429843616.0,,,N/A
+1991,724,ESP,Spain,0,W00,World,M,Import,H0,75,Nickel and articles thereof,102729096.0,102729096.0,,,,N/A
+1991,724,ESP,Spain,0,W00,World,X,Export,H0,75,Nickel and articles thereof,12321344.0,,12321344.0,,,N/A
+1991,724,ESP,Spain,0,W00,World,M,Import,H0,76,Aluminium and articles thereof,730840256.0,730840256.0,,,,N/A
+1991,724,ESP,Spain,0,W00,World,X,Export,H0,76,Aluminium and articles thereof,558982528.0,,558982528.0,,,N/A
+1991,724,ESP,Spain,0,W00,World,M,Import,H0,78,Lead and articles thereof,17329040.0,17329040.0,,,,N/A
+1991,724,ESP,Spain,0,W00,World,X,Export,H0,78,Lead and articles thereof,7680033.0,,7680033.0,,,N/A
+1991,724,ESP,Spain,0,W00,World,M,Import,H0,79,Zinc and articles thereof,33382750.0,33382750.0,,,,N/A
+1991,724,ESP,Spain,0,W00,World,X,Export,H0,79,Zinc and articles thereof,149323520.0,,149323520.0,,,N/A
+1991,724,ESP,Spain,0,W00,World,M,Import,H0,80,Tin; articles thereof,21506224.0,21506224.0,,,,N/A
+1991,724,ESP,Spain,0,W00,World,X,Export,H0,80,Tin; articles thereof,1127504.0,,1127504.0,,,N/A
+1991,724,ESP,Spain,0,W00,World,M,Import,H0,81,"Metals; n.e.s., cermets and articles thereof",36828328.0,36828328.0,,,,N/A
+1991,724,ESP,Spain,0,W00,World,X,Export,H0,81,"Metals; n.e.s., cermets and articles thereof",5447033.0,,5447033.0,,,N/A
+1991,724,ESP,Spain,0,W00,World,M,Import,H0,82,"Tools, implements, cutlery, spoons and forks, of base metal; parts thereof, of base metal",451708928.0,451708928.0,,,,N/A
+1991,724,ESP,Spain,0,W00,World,X,Export,H0,82,"Tools, implements, cutlery, spoons and forks, of base metal; parts thereof, of base metal",353881344.0,,353881344.0,,,N/A
+1991,724,ESP,Spain,0,W00,World,M,Import,H0,83,Metal; miscellaneous products of base metal,382743072.0,382743072.0,,,,N/A
+1991,724,ESP,Spain,0,W00,World,X,Export,H0,83,Metal; miscellaneous products of base metal,253392768.0,,253392768.0,,,N/A
+1991,757,CHE,Switzerland,0,W00,World,M,Import,H0,25,"Salt; sulphur; earths, stone; plastering materials, lime and cement",235730960.0,235730960.0,,,,N/A
+1991,757,CHE,Switzerland,0,W00,World,X,Export,H0,25,"Salt; sulphur; earths, stone; plastering materials, lime and cement",26451580.0,,26451580.0,,,N/A
+1991,764,THA,Thailand,0,W00,World,M,Import,H0,25,"Salt; sulphur; earths, stone; plastering materials, lime and cement",497117182.0,497117182.0,,,,N/A
+1991,764,THA,Thailand,0,W00,World,X,Export,H0,25,"Salt; sulphur; earths, stone; plastering materials, lime and cement",91798844.0,,91798844.0,,,N/A
+1991,780,TTO,Trinidad and Tobago,0,W00,World,M,Import,H0,25,"Salt; sulphur; earths, stone; plastering materials, lime and cement",13186767.0,13186767.0,,,,N/A
+1991,780,TTO,Trinidad and Tobago,0,W00,World,X,Export,H0,25,"Salt; sulphur; earths, stone; plastering materials, lime and cement",14298715.0,,14298715.0,,,N/A
+1991,784,ARE,United Arab Emirates,0,W00,World,M,Import,H0,25,"Salt; sulphur; earths, stone; plastering materials, lime and cement",11266335.0,11266335.0,,,,N/A
+1991,784,ARE,United Arab Emirates,0,W00,World,X,Export,H0,25,"Salt; sulphur; earths, stone; plastering materials, lime and cement",6564861.0,,6564861.0,,,N/A
+1991,788,TUN,Tunisia,0,W00,World,M,Import,H0,25,"Salt; sulphur; earths, stone; plastering materials, lime and cement",154717008.0,154717008.0,,,,N/A
+1991,788,TUN,Tunisia,0,W00,World,X,Export,H0,25,"Salt; sulphur; earths, stone; plastering materials, lime and cement",74565312.0,,74565312.0,,,N/A
+1991,757,CHE,Switzerland,0,W00,World,M,Import,H0,26,"Ores, slag and ash",6511999.0,6511999.0,,,,N/A
+1991,757,CHE,Switzerland,0,W00,World,X,Export,H0,26,"Ores, slag and ash",11044624.0,,11044624.0,,,N/A
+1991,764,THA,Thailand,0,W00,World,M,Import,H0,26,"Ores, slag and ash",18069130.0,18069130.0,,,,N/A
+1991,764,THA,Thailand,0,W00,World,X,Export,H0,26,"Ores, slag and ash",18610687.0,,18610687.0,,,N/A
+1991,780,TTO,Trinidad and Tobago,0,W00,World,M,Import,H0,26,"Ores, slag and ash",36436088.0,36436088.0,,,,N/A
+1991,780,TTO,Trinidad and Tobago,0,W00,World,X,Export,H0,26,"Ores, slag and ash",16805.0,,16805.0,,,N/A
+1991,784,ARE,United Arab Emirates,0,W00,World,M,Import,H0,26,"Ores, slag and ash",4182919.0,4182919.0,,,,N/A
+1991,784,ARE,United Arab Emirates,0,W00,World,X,Export,H0,26,"Ores, slag and ash",495503.0,,495503.0,,,N/A
+1991,788,TUN,Tunisia,0,W00,World,M,Import,H0,26,"Ores, slag and ash",2989074.0,2989074.0,,,,N/A
+1991,788,TUN,Tunisia,0,W00,World,X,Export,H0,26,"Ores, slag and ash",4376982.0,,4376982.0,,,N/A
+1991,757,CHE,Switzerland,0,W00,World,M,Import,H0,27,"Mineral fuels, mineral oils and products of their distillation; bituminous substances; mineral waxes",3080109312.0,3080109312.0,,,,N/A
+1991,757,CHE,Switzerland,0,W00,World,X,Export,H0,27,"Mineral fuels, mineral oils and products of their distillation; bituminous substances; mineral waxes",92056384.0,,92056384.0,,,N/A
+1991,764,THA,Thailand,0,W00,World,M,Import,H0,27,"Mineral fuels, mineral oils and products of their distillation; bituminous substances; mineral waxes",3470705521.0,3470705521.0,,,,N/A
+1991,764,THA,Thailand,0,W00,World,X,Export,H0,27,"Mineral fuels, mineral oils and products of their distillation; bituminous substances; mineral waxes",282868404.0,,282868404.0,,,N/A
+1991,780,TTO,Trinidad and Tobago,0,W00,World,M,Import,H0,27,"Mineral fuels, mineral oils and products of their distillation; bituminous substances; mineral waxes",244229520.0,244229520.0,,,,N/A
+1991,780,TTO,Trinidad and Tobago,0,W00,World,X,Export,H0,27,"Mineral fuels, mineral oils and products of their distillation; bituminous substances; mineral waxes",1295146496.0,,1295146496.0,,,N/A
+1991,784,ARE,United Arab Emirates,0,W00,World,M,Import,H0,27,"Mineral fuels, mineral oils and products of their distillation; bituminous substances; mineral waxes",248176192.0,248176192.0,,,,N/A
+1991,784,ARE,United Arab Emirates,0,W00,World,X,Export,H0,27,"Mineral fuels, mineral oils and products of their distillation; bituminous substances; mineral waxes",35497768.0,,35497768.0,,,N/A
+1991,788,TUN,Tunisia,0,W00,World,M,Import,H0,27,"Mineral fuels, mineral oils and products of their distillation; bituminous substances; mineral waxes",426408000.0,426408000.0,,,,N/A
+1991,788,TUN,Tunisia,0,W00,World,X,Export,H0,27,"Mineral fuels, mineral oils and products of their distillation; bituminous substances; mineral waxes",529772384.0,,529772384.0,,,N/A
+1991,757,CHE,Switzerland,0,W00,World,M,Import,H0,71,"Natural, cultured pearls; precious, semi-precious stones; precious metals, metals clad with precious metal, and articles thereof; imitation jewellery; coin",4976507392.0,4976507392.0,,,,N/A
+1991,757,CHE,Switzerland,0,W00,World,X,Export,H0,71,"Natural, cultured pearls; precious, semi-precious stones; precious metals, metals clad with precious metal, and articles thereof; imitation jewellery; coin",4696042496.0,,4696042496.0,,,N/A
+1991,764,THA,Thailand,0,W00,World,M,Import,H0,71,"Natural, cultured pearls; precious, semi-precious stones; precious metals, metals clad with precious metal, and articles thereof; imitation jewellery; coin",2092945433.0,2092945433.0,,,,N/A
+1991,764,THA,Thailand,0,W00,World,X,Export,H0,71,"Natural, cultured pearls; precious, semi-precious stones; precious metals, metals clad with precious metal, and articles thereof; imitation jewellery; coin",1505625021.0,,1505625021.0,,,N/A
+1991,780,TTO,Trinidad and Tobago,0,W00,World,M,Import,H0,71,"Natural, cultured pearls; precious, semi-precious stones; precious metals, metals clad with precious metal, and articles thereof; imitation jewellery; coin",1865640.0,1865640.0,,,,N/A
+1991,780,TTO,Trinidad and Tobago,0,W00,World,X,Export,H0,71,"Natural, cultured pearls; precious, semi-precious stones; precious metals, metals clad with precious metal, and articles thereof; imitation jewellery; coin",632226.0,,632226.0,,,N/A
+1991,784,ARE,United Arab Emirates,0,W00,World,M,Import,H0,71,"Natural, cultured pearls; precious, semi-precious stones; precious metals, metals clad with precious metal, and articles thereof; imitation jewellery; coin",483290240.0,483290240.0,,,,N/A
+1991,784,ARE,United Arab Emirates,0,W00,World,X,Export,H0,71,"Natural, cultured pearls; precious, semi-precious stones; precious metals, metals clad with precious metal, and articles thereof; imitation jewellery; coin",9860348.0,,9860348.0,,,N/A
+1991,788,TUN,Tunisia,0,W00,World,M,Import,H0,71,"Natural, cultured pearls; precious, semi-precious stones; precious metals, metals clad with precious metal, and articles thereof; imitation jewellery; coin",15084637.0,15084637.0,,,,N/A
+1991,788,TUN,Tunisia,0,W00,World,X,Export,H0,71,"Natural, cultured pearls; precious, semi-precious stones; precious metals, metals clad with precious metal, and articles thereof; imitation jewellery; coin",7527726.0,,7527726.0,,,N/A
+1991,757,CHE,Switzerland,0,W00,World,M,Import,H0,72,Iron and steel,1386424576.0,1386424576.0,,,,N/A
+1991,757,CHE,Switzerland,0,W00,World,X,Export,H0,72,Iron and steel,496111616.0,,496111616.0,,,N/A
+1991,764,THA,Thailand,0,W00,World,M,Import,H0,72,Iron and steel,2926486642.0,2926486642.0,,,,N/A
+1991,764,THA,Thailand,0,W00,World,X,Export,H0,72,Iron and steel,29966325.0,,29966325.0,,,N/A
+1991,780,TTO,Trinidad and Tobago,0,W00,World,M,Import,H0,72,Iron and steel,27991340.0,27991340.0,,,,N/A
+1991,780,TTO,Trinidad and Tobago,0,W00,World,X,Export,H0,72,Iron and steel,129184368.0,,129184368.0,,,N/A
+1991,784,ARE,United Arab Emirates,0,W00,World,M,Import,H0,72,Iron and steel,1580965.0,1580965.0,,,,N/A
+1991,788,TUN,Tunisia,0,W00,World,M,Import,H0,72,Iron and steel,158650528.0,158650528.0,,,,N/A
+1991,788,TUN,Tunisia,0,W00,World,X,Export,H0,72,Iron and steel,37159408.0,,37159408.0,,,N/A
+1991,757,CHE,Switzerland,0,W00,World,M,Import,H0,73,Iron or steel articles,1322182144.0,1322182144.0,,,,N/A
+1991,757,CHE,Switzerland,0,W00,World,X,Export,H0,73,Iron or steel articles,1399453568.0,,1399453568.0,,,N/A
+1991,764,THA,Thailand,0,W00,World,M,Import,H0,73,Iron or steel articles,622479345.0,622479345.0,,,,N/A
+1991,764,THA,Thailand,0,W00,World,X,Export,H0,73,Iron or steel articles,282263510.0,,282263510.0,,,N/A
+1991,780,TTO,Trinidad and Tobago,0,W00,World,M,Import,H0,73,Iron or steel articles,70097856.0,70097856.0,,,,N/A
+1991,780,TTO,Trinidad and Tobago,0,W00,World,X,Export,H0,73,Iron or steel articles,11187073.0,,11187073.0,,,N/A
+1991,784,ARE,United Arab Emirates,0,W00,World,M,Import,H0,73,Iron or steel articles,88320712.0,88320712.0,,,,N/A
+1991,784,ARE,United Arab Emirates,0,W00,World,X,Export,H0,73,Iron or steel articles,2324199.0,,2324199.0,,,N/A
+1991,788,TUN,Tunisia,0,W00,World,M,Import,H0,73,Iron or steel articles,124148776.0,124148776.0,,,,N/A
+1991,788,TUN,Tunisia,0,W00,World,X,Export,H0,73,Iron or steel articles,54483872.0,,54483872.0,,,N/A
+1991,757,CHE,Switzerland,0,W00,World,M,Import,H0,74,Copper and articles thereof,433593216.0,433593216.0,,,,N/A
+1991,757,CHE,Switzerland,0,W00,World,X,Export,H0,74,Copper and articles thereof,309147616.0,,309147616.0,,,N/A
+1991,764,THA,Thailand,0,W00,World,M,Import,H0,74,Copper and articles thereof,350247232.0,350247232.0,,,,N/A
+1991,764,THA,Thailand,0,W00,World,X,Export,H0,74,Copper and articles thereof,33711374.0,,33711374.0,,,N/A
+1991,780,TTO,Trinidad and Tobago,0,W00,World,M,Import,H0,74,Copper and articles thereof,6282554.0,6282554.0,,,,N/A
+1991,780,TTO,Trinidad and Tobago,0,W00,World,X,Export,H0,74,Copper and articles thereof,654187.0,,654187.0,,,N/A
+1991,784,ARE,United Arab Emirates,0,W00,World,M,Import,H0,74,Copper and articles thereof,3735338.0,3735338.0,,,,N/A
+1991,784,ARE,United Arab Emirates,0,W00,World,X,Export,H0,74,Copper and articles thereof,8944163.0,,8944163.0,,,N/A
+1991,788,TUN,Tunisia,0,W00,World,M,Import,H0,74,Copper and articles thereof,28155204.0,28155204.0,,,,N/A
+1991,788,TUN,Tunisia,0,W00,World,X,Export,H0,74,Copper and articles thereof,3830462.0,,3830462.0,,,N/A
+1991,757,CHE,Switzerland,0,W00,World,M,Import,H0,75,Nickel and articles thereof,47194628.0,47194628.0,,,,N/A
+1991,757,CHE,Switzerland,0,W00,World,X,Export,H0,75,Nickel and articles thereof,33167948.0,,33167948.0,,,N/A
+1991,764,THA,Thailand,0,W00,World,M,Import,H0,75,Nickel and articles thereof,10741615.0,10741615.0,,,,N/A
+1991,764,THA,Thailand,0,W00,World,X,Export,H0,75,Nickel and articles thereof,221526.0,,221526.0,,,N/A
+1991,780,TTO,Trinidad and Tobago,0,W00,World,M,Import,H0,75,Nickel and articles thereof,80476.0,80476.0,,,,N/A
+1991,784,ARE,United Arab Emirates,0,W00,World,M,Import,H0,75,Nickel and articles thereof,695226.0,695226.0,,,,N/A
+1991,784,ARE,United Arab Emirates,0,W00,World,X,Export,H0,75,Nickel and articles thereof,188516.0,,188516.0,,,N/A
+1991,788,TUN,Tunisia,0,W00,World,M,Import,H0,75,Nickel and articles thereof,799348.0,799348.0,,,,N/A
+1991,788,TUN,Tunisia,0,W00,World,X,Export,H0,75,Nickel and articles thereof,156867.0,,156867.0,,,N/A
+1991,757,CHE,Switzerland,0,W00,World,M,Import,H0,76,Aluminium and articles thereof,735006080.0,735006080.0,,,,N/A
+1991,757,CHE,Switzerland,0,W00,World,X,Export,H0,76,Aluminium and articles thereof,928503232.0,,928503232.0,,,N/A
+1991,764,THA,Thailand,0,W00,World,M,Import,H0,76,Aluminium and articles thereof,387385905.0,387385905.0,,,,N/A
+1991,764,THA,Thailand,0,W00,World,X,Export,H0,76,Aluminium and articles thereof,126173070.0,,126173070.0,,,N/A
+1991,780,TTO,Trinidad and Tobago,0,W00,World,M,Import,H0,76,Aluminium and articles thereof,19883376.0,19883376.0,,,,N/A
+1991,780,TTO,Trinidad and Tobago,0,W00,World,X,Export,H0,76,Aluminium and articles thereof,1284858.0,,1284858.0,,,N/A
+1991,784,ARE,United Arab Emirates,0,W00,World,M,Import,H0,76,Aluminium and articles thereof,21781698.0,21781698.0,,,,N/A
+1991,784,ARE,United Arab Emirates,0,W00,World,X,Export,H0,76,Aluminium and articles thereof,370886112.0,,370886112.0,,,N/A
+1991,788,TUN,Tunisia,0,W00,World,M,Import,H0,76,Aluminium and articles thereof,30577780.0,30577780.0,,,,N/A
+1991,788,TUN,Tunisia,0,W00,World,X,Export,H0,76,Aluminium and articles thereof,5318542.0,,5318542.0,,,N/A
+1991,757,CHE,Switzerland,0,W00,World,M,Import,H0,78,Lead and articles thereof,11459187.0,11459187.0,,,,N/A
+1991,757,CHE,Switzerland,0,W00,World,X,Export,H0,78,Lead and articles thereof,5661300.0,,5661300.0,,,N/A
+1991,764,THA,Thailand,0,W00,World,M,Import,H0,78,Lead and articles thereof,27297394.0,27297394.0,,,,N/A
+1991,764,THA,Thailand,0,W00,World,X,Export,H0,78,Lead and articles thereof,290949.0,,290949.0,,,N/A
+1991,780,TTO,Trinidad and Tobago,0,W00,World,M,Import,H0,78,Lead and articles thereof,1197455.0,1197455.0,,,,N/A
+1991,780,TTO,Trinidad and Tobago,0,W00,World,X,Export,H0,78,Lead and articles thereof,78.0,,78.0,,,N/A
+1991,784,ARE,United Arab Emirates,0,W00,World,M,Import,H0,78,Lead and articles thereof,548856.0,548856.0,,,,N/A
+1991,784,ARE,United Arab Emirates,0,W00,World,X,Export,H0,78,Lead and articles thereof,1041664.0,,1041664.0,,,N/A
+1991,788,TUN,Tunisia,0,W00,World,M,Import,H0,78,Lead and articles thereof,3085098.0,3085098.0,,,,N/A
+1991,788,TUN,Tunisia,0,W00,World,X,Export,H0,78,Lead and articles thereof,726452.0,,726452.0,,,N/A
+1991,757,CHE,Switzerland,0,W00,World,M,Import,H0,79,Zinc and articles thereof,48456080.0,48456080.0,,,,N/A
+1991,757,CHE,Switzerland,0,W00,World,X,Export,H0,79,Zinc and articles thereof,11465719.0,,11465719.0,,,N/A
+1991,764,THA,Thailand,0,W00,World,M,Import,H0,79,Zinc and articles thereof,19924501.0,19924501.0,,,,N/A
+1991,764,THA,Thailand,0,W00,World,X,Export,H0,79,Zinc and articles thereof,6989675.0,,6989675.0,,,N/A
+1991,780,TTO,Trinidad and Tobago,0,W00,World,M,Import,H0,79,Zinc and articles thereof,358775.0,358775.0,,,,N/A
+1991,780,TTO,Trinidad and Tobago,0,W00,World,X,Export,H0,79,Zinc and articles thereof,7658.0,,7658.0,,,N/A
+1991,784,ARE,United Arab Emirates,0,W00,World,M,Import,H0,79,Zinc and articles thereof,129949.0,129949.0,,,,N/A
+1991,784,ARE,United Arab Emirates,0,W00,World,X,Export,H0,79,Zinc and articles thereof,17978.0,,17978.0,,,N/A
+1991,788,TUN,Tunisia,0,W00,World,M,Import,H0,79,Zinc and articles thereof,6842980.0,6842980.0,,,,N/A
+1991,788,TUN,Tunisia,0,W00,World,X,Export,H0,79,Zinc and articles thereof,330412.0,,330412.0,,,N/A
+1991,757,CHE,Switzerland,0,W00,World,M,Import,H0,80,Tin; articles thereof,12714543.0,12714543.0,,,,N/A
+1991,757,CHE,Switzerland,0,W00,World,X,Export,H0,80,Tin; articles thereof,1789575.0,,1789575.0,,,N/A
+1991,764,THA,Thailand,0,W00,World,M,Import,H0,80,Tin; articles thereof,1292849.0,1292849.0,,,,N/A
+1991,764,THA,Thailand,0,W00,World,X,Export,H0,80,Tin; articles thereof,46149136.0,,46149136.0,,,N/A
+1991,780,TTO,Trinidad and Tobago,0,W00,World,M,Import,H0,80,Tin; articles thereof,1380389.0,1380389.0,,,,N/A
+1991,784,ARE,United Arab Emirates,0,W00,World,M,Import,H0,80,Tin; articles thereof,1163032.0,1163032.0,,,,N/A
+1991,784,ARE,United Arab Emirates,0,W00,World,X,Export,H0,80,Tin; articles thereof,352337.0,,352337.0,,,N/A
+1991,788,TUN,Tunisia,0,W00,World,M,Import,H0,80,Tin; articles thereof,777738.0,777738.0,,,,N/A
+1991,788,TUN,Tunisia,0,W00,World,X,Export,H0,80,Tin; articles thereof,190039.0,,190039.0,,,N/A
+1991,757,CHE,Switzerland,0,W00,World,M,Import,H0,81,"Metals; n.e.s., cermets and articles thereof",53790336.0,53790336.0,,,,N/A
+1991,757,CHE,Switzerland,0,W00,World,X,Export,H0,81,"Metals; n.e.s., cermets and articles thereof",23758976.0,,23758976.0,,,N/A
+1991,764,THA,Thailand,0,W00,World,M,Import,H0,81,"Metals; n.e.s., cermets and articles thereof",5647268.0,5647268.0,,,,N/A
+1991,764,THA,Thailand,0,W00,World,X,Export,H0,81,"Metals; n.e.s., cermets and articles thereof",2087492.0,,2087492.0,,,N/A
+1991,780,TTO,Trinidad and Tobago,0,W00,World,M,Import,H0,81,"Metals; n.e.s., cermets and articles thereof",589783.0,589783.0,,,,N/A
+1991,780,TTO,Trinidad and Tobago,0,W00,World,X,Export,H0,81,"Metals; n.e.s., cermets and articles thereof",6145.0,,6145.0,,,N/A
+1991,784,ARE,United Arab Emirates,0,W00,World,M,Import,H0,81,"Metals; n.e.s., cermets and articles thereof",751828.0,751828.0,,,,N/A
+1991,784,ARE,United Arab Emirates,0,W00,World,X,Export,H0,81,"Metals; n.e.s., cermets and articles thereof",21792.0,,21792.0,,,N/A
+1991,788,TUN,Tunisia,0,W00,World,M,Import,H0,81,"Metals; n.e.s., cermets and articles thereof",244553.0,244553.0,,,,N/A
+1991,757,CHE,Switzerland,0,W00,World,M,Import,H0,82,"Tools, implements, cutlery, spoons and forks, of base metal; parts thereof, of base metal",411966336.0,411966336.0,,,,N/A
+1991,757,CHE,Switzerland,0,W00,World,X,Export,H0,82,"Tools, implements, cutlery, spoons and forks, of base metal; parts thereof, of base metal",757333568.0,,757333568.0,,,N/A
+1991,764,THA,Thailand,0,W00,World,M,Import,H0,82,"Tools, implements, cutlery, spoons and forks, of base metal; parts thereof, of base metal",177020191.0,177020191.0,,,,N/A
+1991,764,THA,Thailand,0,W00,World,X,Export,H0,82,"Tools, implements, cutlery, spoons and forks, of base metal; parts thereof, of base metal",33438465.0,,33438465.0,,,N/A
+1991,780,TTO,Trinidad and Tobago,0,W00,World,M,Import,H0,82,"Tools, implements, cutlery, spoons and forks, of base metal; parts thereof, of base metal",9260843.0,9260843.0,,,,N/A
+1991,780,TTO,Trinidad and Tobago,0,W00,World,X,Export,H0,82,"Tools, implements, cutlery, spoons and forks, of base metal; parts thereof, of base metal",93854.0,,93854.0,,,N/A
+1991,784,ARE,United Arab Emirates,0,W00,World,M,Import,H0,82,"Tools, implements, cutlery, spoons and forks, of base metal; parts thereof, of base metal",30520692.0,30520692.0,,,,N/A
+1991,788,TUN,Tunisia,0,W00,World,M,Import,H0,82,"Tools, implements, cutlery, spoons and forks, of base metal; parts thereof, of base metal",22773060.0,22773060.0,,,,N/A
+1991,788,TUN,Tunisia,0,W00,World,X,Export,H0,82,"Tools, implements, cutlery, spoons and forks, of base metal; parts thereof, of base metal",3394206.0,,3394206.0,,,N/A
+1991,757,CHE,Switzerland,0,W00,World,M,Import,H0,83,Metal; miscellaneous products of base metal,299681760.0,299681760.0,,,,N/A
+1991,757,CHE,Switzerland,0,W00,World,X,Export,H0,83,Metal; miscellaneous products of base metal,236423856.0,,236423856.0,,,N/A
+1991,764,THA,Thailand,0,W00,World,M,Import,H0,83,Metal; miscellaneous products of base metal,110673264.0,110673264.0,,,,N/A
+1991,764,THA,Thailand,0,W00,World,X,Export,H0,83,Metal; miscellaneous products of base metal,55661629.0,,55661629.0,,,N/A
+1991,780,TTO,Trinidad and Tobago,0,W00,World,M,Import,H0,83,Metal; miscellaneous products of base metal,9226590.0,9226590.0,,,,N/A
+1991,780,TTO,Trinidad and Tobago,0,W00,World,X,Export,H0,83,Metal; miscellaneous products of base metal,1477778.0,,1477778.0,,,N/A
+1991,784,ARE,United Arab Emirates,0,W00,World,M,Import,H0,83,Metal; miscellaneous products of base metal,3396731.0,3396731.0,,,,N/A
+1991,784,ARE,United Arab Emirates,0,W00,World,X,Export,H0,83,Metal; miscellaneous products of base metal,101853.0,,101853.0,,,N/A
+1991,788,TUN,Tunisia,0,W00,World,M,Import,H0,83,Metal; miscellaneous products of base metal,22258532.0,22258532.0,,,,N/A
+1991,788,TUN,Tunisia,0,W00,World,X,Export,H0,83,Metal; miscellaneous products of base metal,6727087.0,,6727087.0,,,N/A
+1991,792,TUR,Türkiye,0,W00,World,M,Import,H0,25,"Salt; sulphur; earths, stone; plastering materials, lime and cement",109363259.0,109363259.0,,,,N/A
+1991,792,TUR,Türkiye,0,W00,World,X,Export,H0,25,"Salt; sulphur; earths, stone; plastering materials, lime and cement",338060111.0,,338060111.0,,,N/A
+1991,842,USA,USA,0,W00,World,M,Import,H0,25,"Salt; sulphur; earths, stone; plastering materials, lime and cement",1341146967.0,1341146967.0,,,,N/A
+1991,842,USA,USA,0,W00,World,X,Export,H0,25,"Salt; sulphur; earths, stone; plastering materials, lime and cement",1294063794.0,,1294063794.0,,,N/A
+1991,792,TUR,Türkiye,0,W00,World,M,Import,H0,26,"Ores, slag and ash",111199349.0,111199349.0,,,,N/A
+1991,792,TUR,Türkiye,0,W00,World,X,Export,H0,26,"Ores, slag and ash",55868215.0,,55868215.0,,,N/A
+1991,842,USA,USA,0,W00,World,M,Import,H0,26,"Ores, slag and ash",1853784964.0,1853784964.0,,,,N/A
+1991,842,USA,USA,0,W00,World,X,Export,H0,26,"Ores, slag and ash",1271004031.0,,1271004031.0,,,N/A
+1991,792,TUR,Türkiye,0,W00,World,M,Import,H0,27,"Mineral fuels, mineral oils and products of their distillation; bituminous substances; mineral waxes",3756886947.0,3756886947.0,,,,N/A
+1991,792,TUR,Türkiye,0,W00,World,X,Export,H0,27,"Mineral fuels, mineral oils and products of their distillation; bituminous substances; mineral waxes",290357812.0,,290357812.0,,,N/A
+1991,842,USA,USA,0,W00,World,M,Import,H0,27,"Mineral fuels, mineral oils and products of their distillation; bituminous substances; mineral waxes",58364065397.0,58364065397.0,,,,N/A
+1991,842,USA,USA,0,W00,World,X,Export,H0,27,"Mineral fuels, mineral oils and products of their distillation; bituminous substances; mineral waxes",12308866866.0,,12308866866.0,,,N/A
+1991,792,TUR,Türkiye,0,W00,World,M,Import,H0,71,"Natural, cultured pearls; precious, semi-precious stones; precious metals, metals clad with precious metal, and articles thereof; imitation jewellery; coin",11154493.0,11154493.0,,,,N/A
+1991,792,TUR,Türkiye,0,W00,World,X,Export,H0,71,"Natural, cultured pearls; precious, semi-precious stones; precious metals, metals clad with precious metal, and articles thereof; imitation jewellery; coin",9342987.0,,9342987.0,,,N/A
+1991,842,USA,USA,0,W00,World,M,Import,H0,71,"Natural, cultured pearls; precious, semi-precious stones; precious metals, metals clad with precious metal, and articles thereof; imitation jewellery; coin",12099099593.0,12099099593.0,,,,N/A
+1991,842,USA,USA,0,W00,World,X,Export,H0,71,"Natural, cultured pearls; precious, semi-precious stones; precious metals, metals clad with precious metal, and articles thereof; imitation jewellery; coin",7050295731.0,,7050295731.0,,,N/A
+1991,792,TUR,Türkiye,0,W00,World,M,Import,H0,72,Iron and steel,1643439302.0,1643439302.0,,,,N/A
+1991,792,TUR,Türkiye,0,W00,World,X,Export,H0,72,Iron and steel,1168874584.0,,1168874584.0,,,N/A
+1991,842,USA,USA,0,W00,World,M,Import,H0,72,Iron and steel,7761826966.0,7761826966.0,,,,N/A
+1991,842,USA,USA,0,W00,World,X,Export,H0,72,Iron and steel,4262022523.0,,4262022523.0,,,N/A
+1991,792,TUR,Türkiye,0,W00,World,M,Import,H0,73,Iron or steel articles,349613708.0,349613708.0,,,,N/A
+1991,792,TUR,Türkiye,0,W00,World,X,Export,H0,73,Iron or steel articles,275697419.0,,275697419.0,,,N/A
+1991,842,USA,USA,0,W00,World,M,Import,H0,73,Iron or steel articles,6888842435.0,6888842435.0,,,,N/A
+1991,842,USA,USA,0,W00,World,X,Export,H0,73,Iron or steel articles,4257332990.0,,4257332990.0,,,N/A
+1991,792,TUR,Türkiye,0,W00,World,M,Import,H0,74,Copper and articles thereof,176657439.0,176657439.0,,,,N/A
+1991,792,TUR,Türkiye,0,W00,World,X,Export,H0,74,Copper and articles thereof,107813707.0,,107813707.0,,,N/A
+1991,842,USA,USA,0,W00,World,M,Import,H0,74,Copper and articles thereof,2122149412.0,2122149412.0,,,,N/A
+1991,842,USA,USA,0,W00,World,X,Export,H0,74,Copper and articles thereof,1926146423.0,,1926146423.0,,,N/A
+1991,792,TUR,Türkiye,0,W00,World,M,Import,H0,75,Nickel and articles thereof,11422120.0,11422120.0,,,,N/A
+1991,792,TUR,Türkiye,0,W00,World,X,Export,H0,75,Nickel and articles thereof,3797.0,,3797.0,,,N/A
+1991,842,USA,USA,0,W00,World,M,Import,H0,75,Nickel and articles thereof,1150627875.0,1150627875.0,,,,N/A
+1991,842,USA,USA,0,W00,World,X,Export,H0,75,Nickel and articles thereof,332811977.0,,332811977.0,,,N/A
+1991,792,TUR,Türkiye,0,W00,World,M,Import,H0,76,Aluminium and articles thereof,208401582.0,208401582.0,,,,N/A
+1991,792,TUR,Türkiye,0,W00,World,X,Export,H0,76,Aluminium and articles thereof,65437418.0,,65437418.0,,,N/A
+1991,842,USA,USA,0,W00,World,M,Import,H0,76,Aluminium and articles thereof,3307525569.0,3307525569.0,,,,N/A
+1991,842,USA,USA,0,W00,World,X,Export,H0,76,Aluminium and articles thereof,4228229112.0,,4228229112.0,,,N/A
+1991,792,TUR,Türkiye,0,W00,World,M,Import,H0,78,Lead and articles thereof,13098332.0,13098332.0,,,,N/A
+1991,792,TUR,Türkiye,0,W00,World,X,Export,H0,78,Lead and articles thereof,66047.0,,66047.0,,,N/A
+1991,842,USA,USA,0,W00,World,M,Import,H0,78,Lead and articles thereof,83821349.0,83821349.0,,,,N/A
+1991,842,USA,USA,0,W00,World,X,Export,H0,78,Lead and articles thereof,115727437.0,,115727437.0,,,N/A
+1991,792,TUR,Türkiye,0,W00,World,M,Import,H0,79,Zinc and articles thereof,26610937.0,26610937.0,,,,N/A
+1991,792,TUR,Türkiye,0,W00,World,X,Export,H0,79,Zinc and articles thereof,34981.0,,34981.0,,,N/A
+1991,842,USA,USA,0,W00,World,M,Import,H0,79,Zinc and articles thereof,721128543.0,721128543.0,,,,N/A
+1991,842,USA,USA,0,W00,World,X,Export,H0,79,Zinc and articles thereof,101608304.0,,101608304.0,,,N/A
+1991,792,TUR,Türkiye,0,W00,World,M,Import,H0,80,Tin; articles thereof,7257123.0,7257123.0,,,,N/A
+1991,792,TUR,Türkiye,0,W00,World,X,Export,H0,80,Tin; articles thereof,63448.0,,63448.0,,,N/A
+1991,842,USA,USA,0,W00,World,M,Import,H0,80,Tin; articles thereof,234359430.0,234359430.0,,,,N/A
+1991,842,USA,USA,0,W00,World,X,Export,H0,80,Tin; articles thereof,104741266.0,,104741266.0,,,N/A
+1991,792,TUR,Türkiye,0,W00,World,M,Import,H0,81,"Metals; n.e.s., cermets and articles thereof",7218125.0,7218125.0,,,,N/A
+1991,792,TUR,Türkiye,0,W00,World,X,Export,H0,81,"Metals; n.e.s., cermets and articles thereof",729434.0,,729434.0,,,N/A
+1991,842,USA,USA,0,W00,World,M,Import,H0,81,"Metals; n.e.s., cermets and articles thereof",545891801.0,545891801.0,,,,N/A
+1991,842,USA,USA,0,W00,World,X,Export,H0,81,"Metals; n.e.s., cermets and articles thereof",628923988.0,,628923988.0,,,N/A
+1991,792,TUR,Türkiye,0,W00,World,M,Import,H0,82,"Tools, implements, cutlery, spoons and forks, of base metal; parts thereof, of base metal",57834547.0,57834547.0,,,,N/A
+1991,792,TUR,Türkiye,0,W00,World,X,Export,H0,82,"Tools, implements, cutlery, spoons and forks, of base metal; parts thereof, of base metal",9293786.0,,9293786.0,,,N/A
+1991,842,USA,USA,0,W00,World,M,Import,H0,82,"Tools, implements, cutlery, spoons and forks, of base metal; parts thereof, of base metal",2309869604.0,2309869604.0,,,,N/A
+1991,842,USA,USA,0,W00,World,X,Export,H0,82,"Tools, implements, cutlery, spoons and forks, of base metal; parts thereof, of base metal",1374218211.0,,1374218211.0,,,N/A
+1991,792,TUR,Türkiye,0,W00,World,M,Import,H0,83,Metal; miscellaneous products of base metal,57757904.0,57757904.0,,,,N/A
+1991,792,TUR,Türkiye,0,W00,World,X,Export,H0,83,Metal; miscellaneous products of base metal,22641148.0,,22641148.0,,,N/A
+1991,842,USA,USA,0,W00,World,M,Import,H0,83,Metal; miscellaneous products of base metal,1755355636.0,1755355636.0,,,,N/A
+1991,842,USA,USA,0,W00,World,X,Export,H0,83,Metal; miscellaneous products of base metal,1415624012.0,,1415624012.0,,,N/A
