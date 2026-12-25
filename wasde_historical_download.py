@@ -7,8 +7,8 @@ from datetime import datetime
 # CONFIGURATION
 # ==========================================
 
-START_YEAR = 2018
-START_MONTH = 8
+START_YEAR = 2026
+START_MONTH = 12
 
 END_YEAR = datetime.now().year
 END_MONTH = datetime.now().month
