@@ -15,6 +15,10 @@ from dotenv import load_dotenv
 
 BASE_DIR = Path(__file__).resolve().parent
 
+CHECKPOINT_FILE = (
+    BASE_DIR / "data" / "bronze" / "uncomtrade" / "checkpoint.json"
+)
+
 CONFIG_PATH = BASE_DIR / "config" / "uncomtrade_sources.json"
 
 BRONZE_DIR = BASE_DIR / "data" / "bronze" / "uncomtrade"
@@ -210,6 +214,59 @@ def get_availability():
     )
 
     return datasets
+def get_availability_hash(datasets):
+    content = json.dumps(
+        datasets,
+        sort_keys=True,
+        ensure_ascii=False,
+        default=str
+    )
+    return hashlib.sha256(content.encode("utf-8")).hexdigest()
+
+
+def load_checkpoint(datasets):
+    current_hash = get_availability_hash(datasets)
+
+    if not CHECKPOINT_FILE.exists():
+        logger.info("No checkpoint found. Starting from entry 1.")
+        return 0, current_hash
+
+    try:
+        with open(CHECKPOINT_FILE, "r", encoding="utf-8") as file:
+            checkpoint = json.load(file)
+
+        if checkpoint.get("availability_hash") != current_hash:
+            logger.warning("Availability changed. Starting from entry 1.")
+            return 0, current_hash
+
+        next_index = int(checkpoint["next_entry_index"])
+
+        logger.info(
+            f"Resuming from availability entry {next_index + 1}"
+        )
+        return next_index, current_hash
+
+    except (OSError, ValueError, KeyError, TypeError,
+            json.JSONDecodeError) as error:
+        logger.warning(f"Invalid checkpoint: {error}. Starting from entry 1.")
+        return 0, current_hash
+
+
+def save_checkpoint(next_index, availability_hash):
+    CHECKPOINT_FILE.parent.mkdir(parents=True, exist_ok=True)
+
+    checkpoint = {
+        "next_entry_index": next_index,
+        "availability_hash": availability_hash,
+        "updated_at": datetime.now().isoformat()
+    }
+
+    temp_file = CHECKPOINT_FILE.with_suffix(".tmp")
+
+    with open(temp_file, "w", encoding="utf-8") as file:
+        json.dump(checkpoint, file, indent=4)
+
+    temp_file.replace(CHECKPOINT_FILE)
 
 
 # ==================================================
@@ -407,6 +464,139 @@ def download_dataset(reporter_code, year, request_counter):
 # 9. MAIN INGESTION PIPELINE
 # ==================================================
 
+# def main():
+
+#     logger.info("=" * 65)
+#     logger.info("MURSAD - UN COMTRADE INGESTION STARTED")
+#     logger.info("=" * 65)
+
+#     datasets = get_availability()
+
+#     request_counter = [0]
+
+#     completed = 0
+#     already_complete = 0
+#     failed = 0
+#     paused = 0
+#     skipped = 0
+
+#     total_new_pages = 0
+#     total_new_records = 0
+
+#     for index, dataset in enumerate(datasets, start=1):
+
+#         reporter = dataset.get("reporterCode")
+#         year = dataset.get("period")
+
+#         if reporter is None or year is None:
+#             continue
+
+#         year = int(year)
+
+#         # ------------------------------------------
+#         # YEAR FILTER
+#         # ------------------------------------------
+
+#         if not START_YEAR <= year <= END_YEAR:
+#             continue
+
+#         # ------------------------------------------
+#         # EMPTY DATASETS
+#         # ------------------------------------------
+
+#         if int(dataset.get("totalRecords", 0)) == 0:
+
+#             skipped += 1
+#             continue
+
+#         # ------------------------------------------
+#         # REQUEST BUDGET
+#         # ------------------------------------------
+
+#         if request_counter[0] >= MAX_REQUESTS:
+
+#             logger.warning(
+#                 "Request budget reached. "
+#                 "Stopping this run safely."
+#             )
+
+#             break
+
+#         logger.info(
+#             f"Processing availability entry "
+#             f"{index}/{len(datasets)}"
+#         )
+
+#         result = download_dataset(
+#             reporter,
+#             year,
+#             request_counter
+#         )
+
+#         total_new_pages += result["new_pages"]
+#         total_new_records += result["new_records"]
+
+#         if result["status"] == "completed":
+
+#             completed += 1
+
+#             if result["already_complete"]:
+#                 already_complete += 1
+
+#         elif result["status"] == "failed":
+
+#             failed += 1
+
+#         elif result["status"] == "paused":
+
+#             paused += 1
+
+#             # Stop the main loop when the budget is reached
+#             break
+
+#         time.sleep(REQUEST_DELAY)
+
+#     # ==================================================
+#     # 10. FINAL SUMMARY
+#     # ==================================================
+
+#     logger.info("=" * 65)
+#     logger.info("INGESTION RUN FINISHED")
+#     logger.info("=" * 65)
+
+#     logger.info(f"Completed datasets: {completed}")
+#     logger.info(f"Already complete datasets: {already_complete}")
+#     logger.info(f"Failed datasets: {failed}")
+#     logger.info(f"Paused datasets: {paused}")
+#     logger.info(f"Skipped empty datasets: {skipped}")
+
+#     logger.info(f"New pages downloaded: {total_new_pages}")
+#     logger.info(f"New records downloaded: {total_new_records}")
+
+#     logger.info(
+#         f"Successful data API requests: {request_counter[0]}"
+#     )
+
+#     logger.info(f"Maximum requests per run: {MAX_REQUESTS}")
+
+#     logger.info("=" * 65)
+
+#     if request_counter[0] >= MAX_REQUESTS:
+#         logger.info(
+#             "Run stopped at its request limit. "
+#             "Run the script again to continue."
+#         )
+#     else:
+#         logger.info(
+#             "All eligible availability entries were processed "
+#             "in this run."
+#         )
+
+
+# if __name__ == "__main__":
+#     main()
+
+
 def main():
 
     logger.info("=" * 65)
@@ -414,6 +604,13 @@ def main():
     logger.info("=" * 65)
 
     datasets = get_availability()
+
+    if not datasets:
+        logger.error("No availability data found.")
+        return
+
+    # Load saved checkpoint
+    start_index, availability_hash = load_checkpoint(datasets)
 
     request_counter = [0]
 
@@ -426,49 +623,38 @@ def main():
     total_new_pages = 0
     total_new_records = 0
 
-    for index, dataset in enumerate(datasets, start=1):
+    # Resume directly from the saved position
+    for index in range(start_index, len(datasets)):
+
+        dataset = datasets[index]
 
         reporter = dataset.get("reporterCode")
         year = dataset.get("period")
 
+        logger.info(
+            f"Processing availability entry "
+            f"{index + 1}/{len(datasets)}"
+        )
+
+        # Invalid entries
         if reporter is None or year is None:
+            skipped += 1
+            save_checkpoint(index + 1, availability_hash)
             continue
 
         year = int(year)
 
-        # ------------------------------------------
-        # YEAR FILTER
-        # ------------------------------------------
-
+        # Year filter
         if not START_YEAR <= year <= END_YEAR:
-            continue
-
-        # ------------------------------------------
-        # EMPTY DATASETS
-        # ------------------------------------------
-
-        if int(dataset.get("totalRecords", 0)) == 0:
-
             skipped += 1
+            save_checkpoint(index + 1, availability_hash)
             continue
 
-        # ------------------------------------------
-        # REQUEST BUDGET
-        # ------------------------------------------
-
-        if request_counter[0] >= MAX_REQUESTS:
-
-            logger.warning(
-                "Request budget reached. "
-                "Stopping this run safely."
-            )
-
-            break
-
-        logger.info(
-            f"Processing availability entry "
-            f"{index}/{len(datasets)}"
-        )
+        # Empty datasets
+        if int(dataset.get("totalRecords", 0)) == 0:
+            skipped += 1
+            save_checkpoint(index + 1, availability_hash)
+            continue
 
         result = download_dataset(
             reporter,
@@ -486,22 +672,28 @@ def main():
             if result["already_complete"]:
                 already_complete += 1
 
+            # Save progress only after the dataset is complete
+            save_checkpoint(index + 1, availability_hash)
+
         elif result["status"] == "failed":
 
             failed += 1
+
+            logger.error(
+                "Dataset failed. Checkpoint not advanced. "
+                "It will be retried next run."
+            )
+            break
 
         elif result["status"] == "paused":
 
             paused += 1
 
-            # Stop the main loop when the budget is reached
+            logger.warning(
+                "Request limit reached. "
+                "Checkpoint preserved for the current dataset."
+            )
             break
-
-        time.sleep(REQUEST_DELAY)
-
-    # ==================================================
-    # 10. FINAL SUMMARY
-    # ==================================================
 
     logger.info("=" * 65)
     logger.info("INGESTION RUN FINISHED")
@@ -511,7 +703,7 @@ def main():
     logger.info(f"Already complete datasets: {already_complete}")
     logger.info(f"Failed datasets: {failed}")
     logger.info(f"Paused datasets: {paused}")
-    logger.info(f"Skipped empty datasets: {skipped}")
+    logger.info(f"Skipped entries: {skipped}")
 
     logger.info(f"New pages downloaded: {total_new_pages}")
     logger.info(f"New records downloaded: {total_new_records}")
@@ -524,17 +716,7 @@ def main():
 
     logger.info("=" * 65)
 
-    if request_counter[0] >= MAX_REQUESTS:
-        logger.info(
-            "Run stopped at its request limit. "
-            "Run the script again to continue."
-        )
-    else:
-        logger.info(
-            "All eligible availability entries were processed "
-            "in this run."
-        )
-
 
 if __name__ == "__main__":
     main()
+
