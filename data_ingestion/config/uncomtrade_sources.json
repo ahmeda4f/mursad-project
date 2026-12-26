@@ -1,0 +1,27 @@
+{
+    "source": "UN Comtrade",
+    "base_url": "https://comtradeapi.un.org",
+
+    "data_type": "S",
+    "frequency": "A",
+    "classification": "EB",
+
+    "reporters": "all",
+    "partners": "all",
+
+    "trade_flows": [
+        "M",
+        "X"
+    ],
+    "max_requests_per_run": 400,
+
+    "service_codes": "ALL",
+
+    "start_year": 1995,
+    "end_year": 2026,
+
+    "max_records": 100000,
+    "request_delay": 1.2,
+
+    "output_format": "json"
+}
